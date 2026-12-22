@@ -16,6 +16,9 @@
 import argparse
 import json
 import time
+from html import escape
+from urllib.parse import quote
+
 import internetarchive as ia
 
 # load and unpack datasets.json
@@ -57,6 +60,15 @@ def gen_description(uuid):
         UUID: <a href="https://raw.githubusercontent.com/ccodwg/Covid19CanadaArchive-index/main/uuid/json/{d['uuid']}.json">{d['uuid']}</a><br>
         File path: {d['dir_parent']}/{d['dir_file']}/{d['file_name']}.{d['file_ext']}<br>
     '''
+    # link directly to supplementary files inside the item's ZIP
+    if d.get('supplementary'):
+        item = gen_item_name(uuid)
+        zip_url = f'https://archive.org/download/{item}/{item}.zip'
+        descr += '<br><strong>Supplementary files</strong><ul>'
+        for path, label in d['supplementary'].items():
+            member = quote(f'supplementary/{path}', safe='')
+            descr += f'<li><a href="{zip_url}/{member}">{escape(label)}</a></li>'
+        descr += '</ul>'
     # add optional fields
     if 'notes_data' in d.get('notes', {}):
         descr += f'<br>Data notes: {d["notes"]["notes_data"]}<br>'
