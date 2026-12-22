@@ -1095,7 +1095,10 @@
         "args": {
           "unzip": "True"
         },
-        "supplementary": {},
+        "supplementary": {
+          "132600022020001-eng.pdf": "User guide and data dictionary (December 2020)",
+          "Metadata-eng.csv": "Dataset metadata"
+        },
         "metadata": {
           "meta_name": "Dataset",
           "meta_url": "https://www150.statcan.gc.ca/n1/pub/13-26-0003/132600032020001-eng.htm",
@@ -1261,7 +1264,10 @@
         "file_ext": "csv",
         "dl_fun": "dl_file",
         "args": {},
-        "supplementary": {},
+        "supplementary": {
+          "covid19-data-dictionary.csv": "Data dictionary (English)",
+          "covid19-dictionnaire-de-donnees.csv": "Data dictionary (French)"
+        },
         "metadata": {
           "meta_name": "National overview (DD-MM-YYYY)",
           "meta_url": "https://health-infobase.canada.ca/covid-19/",
@@ -1283,7 +1289,10 @@
         "file_ext": "csv",
         "dl_fun": "dl_file",
         "args": {},
-        "supplementary": {},
+        "supplementary": {
+          "covid19-data-dictionary.csv": "Data dictionary (English)",
+          "covid19-dictionnaire-de-donnees.csv": "Data dictionary (French)"
+        },
         "metadata": {
           "meta_name": "National overview (YYYY-MM-DD)",
           "meta_url": "https://health-infobase.canada.ca/covid-19/",
@@ -3612,7 +3621,9 @@
         "args": {
           "user": "True"
         },
-        "supplementary": {},
+        "supplementary": {
+          "conposcovidloc_data_dictionary.xlsx": "Data dictionary (English and French)"
+        },
         "metadata": {
           "meta_name": "Confirmed positive cases of COVID19 in Ontario",
           "meta_url": "https://data.ontario.ca/dataset/confirmed-positive-cases-of-covid-19-in-ontario",
@@ -3999,7 +4010,10 @@
         "args": {
           "user": "True"
         },
-        "supplementary": {},
+        "supplementary": {
+          "deaths_by_fatality_type_data_dictionary_en.xlsx": "Data dictionary (English)",
+          "deaths_by_fatality_type_data_dictionary_fr.xlsx": "Data dictionary (French)"
+        },
         "metadata": {
           "meta_name": "Dataset",
           "meta_url": "https://data.ontario.ca/dataset/deaths-involving-covid-19-by-fatality-type",
@@ -4023,7 +4037,12 @@
         "args": {
           "user": "True"
         },
-        "supplementary": {},
+        "supplementary": {
+          "deaths_by_vaccination_status_data_dictionary_en.xlsx": "Data dictionary (English)",
+          "deaths_by_vaccination_status_data_dictionary_fr.xlsx": "Data dictionary (French)",
+          "deaths_by_vaccination_status_notes_en.txt": "Technical notes (English)",
+          "deaths_by_vaccination_status_notes_fr.txt": "Technical notes (French)"
+        },
         "metadata": {
           "meta_name": "Dataset",
           "meta_url": "https://data.ontario.ca/dataset/deaths-involving-covid-19-by-vaccination-status",
@@ -4703,7 +4722,11 @@
         "file_ext": "csv",
         "dl_fun": "dl_file",
         "args": {},
-        "supplementary": {},
+        "supplementary": {
+          "Ottawa-COVID-19-Monitoring-Dashboard_Technical-Notes_20200828.pdf": "Technical notes on core indicators (August 2020)",
+          "Ottawas-COVID-19-Dashboard-User-Guide_V2_EN.pdf": "Dashboard user guide",
+          "Ottawas-Core-Indicators-for-COVID-19-Monitoring-Dashboard---Overall-Status-Assessment.pdf": "Status assessment criteria for core indicators (September 2020)"
+        },
         "metadata": {
           "meta_name": "Demographics and Source of Infection for Cases, Deaths, and Hospitalizations",
           "meta_url": "https://www.ottawapublichealth.ca/en/reports-research-and-statistics/daily-covid19-dashboard.aspx",
@@ -4753,7 +4776,11 @@
         "file_ext": "csv",
         "dl_fun": "dl_file",
         "args": {},
-        "supplementary": {},
+        "supplementary": {
+          "Ottawa-COVID-19-Monitoring-Dashboard_Technical-Notes_20200828.pdf": "Technical notes on core indicators (August 2020)",
+          "Ottawas-COVID-19-Dashboard-User-Guide_V2_EN.pdf": "Dashboard user guide",
+          "Ottawas-Core-Indicators-for-COVID-19-Monitoring-Dashboard---Overall-Status-Assessment.pdf": "Status assessment criteria for core indicators (September 2020)"
+        },
         "metadata": {
           "meta_name": "Outbreaks in Healthcare Institutions, Childcare, Summer Camps, and Educational Establishments",
           "meta_url": "https://www.ottawapublichealth.ca/en/reports-research-and-statistics/daily-covid19-dashboard.aspx",
@@ -4776,7 +4803,11 @@
         "file_ext": "csv",
         "dl_fun": "dl_file",
         "args": {},
-        "supplementary": {},
+        "supplementary": {
+          "Ottawa-COVID-19-Monitoring-Dashboard_Technical-Notes_20200828.pdf": "Technical notes on core indicators (August 2020)",
+          "Ottawas-COVID-19-Dashboard-User-Guide_V2_EN.pdf": "Dashboard user guide",
+          "Ottawas-Core-Indicators-for-COVID-19-Monitoring-Dashboard---Overall-Status-Assessment.pdf": "Status assessment criteria for core indicators (September 2020)"
+        },
         "metadata": {
           "meta_name": "Community Outbreaks",
           "meta_url": "https://www.ottawapublichealth.ca/en/reports-research-and-statistics/daily-covid19-dashboard.aspx",
@@ -4822,7 +4853,11 @@
         "file_ext": "csv",
         "dl_fun": "dl_file",
         "args": {},
-        "supplementary": {},
+        "supplementary": {
+          "Ottawa-COVID-19-Monitoring-Dashboard_Technical-Notes_20200828.pdf": "Technical notes on core indicators (August 2020)",
+          "Ottawas-COVID-19-Dashboard-User-Guide_V2_EN.pdf": "Dashboard user guide",
+          "Ottawas-Core-Indicators-for-COVID-19-Monitoring-Dashboard---Overall-Status-Assessment.pdf": "Status assessment criteria for core indicators (September 2020)"
+        },
         "metadata": {
           "meta_name": "Ottawa Weekly Rates",
           "meta_url": "https://www.ottawapublichealth.ca/en/reports-research-and-statistics/daily-covid19-dashboard.aspx",
@@ -4845,7 +4880,11 @@
         "file_ext": "csv",
         "dl_fun": "dl_file",
         "args": {},
-        "supplementary": {},
+        "supplementary": {
+          "Ottawa-COVID-19-Monitoring-Dashboard_Technical-Notes_20200828.pdf": "Technical notes on core indicators (August 2020)",
+          "Ottawas-COVID-19-Dashboard-User-Guide_V2_EN.pdf": "Dashboard user guide",
+          "Ottawas-Core-Indicators-for-COVID-19-Monitoring-Dashboard---Overall-Status-Assessment.pdf": "Status assessment criteria for core indicators (September 2020)"
+        },
         "metadata": {
           "meta_name": "Ottawa Residents",
           "meta_url": "https://www.ottawapublichealth.ca/en/reports-research-and-statistics/daily-covid19-dashboard.aspx",
@@ -5566,7 +5605,9 @@
         "args": {
           "legacy_ssl": "True"
         },
-        "supplementary": {},
+        "supplementary": {
+          "Technical Notes.pdf": "Technical notes and glossary (September 2020)"
+        },
         "metadata": {
           "meta_name": "Individual-level case dataset",
           "meta_url": "https://www.york.ca/wps/portal/yorkhome/health/yr/covid-19/covid19inyorkregion/01covid19inyorkregion/!ut/p/z1/tZPbcpswEIafJRdcYi0nS_ROoa6B2NhN4gPcZDAWhxQjBys46dNXJHSm7ThOOylcCGln91_-TwuK0BpFVdwUWSwKXsWlPIfR8M6jY891r8CfmcQBCjPq65jAyNbQ6iUB3ngooOhv6s8kROfllyhC0T4ptijUDYZJYhMVg5WoZpwMVVvbbOVip5Ztp7HdyqEoqcRe5Ch8ru8SXglWCQWeef1NHg6iEI8vgZzvmFxZXIpcgYQ3xVbV7G6n2UXVVtQsk5gUAO1EGPnveZdw9XrqTDPpIBa5WlQpR-ufvbrdH6Lr072kVHH_8BBRaa_19CTQum9_qxbmrw7HN8QEb-ljutRmYHpGl6Dr5tDVHPDBnRHwvuC59Zm4GlzpXcKZ-5UQs5JvXkeRVhuDSFo1S1nN6sFjLcO5EPvDJwUUOB6Pg4zzrGSDhO8UOFWS84NE83smCuUQ4jdv6lpHq6ZgR7SoeL2TX3LzjzPnQtcBE4e6dAxzuF1g-DrCJhlOpvPJtfbBDu8Y6Fne6FUeQ7_yer_y_weO74Gj0fYfM0YGUN1zyKXhkyDol33QL_ugX_ZBv3O__Cic_W6x2BHDKjMibO_eKptJOh0ZZug33y8D9fwru7j4Af7j0Z4!/dz/d5/L2dBISEvZ0FBIS9nQSEh/",
@@ -5884,7 +5925,9 @@
         "file_ext": "csv",
         "dl_fun": "dl_file",
         "args": {},
-        "supplementary": {},
+        "supplementary": {
+          "listevariables_notesmetho_vaccination_20210514.pdf": "Vaccination variables and methodological notes (French)"
+        },
         "metadata": {
           "meta_name": "Doses administered by region of administration",
           "meta_url": "https://www.donneesquebec.ca/recherche/dataset/covid-19-portrait-quotidien-de-la-vaccination",
@@ -5928,7 +5971,9 @@
         "file_ext": "csv",
         "dl_fun": "dl_file",
         "args": {},
-        "supplementary": {},
+        "supplementary": {
+          "listevariables_notesmetho_vaccination_20210514.pdf": "Vaccination variables and methodological notes (French)"
+        },
         "metadata": {
           "meta_name": "Doses administered by age group",
           "meta_url": "https://www.donneesquebec.ca/recherche/dataset/covid-19-portrait-quotidien-de-la-vaccination",
@@ -6248,7 +6293,9 @@
         "file_ext": "csv",
         "dl_fun": "dl_file",
         "args": {},
-        "supplementary": {},
+        "supplementary": {
+          "listevariables_notesmetho_hospit_20201117.pdf": "Hospitalization variables and methodological notes (French)"
+        },
         "metadata": {
           "meta_name": "Daily hospitalizations by RSS and care unit",
           "meta_url": "https://www.donneesquebec.ca/recherche/dataset/covid-19-portrait-quotidien-des-hospitalisations",
@@ -6270,7 +6317,9 @@
         "file_ext": "csv",
         "dl_fun": "dl_file",
         "args": {},
-        "supplementary": {},
+        "supplementary": {
+          "listevariables_notesmetho_hospit_20201117.pdf": "Hospitalization variables and methodological notes (French)"
+        },
         "metadata": {
           "meta_name": "Daily hospitalizations by age group",
           "meta_url": "https://www.donneesquebec.ca/recherche/dataset/covid-19-portrait-quotidien-des-hospitalisations",
@@ -9003,7 +9052,11 @@
         "file_ext": "csv",
         "dl_fun": "dl_file",
         "args": {},
-        "supplementary": {},
+        "supplementary": {
+          "13100781_MetaData.csv": "Table metadata",
+          "13100781_footnotes.txt": "Table footnotes",
+          "13100781_original-data-format.csv": "Example of the original data format"
+        },
         "metadata": {
           "meta_name": "Dataset",
           "meta_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1310078101",
@@ -9696,7 +9749,10 @@
         "args": {
           "unzip": "True"
         },
-        "supplementary": {},
+        "supplementary": {
+          "13100774_MetaData.csv": "Table metadata",
+          "13100774_footnotes.txt": "Table footnotes"
+        },
         "metadata": {
           "meta_name": "Dataset",
           "meta_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1310077401",
@@ -9720,7 +9776,10 @@
         "args": {
           "unzip": "True"
         },
-        "supplementary": {},
+        "supplementary": {
+          "13100775_MetaData.csv": "Table metadata",
+          "13100775_footnotes.txt": "Table footnotes"
+        },
         "metadata": {
           "meta_name": "Dataset",
           "meta_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1310077501",
@@ -10827,7 +10886,9 @@
         "file_ext": "json",
         "dl_fun": "dl_file",
         "args": {},
-        "supplementary": {},
+        "supplementary": {
+          "definitions.txt": "School dashboard definitions and data notes"
+        },
         "metadata": {
           "meta_name": "COVID education statistics summary",
           "meta_url": "https://experience.arcgis.com/experience/6e7af13b3ffb447a99734b0119b169d3/",
@@ -10849,7 +10910,9 @@
         "file_ext": "json",
         "dl_fun": "dl_file",
         "args": {},
-        "supplementary": {},
+        "supplementary": {
+          "definitions.txt": "School dashboard definitions and data notes"
+        },
         "metadata": {
           "meta_name": "COVID education cases last 2 weeks",
           "meta_url": "https://experience.arcgis.com/experience/6e7af13b3ffb447a99734b0119b169d3/",
@@ -11522,7 +11585,9 @@
         "file_ext": "json",
         "dl_fun": "dl_file",
         "args": {},
-        "supplementary": {},
+        "supplementary": {
+          "definitions.txt": "School dashboard definitions and data notes"
+        },
         "metadata": {
           "meta_name": "Manitoba school divisions",
           "meta_url": "https://experience.arcgis.com/experience/6e7af13b3ffb447a99734b0119b169d3/",
@@ -14444,7 +14509,9 @@
         "file_ext": "xlsx",
         "dl_fun": "dl_file",
         "args": {},
-        "supplementary": {},
+        "supplementary": {
+          "Technical Notes_Race and Income COVID-19 Data.docx": "Technical notes on ethno-racial identity and income (September 2020)"
+        },
         "metadata": {
           "meta_name": "Dataset",
           "meta_url": "https://www.toronto.ca/home/covid-19/covid-19-latest-city-of-toronto-news/covid-19-pandemic-data/covid-19-ethno-racial-group-income-infection-data/",
@@ -14469,7 +14536,11 @@
         "file_ext": "csv",
         "dl_fun": "dl_file",
         "args": {},
-        "supplementary": {},
+        "supplementary": {
+          "Ottawa-COVID-19-Monitoring-Dashboard_Technical-Notes_20200828.pdf": "Technical notes on core indicators (August 2020)",
+          "Ottawas-COVID-19-Dashboard-User-Guide_V2_EN.pdf": "Dashboard user guide",
+          "Ottawas-Core-Indicators-for-COVID-19-Monitoring-Dashboard---Overall-Status-Assessment.pdf": "Status assessment criteria for core indicators (September 2020)"
+        },
         "metadata": {
           "meta_name": "Cases and deaths",
           "meta_url": "https://www.ottawapublichealth.ca/en/reports-research-and-statistics/daily-covid19-dashboard.aspx",
@@ -14492,7 +14563,11 @@
         "file_ext": "csv",
         "dl_fun": "dl_file",
         "args": {},
-        "supplementary": {},
+        "supplementary": {
+          "Ottawa-COVID-19-Monitoring-Dashboard_Technical-Notes_20200828.pdf": "Technical notes on core indicators (August 2020)",
+          "Ottawas-COVID-19-Dashboard-User-Guide_V2_EN.pdf": "Dashboard user guide",
+          "Ottawas-Core-Indicators-for-COVID-19-Monitoring-Dashboard---Overall-Status-Assessment.pdf": "Status assessment criteria for core indicators (September 2020)"
+        },
         "metadata": {
           "meta_name": "Outbreaks in healthcare institutions",
           "meta_url": "https://www.ottawapublichealth.ca/en/reports-research-and-statistics/daily-covid19-dashboard.aspx",
@@ -14515,7 +14590,11 @@
         "file_ext": "csv",
         "dl_fun": "dl_file",
         "args": {},
-        "supplementary": {},
+        "supplementary": {
+          "Ottawa-COVID-19-Monitoring-Dashboard_Technical-Notes_20200828.pdf": "Technical notes on core indicators (August 2020)",
+          "Ottawas-COVID-19-Dashboard-User-Guide_V2_EN.pdf": "Dashboard user guide",
+          "Ottawas-Core-Indicators-for-COVID-19-Monitoring-Dashboard---Overall-Status-Assessment.pdf": "Status assessment criteria for core indicators (September 2020)"
+        },
         "metadata": {
           "meta_name": "Hospitalization data",
           "meta_url": "https://www.ottawapublichealth.ca/en/reports-research-and-statistics/daily-covid19-dashboard.aspx",
@@ -14629,7 +14708,9 @@
         "file_ext": "csv",
         "dl_fun": "dl_file",
         "args": {},
-        "supplementary": {},
+        "supplementary": {
+          "schoolcovidtesting_data_dictionary.xlsx": "Data dictionary (English and French)"
+        },
         "metadata": {
           "meta_name": "School Targeted Testing Summary",
           "meta_url": "https://data.ontario.ca/dataset/summary-of-cases-in-schools",
@@ -14651,7 +14732,9 @@
         "file_ext": "csv",
         "dl_fun": "dl_file",
         "args": {},
-        "supplementary": {},
+        "supplementary": {
+          "schoolcovidtesting_data_dictionary.xlsx": "Data dictionary (English and French)"
+        },
         "metadata": {
           "meta_name": "School Targeted Testing Sites",
           "meta_url": "https://data.ontario.ca/dataset/summary-of-cases-in-schools",
@@ -14673,7 +14756,9 @@
         "file_ext": "csv",
         "dl_fun": "dl_file",
         "args": {},
-        "supplementary": {},
+        "supplementary": {
+          "schoolcovidtesting_data_dictionary.xlsx": "Data dictionary (English and French)"
+        },
         "metadata": {
           "meta_name": "School Targeted Testing Partners",
           "meta_url": "https://data.ontario.ca/dataset/summary-of-cases-in-schools",
@@ -15317,7 +15402,9 @@
         "file_ext": "csv",
         "dl_fun": "dl_file",
         "args": {},
-        "supplementary": {},
+        "supplementary": {
+          "techdoc_correctionalcovid19testing.txt": "Notes on counting tests and positive results (English and French)"
+        },
         "metadata": {
           "meta_name": "Dataset",
           "meta_url": "https://data.ontario.ca/dataset/covid-19-testing-of-inmates-in-ontario-s-correctional-institutions",
@@ -15503,7 +15590,9 @@
         "file_ext": "xlsx",
         "dl_fun": "dl_file",
         "args": {},
-        "supplementary": {},
+        "supplementary": {
+          "External Dashboard Technical Notes.DOCX.pdf": "Dashboard summary and technical notes (October 2020)"
+        },
         "metadata": {
           "meta_name": "Testing Data",
           "meta_url": "https://www.toronto.ca/home/covid-19/covid-19-latest-city-of-toronto-news/covid-19-pandemic-data/covid-19-neighbourhood-maps-data/",
@@ -15526,7 +15615,9 @@
         "file_ext": "xlsx",
         "dl_fun": "dl_file",
         "args": {},
-        "supplementary": {},
+        "supplementary": {
+          "External Dashboard Technical Notes.DOCX.pdf": "Dashboard summary and technical notes (October 2020)"
+        },
         "metadata": {
           "meta_name": "Case Data",
           "meta_url": "https://www.toronto.ca/home/covid-19/covid-19-latest-city-of-toronto-news/covid-19-pandemic-data/covid-19-neighbourhood-maps-data/",
@@ -15549,7 +15640,9 @@
         "file_ext": "xlsx",
         "dl_fun": "dl_file",
         "args": {},
-        "supplementary": {},
+        "supplementary": {
+          "Toronto COVID-19 Monitoring Dashboard_EXTERNAL Technical Notes_FINAL.pdf": "Monitoring dashboard technical notes (September 2020)"
+        },
         "metadata": {
           "meta_name": "Dataset",
           "meta_url": "https://www.toronto.ca/home/covid-19/covid-19-latest-city-of-toronto-news/covid-19-pandemic-data/covid-19-monitoring-dashboard-data/",
@@ -15804,7 +15897,11 @@
         "file_ext": "csv",
         "dl_fun": "dl_file",
         "args": {},
-        "supplementary": {},
+        "supplementary": {
+          "Ottawa-COVID-19-Monitoring-Dashboard_Technical-Notes_20200828.pdf": "Technical notes on core indicators (August 2020)",
+          "Ottawas-COVID-19-Dashboard-User-Guide_V2_EN.pdf": "Dashboard user guide",
+          "Ottawas-Core-Indicators-for-COVID-19-Monitoring-Dashboard---Overall-Status-Assessment.pdf": "Status assessment criteria for core indicators (September 2020)"
+        },
         "metadata": {
           "meta_name": "Estimated Reproduction Number in Ottawa",
           "meta_url": "https://www.ottawapublichealth.ca/en/reports-research-and-statistics/daily-covid19-dashboard.aspx",
@@ -16056,7 +16153,9 @@
         "file_ext": "xlsx",
         "dl_fun": "dl_file",
         "args": {},
-        "supplementary": {},
+        "supplementary": {
+          "Workplace Outbreak Dashboard_Technical Notes.pdf": "Technical notes on community and workplace outbreaks (January 2021)"
+        },
         "metadata": {
           "meta_name": "Dataset",
           "meta_url": "https://www.toronto.ca/home/covid-19/covid-19-latest-city-of-toronto-news/covid-19-pandemic-data/covid-19-active-outbreaks-data/",
@@ -16300,7 +16399,9 @@
         "file_ext": "xlsx",
         "dl_fun": "dl_file",
         "args": {},
-        "supplementary": {},
+        "supplementary": {
+          "External Dashboard Technical Notes.DOCX.pdf": "Dashboard summary and technical notes (October 2020)"
+        },
         "metadata": {
           "meta_name": "Dataset",
           "meta_url": "https://www.toronto.ca/home/covid-19/covid-19-latest-city-of-toronto-news/covid-19-pandemic-data/covid-19-weekday-status-of-cases-data/",
@@ -16325,7 +16426,9 @@
         "file_ext": "xlsx",
         "dl_fun": "dl_file",
         "args": {},
-        "supplementary": {},
+        "supplementary": {
+          "External Dashboard Technical Notes.DOCX.pdf": "Dashboard summary and technical notes (October 2020)"
+        },
         "metadata": {
           "meta_name": "Dataset",
           "meta_url": "https://www.toronto.ca/home/covid-19/covid-19-latest-city-of-toronto-news/covid-19-pandemic-data/covid-19-epidemiological-summary-of-cases-data/",
@@ -16523,7 +16626,9 @@
         "file_ext": "csv",
         "dl_fun": "dl_file",
         "args": {},
-        "supplementary": {},
+        "supplementary": {
+          "ltc_dictionary.xlsx": "Data dictionary (English and French)"
+        },
         "metadata": {
           "meta_name": "Active outbreaks",
           "meta_url": "https://data.ontario.ca/dataset/long-term-care-home-covid-19-data",
@@ -16545,7 +16650,9 @@
         "file_ext": "csv",
         "dl_fun": "dl_file",
         "args": {},
-        "supplementary": {},
+        "supplementary": {
+          "ltc_dictionary.xlsx": "Data dictionary (English and French)"
+        },
         "metadata": {
           "meta_name": "Resolved outbreaks",
           "meta_url": "https://data.ontario.ca/dataset/long-term-care-home-covid-19-data",
@@ -16567,7 +16674,9 @@
         "file_ext": "csv",
         "dl_fun": "dl_file",
         "args": {},
-        "supplementary": {},
+        "supplementary": {
+          "ltc_dictionary.xlsx": "Data dictionary (English and French)"
+        },
         "metadata": {
           "meta_name": "Summary data",
           "meta_url": "https://data.ontario.ca/dataset/long-term-care-home-covid-19-data",
@@ -16611,7 +16720,9 @@
         "file_ext": "csv",
         "dl_fun": "dl_file",
         "args": {},
-        "supplementary": {},
+        "supplementary": {
+          "covidtesting_data_dictionary.xlsx": "Data dictionary (English and French)"
+        },
         "metadata": {
           "meta_name": "Status of COVID-19 cases in Ontario",
           "meta_url": "https://data.ontario.ca/dataset/status-of-covid-19-cases-in-ontario",
@@ -18970,7 +19081,9 @@
         "file_ext": "csv",
         "dl_fun": "dl_file",
         "args": {},
-        "supplementary": {},
+        "supplementary": {
+          "listevariables_notesmetho_vaccination_20210514.pdf": "Vaccination variables and methodological notes (French)"
+        },
         "metadata": {
           "meta_name": "Upcoming first dose appointments by region of administration",
           "meta_url": "https://www.donneesquebec.ca/recherche/dataset/covid-19-portrait-quotidien-de-la-vaccination",
@@ -18992,7 +19105,9 @@
         "file_ext": "csv",
         "dl_fun": "dl_file",
         "args": {},
-        "supplementary": {},
+        "supplementary": {
+          "listevariables_notesmetho_vaccination_20210514.pdf": "Vaccination variables and methodological notes (French)"
+        },
         "metadata": {
           "meta_name": "Upcoming 1st dose appointments by age group",
           "meta_url": "https://www.donneesquebec.ca/recherche/dataset/covid-19-portrait-quotidien-de-la-vaccination",
@@ -19655,7 +19770,9 @@
           "rand_url": "True",
           "user": "True"
         },
-        "supplementary": {},
+        "supplementary": {
+          "Observation_FAC_CHSLD.pdf": "Canadian Armed Forces observations on Montréal-area CHSLDs (French, May 2020)"
+        },
         "metadata": {
           "meta_name": "Status report on confirmed cases and deaths by CHSLD",
           "meta_url": "https://www.quebec.ca/sante/problemes-de-sante/a-z/coronavirus-2019/situation-coronavirus-quebec/",

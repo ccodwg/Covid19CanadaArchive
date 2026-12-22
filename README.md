@@ -11,6 +11,7 @@ All code in this repository is covered by the [MIT License](https://github.com/c
 Table of contents:
 
 * [Accessing the data](#accessing-the-data)
+  * [Supplementary files](#supplementary-files)
 * [Extra datasets](#extra-datasets)
 * [Recommended citation](#recommended-citation)
 * [Notes about the archive](#notes-about-the-archive)
@@ -28,6 +29,24 @@ Additionally, a complete copy of the the file index is available as a [SQLite da
 ```
 https://archive.org/download/cc19da_{uuid}/cc19da_{uuid}.zip/{file_name}
 ```
+
+### Supplementary files
+
+Some datasets include data dictionaries, technical notes or user guides in the `supplementary/` directory of their Internet Archive ZIP file. These files are not included in the historical file index (`index.db`). The Archive also preserves some documentation as separate datasets with their own UUIDs.
+
+In [`datasets.json`](datasets.json), the keys of the `supplementary` object are exact file paths relative to `supplementary/` and the values are short descriptions. An empty object (`{}`) means no supplementary files are listed for that dataset. For example, the COVID-19 epidemiology update includes two data dictionaries:
+
+```json
+{
+  "uuid": "5bd8bfe4-b332-4bc6-90ad-fec7ec7f9cfb",
+  "supplementary": {
+    "covid19-data-dictionary.csv": "Data dictionary (English)",
+    "covid19-dictionnaire-de-donnees.csv": "Data dictionary (French)"
+  }
+}
+```
+
+For a direct download, replace `{file_name}` in the URL pattern above with the URL-encoded path inside the ZIP, including `supplementary/`. Encode slashes as `%2F` and spaces as `%20`. For example, the [English data dictionary](https://archive.org/download/cc19da_5bd8bfe4-b332-4bc6-90ad-fec7ec7f9cfb/cc19da_5bd8bfe4-b332-4bc6-90ad-fec7ec7f9cfb.zip/supplementary%2Fcovid19-data-dictionary.csv) uses `supplementary%2Fcovid19-data-dictionary.csv`.
 
 ## Extra datasets
 
