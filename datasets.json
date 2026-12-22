@@ -1336,7 +1336,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Canada"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The archived JSON file from 2021-09-14 is empty."
+        }
       },
       {
         "id_name": "CAN - COVID-19 epidemiology update (Update time)",
@@ -1469,7 +1471,7 @@
           "meta_group_1": "Canada"
         },
         "notes": {
-          "notes_data": "Consensed data note from PHAC: On December 5, 2022, we changed surveillance systems for monitoring laboratory testing of SARS-CoV-2, the virus that causes COVID-19. We now use the Respiratory Virus Detection Surveillance System (RVDSS), which is a longstanding surveillance system that collects data from laboratories across Canada on the number of tests performed and the number of positive tests for respiratory viruses. Before December 5, we used the System for Analyzing Laboratory Test counts (SALT), which was set up early in the COVID-19 pandemic to monitor daily SARS-CoV-2 testing volumes and percent of positive tests. RVDSS data on COVID-19 is available starting the week of August 28, 2022, and SALT data is available starting February 1, 2020. The data from the two systems are not directly comparable. Test positivity is higher in RVDSS than SALT. This is because tests reported to RVDSS are usually collected for clinical investigations, meaning people with symptoms or exposure to COVID-19, resulting in a higher proportion of positive tests. The number of laboratories participating in RVDSS can vary week to week and across provinces and territories. As a result, the numbers of tests performed cannot be directly compared between provinces and territories. The number of tests reported may be used to add context to interpret weekly percent positivity."
+          "notes_data": "Condensed data note from PHAC: On December 5, 2022, we changed surveillance systems for monitoring laboratory testing of SARS-CoV-2, the virus that causes COVID-19. We now use the Respiratory Virus Detection Surveillance System (RVDSS), which is a longstanding surveillance system that collects data from laboratories across Canada on the number of tests performed and the number of positive tests for respiratory viruses. Before December 5, we used the System for Analyzing Laboratory Test counts (SALT), which was set up early in the COVID-19 pandemic to monitor daily SARS-CoV-2 testing volumes and percent of positive tests. RVDSS data on COVID-19 is available starting the week of August 28, 2022, and SALT data is available starting February 1, 2020. The data from the two systems are not directly comparable. Test positivity is higher in RVDSS than SALT. This is because tests reported to RVDSS are usually collected for clinical investigations, meaning people with symptoms or exposure to COVID-19, resulting in a higher proportion of positive tests. The number of laboratories participating in RVDSS can vary week to week and across provinces and territories. As a result, the numbers of tests performed cannot be directly compared between provinces and territories. The number of tests reported may be used to add context to interpret weekly percent positivity."
         }
       },
       {
@@ -2174,7 +2176,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Canada"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "Cumulative number and percentage of people aged 5 years and older who received a COVID-19 booster dose, by vaccine product received for their most recent booster. Percentages are based on people who completed a primary series."
+        }
       },
       {
         "id_name": "CAN - Vaccination coverage: Vaccination coverage by province",
@@ -2287,9 +2291,7 @@
           "meta_licence_url": "",
           "meta_group_1": "Canada"
         },
-        "notes": {
-          "notes_data": "Describes the cumulative percent of people 5 years and older who have received booster doses of a COVID-19 vaccine among those who completed a primary series in by last vaccine product received."
-        }
+        "notes": {}
       },
       {
         "id_name": "CAN - COVID-19 vaccination in Canada: Technical notes (webpage) (FR)",
@@ -4618,7 +4620,7 @@
           "meta_group_2": "Toronto"
         },
         "notes": {
-          "notes_data": "Data are extracted at 3 PM on the Monday of a given week and posted by Wednesday."
+          "notes_data": "Data are extracted at 3 PM on the Monday of a given week and posted by Wednesday. Starting on 2022-07-27, archived files have the .xlsx extension even though some contain CSV data, including the file from 2022-08-02."
         }
       },
       {
@@ -5493,7 +5495,9 @@
           "meta_group_1": "Ontario",
           "meta_group_2": "Public Health Units"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The archived copy of this webpage from 2022-03-26 is empty."
+        }
       },
       {
         "id_name": "ON - Windsor-Essex (PHU) - COVID-19 data (webpage)",
@@ -5519,7 +5523,9 @@
           "meta_group_1": "Ontario",
           "meta_group_2": "Public Health Units"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The archived copy of this webpage from 2022-04-24 is empty."
+        }
       },
       {
         "id_name": "ON - Windsor-Essex (PHU) - COVID-19 data - cases (webpage)",
@@ -5890,7 +5896,7 @@
         "notes": {}
       },
       {
-        "id_name": "Portrait des doses administrées par région de résidence de la personne vaccinée",
+        "id_name": "QC - Portrait des doses administrées par région de résidence de la personne vaccinée",
         "uuid": "7488f606-edd6-494c-a893-e6302b1daabd",
         "active": "True",
         "url": "https://msss.gouv.qc.ca/professionnels/statistiques/documents/covid19/COVID19_Qc_Vaccination_RegionResidence.csv",
@@ -6061,7 +6067,7 @@
         "id_name": "QC - Méthodologie des données COVID-19 (INSPQ webpage)",
         "uuid": "d7755d87-163a-4172-984a-4d440b00f317",
         "active": "True",
-        "url": "hhttps://www.inspq.qc.ca/covid-19/donnees/methodologie",
+        "url": "https://www.inspq.qc.ca/covid-19/donnees/methodologie",
         "dir_parent": "qc",
         "dir_file": "inspq-data-methodology-webpage",
         "file_name": "inspq-data-methodology-webpage",
@@ -6074,13 +6080,15 @@
         "supplementary": {},
         "metadata": {
           "meta_name": "Webpage",
-          "meta_url": "hhttps://www.inspq.qc.ca/covid-19/donnees/methodologie",
+          "meta_url": "https://www.inspq.qc.ca/covid-19/donnees/methodologie",
           "meta_url_name": "Méthodologie des données COVID-19 (INSPQ)",
           "meta_licence": "",
           "meta_licence_url": "",
           "meta_group_1": "Quebec"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "All 112 archived copies of this webpage are empty because the original download URL began with 'hhttps://'."
+        }
       },
       {
         "id_name": "QC - Données COVID-19 au Québec (INSPQ webpage)",
@@ -7599,7 +7607,7 @@
           "meta_group_1": "British Columbia"
         },
         "notes": {
-          "notes_data": "Warning: some early files are .png screenshots and named differently. Vancouver Coastal reported its first school outbreak on 2020-09-22. However, due to a change in the page format, the first day these data were captured in the dataset was 2020-10-05. Screenshots prior to this date ommit the list of schools. However, it is unlikely that any schools were removed from the list prior to it first being captured on 2020-10-05."
+          "notes_data": "Warning: some early files are .png screenshots and named differently. Vancouver Coastal reported its first school outbreak on 2020-09-22. However, due to a change in the page format, the first day these data were captured in the dataset was 2020-10-05. Screenshots prior to this date omit the list of schools. However, it is unlikely that any schools were removed from the list prior to it first being captured on 2020-10-05."
         }
       },
       {
@@ -7669,7 +7677,7 @@
         "args": {},
         "supplementary": {},
         "metadata": {
-          "meta_name": "Public exposures webpage screenshot",
+          "meta_name": "Public exposures webpage (early screenshots)",
           "meta_url": "http://www.bccdc.ca/health-info/diseases-conditions/covid-19/public-exposures",
           "meta_url_name": "COVID-19 Public Exposures",
           "meta_licence": "",
@@ -7677,7 +7685,7 @@
           "meta_group_1": "British Columbia"
         },
         "notes": {
-          "notes_data": "Warning: some early files are .png screenshots and named differently."
+          "notes_data": "Through 2021-11-14, this webpage was archived as .png screenshots with file names beginning with 'public-exposures-screenshot'. From 2021-11-15 onward, it was archived as HTML."
         }
       },
       {
@@ -7731,7 +7739,7 @@
           "meta_group_1": "British Columbia"
         },
         "notes": {
-          "notes_data": "Warning: some early files are .png screenshots and named differently."
+          "notes_data": "Warning: some early files are .png screenshots and named differently. The archived copy of this webpage from 2021-10-17 is empty."
         }
       },
       {
@@ -7755,7 +7763,7 @@
           "meta_group_1": "British Columbia"
         },
         "notes": {
-          "notes_data": "Warning: some early files are .png screenshots and named differently. 2021-12-30: New URL ('https://www.islandhealth.ca/news/covid-19-outbreaks') covers outbreaks only. However, exposure URL ('https://www.islandhealth.ca/news/covid-19-exposures') has not had an updated since February 2021."
+          "notes_data": "Warning: some early files are .png screenshots and named differently. 2021-12-30: New URL ('https://www.islandhealth.ca/news/covid-19-outbreaks') covers outbreaks only. However, exposure URL ('https://www.islandhealth.ca/news/covid-19-exposures') has not had an update since February 2021."
         }
       },
       {
@@ -7779,7 +7787,7 @@
           "meta_group_1": "British Columbia"
         },
         "notes": {
-          "notes_data": "Warning: some early files are .png screenshots and named differently."
+          "notes_data": "Warning: some early files are .png screenshots and named differently. All 38 archived copies of this webpage from 2021-01-28 to 2021-03-06 are empty."
         }
       },
       {
@@ -7830,7 +7838,9 @@
           "meta_licence_url": "",
           "meta_group_1": "British Columbia"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "All 130 archived copies of this webpage from 2022-07-14 to 2022-11-20 are empty."
+        }
       },
       {
         "id_name": "BC - BCCDC COVID-19 Surveillance Dashboard - Outcomes by Vax 2 (webpage)",
@@ -7855,7 +7865,9 @@
           "meta_licence_url": "",
           "meta_group_1": "British Columbia"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "All 179 archived copies of this webpage from 2022-05-26 to 2022-11-20 are empty."
+        }
       },
       {
         "id_name": "BC - BCCDC COVID-19 Surveillance Dashboard - Vax Donut Charts (webpage)",
@@ -7880,7 +7892,9 @@
           "meta_licence_url": "",
           "meta_group_1": "British Columbia"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "All 172 archived copies of this webpage from 2022-06-02 to 2022-11-20 are empty."
+        }
       },
       {
         "id_name": "BC - BCCDC COVID-19 Surveillance Dashboard - Vax by Age (webpage)",
@@ -7905,7 +7919,9 @@
           "meta_licence_url": "",
           "meta_group_1": "British Columbia"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "All 25 archived copies of this webpage from 2022-10-27 to 2022-11-20 are empty."
+        }
       },
       {
         "id_name": "BC - BCCDC COVID-19 Surveillance Dashboard - Vax Progress (webpage)",
@@ -8080,7 +8096,9 @@
           "meta_licence_url": "",
           "meta_group_1": "British Columbia"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "All 172 archived copies of this webpage from 2022-06-02 to 2022-11-20 are empty."
+        }
       },
       {
         "id_name": "BC - BCCDC COVID-19 Surveillance Dashboard - Data Notes (webpage)",
@@ -8105,7 +8123,9 @@
           "meta_licence_url": "",
           "meta_group_1": "British Columbia"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "All 276 archived copies of this webpage from 2022-02-18 to 2022-11-20 are empty."
+        }
       },
       {
         "id_name": "BC - Weekly COVID-19 case counts by Local Health Area (LHA) maps (2020)",
@@ -8240,7 +8260,7 @@
           "meta_group_1": "British Columbia"
         },
         "notes": {
-          "notes_data": "Early versions of the map contained covered the last 14 days of data; later versions of the map covered the last 7 days of data. Date in the file name assumes the final date covered by the map was the date the map was released."
+          "notes_data": "Early versions of the map covered the last 14 days of data; later versions of the map covered the last 7 days of data. Date in the file name assumes the final date covered by the map was the date the map was released."
         }
       },
       {
@@ -8560,7 +8580,7 @@
         "notes": {}
       },
       {
-        "id_name": "BC - Dashboard case time series by Health Service Delivery Area (Interior) (up to 2022-10-08)",
+        "id_name": "BC - Dashboard case time series by Regional Health Authority (Interior, all Health Service Delivery Areas combined) (up to 2022-10-08)",
         "uuid": "a8637b6c-babf-48cd-aeab-2f38c713f596",
         "active": "False",
         "url": "https://services1.arcgis.com/xeMpV7tU1t4KD3Ei/arcgis/rest/services/BCCOVID19_Dashboard_Regional_Summary_Data/FeatureServer/0/query?f=json&where=(HA=%27Interior%27%20and%20HSDA=%27All%27%20and%20Date%3C=timestamp%20%272022-10-08%2007%3A00%3A00%27)&returnGeometry=false&outFields=*&orderByFields=Date%20desc",
@@ -8572,7 +8592,7 @@
         "args": {},
         "supplementary": {},
         "metadata": {
-          "meta_name": "Dashboard case time series by Health Service Delivery Area (Interior) (up to 2022-10-08)",
+          "meta_name": "Dashboard case time series by Regional Health Authority (Interior, all Health Service Delivery Areas combined) (up to 2022-10-08)",
           "meta_url": "https://experience.arcgis.com/experience/a6f23959a8b14bfa989e3cda29297ded",
           "meta_url_name": "British Columbia COVID-19 Dashboard",
           "meta_licence": "",
@@ -8584,7 +8604,7 @@
         }
       },
       {
-        "id_name": "BC - Dashboard case time series by Health Service Delivery Area (Fraser) (up to 2022-10-08)",
+        "id_name": "BC - Dashboard case time series by Regional Health Authority (Fraser, all Health Service Delivery Areas combined) (up to 2022-10-08)",
         "uuid": "f7cd5492-f23b-45a5-9d9b-118ac2b47529",
         "active": "False",
         "url": "https://services1.arcgis.com/xeMpV7tU1t4KD3Ei/arcgis/rest/services/BCCOVID19_Dashboard_Regional_Summary_Data/FeatureServer/0/query?f=json&where=(HA=%27Fraser%27%20and%20HSDA=%27All%27%20and%20Date%3C=timestamp%20%272022-10-08%2007%3A00%3A00%27)&returnGeometry=false&outFields=*&orderByFields=Date%20desc",
@@ -8596,7 +8616,7 @@
         "args": {},
         "supplementary": {},
         "metadata": {
-          "meta_name": "Dashboard case time series by Health Service Delivery Area (Fraser) (up to 2022-10-08)",
+          "meta_name": "Dashboard case time series by Regional Health Authority (Fraser, all Health Service Delivery Areas combined) (up to 2022-10-08)",
           "meta_url": "https://experience.arcgis.com/experience/a6f23959a8b14bfa989e3cda29297ded",
           "meta_url_name": "British Columbia COVID-19 Dashboard",
           "meta_licence": "",
@@ -8608,7 +8628,7 @@
         }
       },
       {
-        "id_name": "BC - Dashboard case time series by Health Service Delivery Area (Vancouver Coastal) (up to 2022-10-08)",
+        "id_name": "BC - Dashboard case time series by Regional Health Authority (Vancouver Coastal, all Health Service Delivery Areas combined) (up to 2022-10-08)",
         "uuid": "1ad7ef1b-1b02-4d5c-aec2-4923ea100e97",
         "active": "False",
         "url": "https://services1.arcgis.com/xeMpV7tU1t4KD3Ei/arcgis/rest/services/BCCOVID19_Dashboard_Regional_Summary_Data/FeatureServer/0/query?f=json&where=(HA=%27Vancouver%20Coastal%27%20and%20HSDA=%27All%27%20and%20Date%3C=timestamp%20%272022-10-08%2007%3A00%3A00%27)&returnGeometry=false&outFields=*&orderByFields=Date%20desc",
@@ -8620,7 +8640,7 @@
         "args": {},
         "supplementary": {},
         "metadata": {
-          "meta_name": "Dashboard case time series by Health Service Delivery Area (Vancouver Coastal) (up to 2022-10-08)",
+          "meta_name": "Dashboard case time series by Regional Health Authority (Vancouver Coastal, all Health Service Delivery Areas combined) (up to 2022-10-08)",
           "meta_url": "https://experience.arcgis.com/experience/a6f23959a8b14bfa989e3cda29297ded",
           "meta_url_name": "British Columbia COVID-19 Dashboard",
           "meta_licence": "",
@@ -8632,7 +8652,7 @@
         }
       },
       {
-        "id_name": "BC - Dashboard case time series by Health Service Delivery Area (Vancouver Island) (up to 2022-10-08)",
+        "id_name": "BC - Dashboard case time series by Regional Health Authority (Vancouver Island, all Health Service Delivery Areas combined) (up to 2022-10-08)",
         "uuid": "89b48da6-bed9-4cd4-824c-8b6d82ffba24",
         "active": "False",
         "url": "https://services1.arcgis.com/xeMpV7tU1t4KD3Ei/arcgis/rest/services/BCCOVID19_Dashboard_Regional_Summary_Data/FeatureServer/0/query?f=json&where=(HA=%27Vancouver%20Island%27%20and%20HSDA=%27All%27%20and%20Date%3C=timestamp%20%272022-10-08%2007%3A00%3A00%27)&returnGeometry=false&outFields=*&orderByFields=Date%20desc",
@@ -8644,7 +8664,7 @@
         "args": {},
         "supplementary": {},
         "metadata": {
-          "meta_name": "Dashboard case time series by Health Service Delivery Area (Vancouver Island) (up to 2022-10-08)",
+          "meta_name": "Dashboard case time series by Regional Health Authority (Vancouver Island, all Health Service Delivery Areas combined) (up to 2022-10-08)",
           "meta_url": "https://experience.arcgis.com/experience/a6f23959a8b14bfa989e3cda29297ded",
           "meta_url_name": "British Columbia COVID-19 Dashboard",
           "meta_licence": "",
@@ -8656,7 +8676,7 @@
         }
       },
       {
-        "id_name": "BC - Dashboard case time series by Health Service Delivery Area (Northern) (up to 2022-10-08)",
+        "id_name": "BC - Dashboard case time series by Regional Health Authority (Northern, all Health Service Delivery Areas combined) (up to 2022-10-08)",
         "uuid": "def3aca2-3595-4d70-a5d2-d51f78912dda",
         "active": "False",
         "url": "https://services1.arcgis.com/xeMpV7tU1t4KD3Ei/arcgis/rest/services/BCCOVID19_Dashboard_Regional_Summary_Data/FeatureServer/0/query?f=json&where=(HA=%27Northern%27%20and%20HSDA=%27All%27%20and%20Date%3C=timestamp%20%272022-10-08%2007%3A00%3A00%27)&returnGeometry=false&outFields=*&orderByFields=Date%20desc",
@@ -8668,7 +8688,7 @@
         "args": {},
         "supplementary": {},
         "metadata": {
-          "meta_name": "Dashboard case time series by Health Service Delivery Area (Northern) (up to 2022-10-08)",
+          "meta_name": "Dashboard case time series by Regional Health Authority (Northern, all Health Service Delivery Areas combined) (up to 2022-10-08)",
           "meta_url": "https://experience.arcgis.com/experience/a6f23959a8b14bfa989e3cda29297ded",
           "meta_url_name": "British Columbia COVID-19 Dashboard",
           "meta_licence": "",
@@ -8704,7 +8724,7 @@
         }
       },
       {
-        "id_name": "BC - Dashboard case time series by Health Service Delivery Area (Interior) (2022-10-09 and later)",
+        "id_name": "BC - Dashboard case time series by Regional Health Authority (Interior, all Health Service Delivery Areas combined) (2022-10-09 and later)",
         "uuid": "878c0e41-ec21-4bd5-87e8-3b4a5969de84",
         "active": "False",
         "url": "https://services1.arcgis.com/xeMpV7tU1t4KD3Ei/arcgis/rest/services/BCCOVID19_Dashboard_Regional_Summary_Data/FeatureServer/0/query?f=json&where=(HA=%27Interior%27%20and%20HSDA=%27All%27%20and%20Date%3Etimestamp%20%272022-10-08%2007%3A00%3A00%27)&returnGeometry=false&outFields=*&orderByFields=Date%20desc",
@@ -8716,7 +8736,7 @@
         "args": {},
         "supplementary": {},
         "metadata": {
-          "meta_name": "Dashboard case time series by Health Service Delivery Area (Interior) (2022-10-09 and later)",
+          "meta_name": "Dashboard case time series by Regional Health Authority (Interior, all Health Service Delivery Areas combined) (2022-10-09 and later)",
           "meta_url": "https://experience.arcgis.com/experience/a6f23959a8b14bfa989e3cda29297ded",
           "meta_url_name": "British Columbia COVID-19 Dashboard",
           "meta_licence": "",
@@ -8728,7 +8748,7 @@
         }
       },
       {
-        "id_name": "BC - Dashboard case time series by Health Service Delivery Area (Fraser) (2022-10-09 and later)",
+        "id_name": "BC - Dashboard case time series by Regional Health Authority (Fraser, all Health Service Delivery Areas combined) (2022-10-09 and later)",
         "uuid": "29c5a1e0-2f4d-409d-b10a-d6a62caad835",
         "active": "False",
         "url": "https://services1.arcgis.com/xeMpV7tU1t4KD3Ei/arcgis/rest/services/BCCOVID19_Dashboard_Regional_Summary_Data/FeatureServer/0/query?f=json&where=(HA=%27Fraser%27%20and%20HSDA=%27All%27%20and%20Date%3Etimestamp%20%272022-10-08%2007%3A00%3A00%27)&returnGeometry=false&outFields=*&orderByFields=Date%20desc",
@@ -8740,7 +8760,7 @@
         "args": {},
         "supplementary": {},
         "metadata": {
-          "meta_name": "Dashboard case time series by Health Service Delivery Area (Fraser) (2022-10-09 and later)",
+          "meta_name": "Dashboard case time series by Regional Health Authority (Fraser, all Health Service Delivery Areas combined) (2022-10-09 and later)",
           "meta_url": "https://experience.arcgis.com/experience/a6f23959a8b14bfa989e3cda29297ded",
           "meta_url_name": "British Columbia COVID-19 Dashboard",
           "meta_licence": "",
@@ -8752,7 +8772,7 @@
         }
       },
       {
-        "id_name": "BC - Dashboard case time series by Health Service Delivery Area (Vancouver Coastal) (2022-10-09 and later)",
+        "id_name": "BC - Dashboard case time series by Regional Health Authority (Vancouver Coastal, all Health Service Delivery Areas combined) (2022-10-09 and later)",
         "uuid": "635e4440-a4a3-457b-ac0f-7511f567afda",
         "active": "False",
         "url": "https://services1.arcgis.com/xeMpV7tU1t4KD3Ei/arcgis/rest/services/BCCOVID19_Dashboard_Regional_Summary_Data/FeatureServer/0/query?f=json&where=(HA=%27Vancouver%20Coastal%27%20and%20HSDA=%27All%27%20and%20Date%3Etimestamp%20%272022-10-08%2007%3A00%3A00%27)&returnGeometry=false&outFields=*&orderByFields=Date%20desc",
@@ -8764,7 +8784,7 @@
         "args": {},
         "supplementary": {},
         "metadata": {
-          "meta_name": "Dashboard case time series by Health Service Delivery Area (Vancouver Coastal) (2022-10-09 and later)",
+          "meta_name": "Dashboard case time series by Regional Health Authority (Vancouver Coastal, all Health Service Delivery Areas combined) (2022-10-09 and later)",
           "meta_url": "https://experience.arcgis.com/experience/a6f23959a8b14bfa989e3cda29297ded",
           "meta_url_name": "British Columbia COVID-19 Dashboard",
           "meta_licence": "",
@@ -8776,7 +8796,7 @@
         }
       },
       {
-        "id_name": "BC - Dashboard case time series by Health Service Delivery Area (Vancouver Island) (2022-10-09 and later)",
+        "id_name": "BC - Dashboard case time series by Regional Health Authority (Vancouver Island, all Health Service Delivery Areas combined) (2022-10-09 and later)",
         "uuid": "2111db2e-f894-40ad-b7ad-aeea0c851a51",
         "active": "False",
         "url": "https://services1.arcgis.com/xeMpV7tU1t4KD3Ei/arcgis/rest/services/BCCOVID19_Dashboard_Regional_Summary_Data/FeatureServer/0/query?f=json&where=(HA=%27Vancouver%20Island%27%20and%20HSDA=%27All%27%20and%20Date%3Etimestamp%20%272022-10-08%2007%3A00%3A00%27)&returnGeometry=false&outFields=*&orderByFields=Date%20desc",
@@ -8788,7 +8808,7 @@
         "args": {},
         "supplementary": {},
         "metadata": {
-          "meta_name": "Dashboard case time series by Health Service Delivery Area (Vancouver Island) (2022-10-09 and later)",
+          "meta_name": "Dashboard case time series by Regional Health Authority (Vancouver Island, all Health Service Delivery Areas combined) (2022-10-09 and later)",
           "meta_url": "https://experience.arcgis.com/experience/a6f23959a8b14bfa989e3cda29297ded",
           "meta_url_name": "British Columbia COVID-19 Dashboard",
           "meta_licence": "",
@@ -8800,7 +8820,7 @@
         }
       },
       {
-        "id_name": "BC - Dashboard case time series by Health Service Delivery Area (Northern) (2022-10-09 and later)",
+        "id_name": "BC - Dashboard case time series by Regional Health Authority (Northern, all Health Service Delivery Areas combined) (2022-10-09 and later)",
         "uuid": "b8aa2bec-cad8-45cf-901b-79f9f9aad545",
         "active": "False",
         "url": "https://services1.arcgis.com/xeMpV7tU1t4KD3Ei/arcgis/rest/services/BCCOVID19_Dashboard_Regional_Summary_Data/FeatureServer/0/query?f=json&where=(HA=%27Northern%27%20and%20HSDA=%27All%27%20and%20Date%3Etimestamp%20%272022-10-08%2007%3A00%3A00%27)&returnGeometry=false&outFields=*&orderByFields=Date%20desc",
@@ -8812,7 +8832,7 @@
         "args": {},
         "supplementary": {},
         "metadata": {
-          "meta_name": "Dashboard case time series by Health Service Delivery Area (Northern) (2022-10-09 and later)",
+          "meta_name": "Dashboard case time series by Regional Health Authority (Northern, all Health Service Delivery Areas combined) (2022-10-09 and later)",
           "meta_url": "https://experience.arcgis.com/experience/a6f23959a8b14bfa989e3cda29297ded",
           "meta_url_name": "British Columbia COVID-19 Dashboard",
           "meta_licence": "",
@@ -8942,7 +8962,7 @@
           "meta_group_1": "British Columbia"
         },
         "notes": {
-          "notes_data": "Warning: some early files are .png screenshots and named differently."
+          "notes_data": "Warning: some early files are .png screenshots and named differently. The archived copy of this webpage from 2021-10-17 is empty."
         }
       },
       {
@@ -9403,7 +9423,7 @@
         "notes": {}
       },
       {
-        "id_name": "CAN - COVID-19 epidemiology update (Cases by probable expsoure setting by province)",
+        "id_name": "CAN - COVID-19 epidemiology update (Cases by probable exposure setting by province)",
         "uuid": "a29a2831-8a45-49ba-8359-a87c59029185",
         "active": "False",
         "url": "https://health-infobase.canada.ca/src/data/covidLive/covid19-epiSummary-exposureByPT.csv",
@@ -9417,7 +9437,7 @@
         },
         "supplementary": {},
         "metadata": {
-          "meta_name": "Cases by probable expsoure setting by province",
+          "meta_name": "Cases by probable exposure setting by province",
           "meta_url": "https://health-infobase.canada.ca/covid-19/",
           "meta_url_name": "COVID-19 epidemiology update",
           "meta_licence": "",
@@ -9493,7 +9513,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Canada"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "Five archived copies of this webpage are empty (2021-11-30, 2022-07-24, 2022-08-16, 2022-09-24 and 2022-09-29)."
+        }
       },
       {
         "id_name": "CAN - COVID-19 epidemiology update (Cases and deaths by health region time series)",
@@ -9755,7 +9777,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Canada"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The archived CSV files from 2023-01-02, 2023-01-03 and 2023-01-09 are empty."
+        }
       },
       {
         "id_name": "CAN - COVIDTrends (FluWatchers)",
@@ -9922,7 +9946,8 @@
           "meta_licence": "",
           "meta_licence_url": "",
           "meta_group_1": "Canada"
-        }
+        },
+        "notes": {}
       },
       {
         "id_name": "CAN - Canada Border Testing Program: Test result data (Webpage report)",
@@ -9971,7 +9996,8 @@
           "meta_licence": "",
           "meta_licence_url": "",
           "meta_group_1": "Canada"
-        }
+        },
+        "notes": {}
       },
       {
         "id_name": "CAN - Canada Border Testing Program: Test result data (Technical notes report)",
@@ -11077,7 +11103,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Manitoba"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The archived CSV file from 2022-01-25 contains only a blank line."
+        }
       },
       {
         "id_name": "MB - Cases by demographics and RHA",
@@ -11191,7 +11219,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Manitoba"
         },
-        "notes": {}
+        "notes": {
+          "notes_usage": "For 2021-01-28, use 'ases-by-status-and-rha_2021-01-28_22-06.csv'. The file indexed with the initial 'c' is a duplicate."
+        }
       },
       {
         "id_name": "MB - Daily Cases by Status and RHA (official)",
@@ -12151,7 +12181,9 @@
           "meta_licence_url": "",
           "meta_group_1": "New Brunswick"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "All 78 archived copies contain the same data from 2021-12-05."
+        }
       },
       {
         "id_name": "NB - COVID-19 schools 2021",
@@ -13932,7 +13964,7 @@
         "args": {},
         "supplementary": {},
         "metadata": {
-          "meta_name": "Breakthough outcomes",
+          "meta_name": "Breakthrough outcomes",
           "meta_url": "https://experience.arcgis.com/experience/204d6ed723244dfbb763ca3f913c5cad",
           "meta_url_name": "Nova Scotia COVID-19 Dashboard",
           "meta_licence": "",
@@ -14115,7 +14147,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Nova Scotia"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The first 168 archived copies of this webpage (2021-05-12 to 2021-10-23) have the .json extension. The file from 2021-05-12 contains HTML."
+        }
       },
       {
         "id_name": "NS - Nova Scotia COVID-19 Dashboard: Weekly Data",
@@ -14960,7 +14994,9 @@
           "meta_group_1": "Ontario",
           "meta_group_2": "Ottawa"
         },
-        "notes": {}
+        "notes": {
+          "notes_usage": "The first 211 files (2021-06-04 to 2021-12-31) are named using only an underscore and the timestamp (e.g., '_2021-06-04_22-06.json')."
+        }
       },
       {
         "id_name": "ON - Ottawa vaccine dashboard - COVID-19 Vaccinations by Day by Vaccine Type - Residents of Ottawa Vaccinated Outside of Ottawa",
@@ -15592,7 +15628,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Ontario"
         },
-        "notes": {}
+        "notes": {
+          "notes_usage": "The file from 2020-11-19 has an extra underscore before the extension ('covid_alert_positive_uploads_ontario_2020-11-19_12-39_.csv')."
+        }
       },
       {
         "id_name": "ON - Ottawa vaccine dashboard - COVID-19 Vaccine Administration by Vaccine Type by Day in Ottawa (CSV)",
@@ -15823,7 +15861,7 @@
         "notes": {}
       },
       {
-        "id_name": "Public Health Ontario: COVID-19 Data and Surveillance - Daily epidemiologic summary",
+        "id_name": "ON - Public Health Ontario: COVID-19 Data and Surveillance - Daily epidemiologic summary",
         "uuid": "6eee7470-216f-4332-84ab-8d28875688d6",
         "active": "False",
         "url": "https://www.publichealthontario.ca/-/media/documents/ncov/epi/covid-19-daily-epi-summary-report.pdf?sc_lang=en",
@@ -15934,7 +15972,7 @@
           "meta_group_1": "Ontario"
         },
         "notes": {
-          "notes_data": "This file contained hospitalizations and cases until 2021-08-20, when hospitalizations were split into a separate dataset (UUID: 5da7b5e8-4e34-4f51-90f4-37275d978401). On 2021-08-27, case rates per 100,000k were added. This dataset is now a duplicate of UUID: 042826c4-f833-4454-91eb-bbee8701b0dd."
+          "notes_data": "This file contained hospitalizations and cases until 2021-08-20, when hospitalizations were split into a separate dataset (UUID: 5da7b5e8-4e34-4f51-90f4-37275d978401). On 2021-08-27, case rates per 100,000 were added. This dataset is now a duplicate of UUID: 042826c4-f833-4454-91eb-bbee8701b0dd."
         }
       },
       {
@@ -16079,7 +16117,9 @@
           "meta_group_1": "Ontario",
           "meta_group_2": "Public Health Units"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The archived copy of this webpage from 2021-11-28 is empty."
+        }
       },
       {
         "id_name": "ON - How Ontario is responding to COVID-19 (webpage)",
@@ -16245,7 +16285,9 @@
           "meta_group_1": "Ontario",
           "meta_group_2": "Toronto"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "From 2022-06-18 to 2023-02-21, this dataset and 'Daily Status of COVID-19 Cases' (ebad185e-9706-44f4-921e-fc89d5cfa334) were downloaded from the same workbook. The files are identical on all 249 dates."
+        }
       },
       {
         "id_name": "ON - City of Toronto Daily Status of COVID-19 Cases",
@@ -16268,7 +16310,9 @@
           "meta_group_1": "Ontario",
           "meta_group_2": "Toronto"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "From 2022-06-18 to 2023-02-21, this dataset and 'Case & Outbreak Counts' (31a231af-14e0-4610-ba81-c4f3830af9ab) were downloaded from the same workbook. The files are identical on all 249 dates."
+        }
       },
       {
         "id_name": "ON - City of Toronto COVID-19 Summary",
@@ -16291,7 +16335,9 @@
           "meta_group_1": "Ontario",
           "meta_group_2": "Toronto"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "From 2022-06-18 to 2023-02-21, this dataset and 'Hospitalizations & Deaths' (63f6f5a1-717b-437f-80ff-b1737dcc9ca2) were downloaded from the same workbook. The files are identical on 242 of the 249 dates."
+        }
       },
       {
         "id_name": "ON - City of Toronto Hospitalizations & Deaths",
@@ -16314,7 +16360,9 @@
           "meta_group_1": "Ontario",
           "meta_group_2": "Toronto"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "From 2022-06-18 to 2023-02-21, this dataset and 'COVID-19 Summary' (4ded4df6-924f-44c2-be9d-6f6943975e04) were downloaded from the same workbook. The files are identical on 242 of the 249 dates."
+        }
       },
       {
         "id_name": "ON - Toronto COVID-19 Testing Sites (Toronto)",
@@ -16866,7 +16914,7 @@
           "meta_group_2": "Public Health Ontario"
         },
         "notes": {
-          "notes_data": "This set of time series contain tabs for Ontario and various PHUs."
+          "notes_data": "This set of time series contains tabs for Ontario and various PHUs."
         }
       },
       {
@@ -16891,7 +16939,7 @@
           "meta_group_2": "Public Health Ontario"
         },
         "notes": {
-          "notes_data": "This set of time series contain tabs for Ontario and various PHUs."
+          "notes_data": "This set of time series contains tabs for Ontario and various PHUs."
         }
       },
       {
@@ -16916,7 +16964,7 @@
           "meta_group_2": "Public Health Ontario"
         },
         "notes": {
-          "notes_data": "This set of time series contain tabs for Ontario and various PHUs."
+          "notes_data": "This set of time series contains tabs for Ontario and various PHUs."
         }
       },
       {
@@ -16987,7 +17035,7 @@
           "meta_group_2": "Public Health Ontario"
         },
         "notes": {
-          "notes_data": "This set of time series contain tabs for Ontario and various PHUs."
+          "notes_data": "This set of time series contains tabs for Ontario and various PHUs."
         }
       },
       {
@@ -17012,7 +17060,7 @@
           "meta_group_2": "Public Health Ontario"
         },
         "notes": {
-          "notes_data": "This set of time series contain tabs for Ontario and various PHUs."
+          "notes_data": "This set of time series contains tabs for Ontario and various PHUs."
         }
       },
       {
@@ -17037,7 +17085,7 @@
           "meta_group_2": "Public Health Ontario"
         },
         "notes": {
-          "notes_data": "This set of time series contain tabs for Ontario and various PHUs."
+          "notes_data": "This set of time series contains tabs for Ontario and various PHUs."
         }
       },
       {
@@ -17062,7 +17110,7 @@
           "meta_group_2": "Public Health Ontario"
         },
         "notes": {
-          "notes_data": "This set of time series contain tabs for Ontario and various PHUs."
+          "notes_data": "This set of time series contains tabs for Ontario and various PHUs."
         }
       },
       {
@@ -17087,7 +17135,7 @@
           "meta_group_2": "Public Health Ontario"
         },
         "notes": {
-          "notes_data": "This set of time series contain tabs for Ontario and various PHUs."
+          "notes_data": "This set of time series contains tabs for Ontario and various PHUs."
         }
       },
       {
@@ -17112,7 +17160,7 @@
           "meta_group_2": "Public Health Ontario"
         },
         "notes": {
-          "notes_data": "This set of time series contain tabs for Ontario and various PHUs."
+          "notes_data": "This set of time series contains tabs for Ontario and various PHUs."
         }
       },
       {
@@ -17137,7 +17185,7 @@
           "meta_group_2": "Public Health Ontario"
         },
         "notes": {
-          "notes_data": "This set of time series contain tabs for Ontario and various PHUs."
+          "notes_data": "This set of time series contains tabs for Ontario and various PHUs."
         }
       },
       {
@@ -17300,7 +17348,7 @@
           "meta_group_2": "Public Health Ontario"
         },
         "notes": {
-          "notes_data": "This set of time series contain tabs for Ontario and various PHUs."
+          "notes_data": "This set of time series contains tabs for Ontario and various PHUs."
         }
       },
       {
@@ -17325,7 +17373,7 @@
           "meta_group_2": "Public Health Ontario"
         },
         "notes": {
-          "notes_data": "This set of time series contain tabs for Ontario and various PHUs."
+          "notes_data": "This set of time series contains tabs for Ontario and various PHUs."
         }
       },
       {
@@ -17350,7 +17398,7 @@
           "meta_group_2": "Public Health Ontario"
         },
         "notes": {
-          "notes_data": "This set of time series contain tabs for Ontario and various PHUs."
+          "notes_data": "This set of time series contains tabs for Ontario and various PHUs."
         }
       },
       {
@@ -17375,7 +17423,7 @@
           "meta_group_2": "Public Health Ontario"
         },
         "notes": {
-          "notes_data": "This set of time series contain tabs for Ontario and various PHUs."
+          "notes_data": "This set of time series contains tabs for Ontario and various PHUs."
         }
       },
       {
@@ -17400,7 +17448,7 @@
           "meta_group_2": "Public Health Ontario"
         },
         "notes": {
-          "notes_data": "This set of time series contain tabs for Ontario and various PHUs."
+          "notes_data": "This set of time series contains tabs for Ontario and various PHUs."
         }
       },
       {
@@ -17425,7 +17473,7 @@
           "meta_group_2": "Public Health Ontario"
         },
         "notes": {
-          "notes_data": "This set of time series contain tabs for Ontario and various PHUs."
+          "notes_data": "This set of time series contains tabs for Ontario and various PHUs."
         }
       },
       {
@@ -17742,7 +17790,7 @@
           "meta_group_1": "Prince Edward Island"
         },
         "notes": {
-          "notes_data": "Some of the later images are have the PNG extension but are actually JPG files."
+          "notes_data": "All archived images have the .png extension. Images from 2023-08-25 to 2023-08-28 are PNG files and those from 2023-08-29 onward are JPEG files."
         }
       }
     ],
@@ -18039,10 +18087,12 @@
           "meta_licence_url": "",
           "meta_group_1": "Quebec"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The PDF archived on 2021-01-19 is in English."
+        }
       },
       {
-        "id_name": "Vaccination of priority groups (EN)",
+        "id_name": "QC - Vaccination of priority groups (EN)",
         "uuid": "56954218-0bd0-46f0-8583-b0dc647d6f70",
         "active": "False",
         "url": "https://cdn-contenu.quebec.ca/cdn-contenu/sante/documents/Problemes_de_sante/covid-19/20-279-07WA_Previsions_vaccination-anglais.pdf",
@@ -18611,7 +18661,7 @@
         "metadata": {
           "meta_name": "COVID-19 Case Tracker",
           "meta_url": "https://www.mcgill.ca/coronavirus/",
-          "meta_url_name": "McGill University - Cornavirus information",
+          "meta_url_name": "McGill University - Coronavirus information",
           "meta_licence": "",
           "meta_licence_url": "",
           "meta_group_1": "Quebec",
@@ -18634,7 +18684,7 @@
         "metadata": {
           "meta_name": "COVID-19 Situation Dashboard",
           "meta_url": "https://www.mcgill.ca/coronavirus/",
-          "meta_url_name": "McGill University - Cornavirus information",
+          "meta_url_name": "McGill University - Coronavirus information",
           "meta_licence": "",
           "meta_licence_url": "",
           "meta_group_1": "Quebec",
@@ -20495,7 +20545,7 @@
     ],
     "yt": [
       {
-        "id_name": "YT -  News releases: COVID-19 pandemic (2020) (webpage)",
+        "id_name": "YT - News releases: COVID-19 pandemic (2020) (webpage)",
         "uuid": "954750f8-211a-4e94-aaa2-4d099b448fde",
         "active": "False",
         "url": "https://yukon.ca/en/health-and-wellness/covid-19-information/latest-updates-covid-19/2020-news-releases-covid-19",
@@ -21086,7 +21136,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Yukon"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The archived copy of this webpage from 2021-12-25 is empty."
+        }
       },
       {
         "id_name": "YT - Current COVID-19 situation (webpage)",
@@ -21440,7 +21492,7 @@
           "meta_group_2": "Canada"
         },
         "notes": {
-          "notes_data": "This dataset created by reddit user skel625 contains COIVD-19 data for all of Canada (but focused on Alberta) for part of 2020."
+          "notes_data": "This dataset created by reddit user skel625 contains COVID-19 data for all of Canada (but focused on Alberta) for part of 2020."
         }
       },
       {
