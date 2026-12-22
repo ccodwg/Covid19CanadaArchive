@@ -2,16 +2,21 @@
 # https://github.com/ccodwg/Covid19CanadaArchive
 # Maintainer: Jean-Paul R. Soucy
 #
-# Usage:
-#   python ia.py                         # update all UUIDs
-#   python ia.py --dry-run               # preview all updates
-#   python ia.py --uuid UUID1 UUID2      # update selected UUIDs
-#   python ia.py --uuid UUID1 --dry-run  # preview selected UUIDs
+# Run from the repository root with uv installed. Configure credentials once before writing:
+#   uvx --from internetarchive ia configure
+#
+# Preview changes (replace UUID1 and UUID2 with actual UUIDs):
+#   uv run --with internetarchive ia.py --dry-run
+#   uv run --with internetarchive ia.py --uuid UUID1 UUID2 --dry-run
+#
+# Apply changes to selected items or to the entire catalogue:
+#   uv run --with internetarchive ia.py --uuid UUID1 UUID2
+#   uv run --with internetarchive ia.py  # updates ALL items
 
 import argparse
 import json
 import time
-import internetarchive as ia  # configure credentials w/ ia configure
+import internetarchive as ia
 
 # load and unpack datasets.json
 with open('datasets.json') as json_file:
@@ -33,7 +38,7 @@ def gen_description(uuid):
     d = ds[uuid]
     # define group
     meta_group = d['metadata']['meta_group_1']
-    if 'meta_group_2' in d:
+    if d['metadata'].get('meta_group_2'):
         meta_group += f" / {d['metadata']['meta_group_2']}"
     # add mandatory fields
     descr = f'''
