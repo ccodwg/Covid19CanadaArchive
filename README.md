@@ -24,7 +24,7 @@ A searchable catalogue of datasets, sorted by province/territory (and city/organ
 
 The `dl_archive` function of the R package [`Covid19CanadaData`](https://github.com/ccodwg/Covid19CanadaData) is available for automatically downloading datasets by UUID, filtering by date ranges, and removing duplicate files. See the package's [`README.md`](https://github.com/ccodwg/Covid19CanadaData?tab=readme-ov-file#archived-canadian-covid-19-datasets) for usage examples. Until January 2024, a [JSON API](https://api.opencovid.ca/) was also available with similar functionality.
 
-Additionally, a complete copy of the the file index is available as a [SQLite database](https://archive.org/download/cc19da_ops/index.db). This database can easily be queried using a programming language and used to download a list of files using the following URL pattern:
+The [operational files](https://archive.org/details/cc19da_ops) include the [dataset catalogue (`datasets.json`)](https://archive.org/download/cc19da_ops/datasets.json) and the [complete file index (`index.db`)](https://archive.org/download/cc19da_ops/index.db). Use the UUID to match each catalogue entry to its historical captures in the SQLite `archive` table. To download a capture, substitute its UUID and file name in the following URL pattern:
 
 ```
 https://archive.org/download/cc19da_{uuid}/cc19da_{uuid}.zip/{file_name}

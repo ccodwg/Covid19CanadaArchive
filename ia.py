@@ -8,22 +8,27 @@
 # Preview changes (replace UUID1 and UUID2 with actual UUIDs):
 #   uv run --with internetarchive ia.py --dry-run
 #   uv run --with internetarchive ia.py --uuid UUID1 UUID2 --dry-run
+#   uv run --with internetarchive ia.py --uuid datasets --dry-run
 #
 # Apply changes to selected items or to the entire catalogue:
 #   uv run --with internetarchive ia.py --uuid UUID1 UUID2
-#   uv run --with internetarchive ia.py  # updates ALL items
+#   uv run --with internetarchive ia.py --uuid datasets  # sync only datasets.json
+#   uv run --with internetarchive ia.py  # updates ALL items and syncs cc19da_ops/datasets.json
 
 import argparse
+import hashlib
 import json
 import time
 from html import escape
+from io import BytesIO
+from pathlib import Path
 from urllib.parse import quote
 
 import internetarchive as ia
 
 # load and unpack datasets.json
-with open('datasets.json') as json_file:
-    ds_raw = json.load(json_file)
+catalogue = Path('datasets.json').read_bytes()
+ds_raw = json.loads(catalogue)
 
 ds = {}
 for a in ds_raw:
@@ -55,7 +60,10 @@ def gen_description(uuid):
     if 'url_fun_python' in d:
         descr += f'Dynamic URL retrieved from: <a href="{d["metadata"]["meta_url"]}">{d["metadata"]["meta_url"]}</a><br>'
     else:
-        descr += f'URL: <a href="{d["url"]}">{d["url"]}</a><br>'
+        # Internet Archive encodes extra # characters in the link target.
+        base, separator, fragment = d['url'].partition('#')
+        href = base + separator + fragment.replace('#', '%23')
+        descr += f'URL: <a href="{href}">{d["url"]}</a><br>'
     descr += f'''
         UUID: <a href="https://raw.githubusercontent.com/ccodwg/Covid19CanadaArchive-index/main/uuid/json/{d['uuid']}.json">{d['uuid']}</a><br>
         File path: {d['dir_parent']}/{d['dir_file']}/{d['file_name']}.{d['file_ext']}<br>
@@ -121,7 +129,6 @@ def gen_metadata(uuid):
     md = {
         'title': title,
         'mediatype': 'data',
-        'collection': ['opensource_media', 'canadian-covid-19-data-archive'],
         'date': '2024-01-31',
         'description': descr,
         'subject': subjects,
@@ -141,9 +148,6 @@ def gen_item_name(uuid):
 
 # compare generated metadata with archive.org metadata
 def metadata_equal(key, generated, existing):
-    if key == 'collection':
-        return existing == generated[-1]
-
     if key == 'description':
         existing = existing.replace(' rel="ugc nofollow"', '')
         existing = existing.replace('<br />', '<br>')
@@ -166,22 +170,42 @@ def update_uuid_metadata(uuid, dry_run=False):
         print(f'Would update: {uuid}')
     else:
         print(f'Updating: {uuid}')
-        item.modify_metadata(md)
+        response = item.modify_metadata(md)
+        if not response.ok:
+            print(f'Failed: {uuid} (HTTP {response.status_code})')
         time.sleep(1)
+
+def sync_catalogue(dry_run=False):
+    item = ia.get_item('cc19da_ops')
+    checksum = hashlib.md5(catalogue, usedforsecurity=False).hexdigest()
+    if item.get_file('datasets.json').md5 == checksum:
+        print('Catalogue unchanged: cc19da_ops/datasets.json')
+    elif dry_run:
+        print('Would replace cc19da_ops/datasets.json')
+    else:
+        item.upload_file(BytesIO(catalogue), key='datasets.json', verify=True,
+                         headers={'x-archive-keep-old-version': '1'})
+        print(f'Uploaded cc19da_ops/datasets.json (MD5 {checksum})')
 
 # update selected UUIDs, or all by default
 def update_metadata(uuids=None, dry_run=False):
+    sync_datasets = uuids is None or 'datasets' in uuids
     if uuids is None:
-        uuids = list(ds.keys())
+        uuids = list(ds)
+    else:
+        uuids = [u for u in uuids if u != 'datasets']
 
     for i, uuid in enumerate(uuids, 1):
         print(f'[{i}/{len(uuids)}] ', end='')
         update_uuid_metadata(uuid, dry_run=dry_run)
 
+    if sync_datasets:
+        sync_catalogue(dry_run=dry_run)
+
 # command line interface
 if __name__ == '__main__':
     parser = argparse.ArgumentParser()
-    parser.add_argument('--uuid', nargs='+')
+    parser.add_argument('--uuid', nargs='+', help='Item UUIDs and/or "datasets" to sync datasets.json')
     parser.add_argument('--dry-run', action='store_true')
     args = parser.parse_args()
 
