@@ -151,6 +151,8 @@ def metadata_equal(key, generated, existing):
     if key == 'description':
         existing = existing.replace(' rel="ugc nofollow"', '')
         existing = existing.replace('<br />', '<br>')
+        generated = generated.strip().replace('<br></div>', '</div>')
+        existing = existing.strip().replace('<br></div>', '</div>')
 
     return generated == existing
 
