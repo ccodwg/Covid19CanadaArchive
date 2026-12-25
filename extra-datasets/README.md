@@ -44,6 +44,7 @@ All extra datasets are hosted in a [single item on the Internet Archive](https:/
 
 ## nb (New Brunswick)
 - Deceased-Reconciliation: NB COVID-19 report - Deceased Reconciliation (2022) ([ZIP](https://archive.org/download/cc19da_extra-datasets/nb/Deceased-Reconciliation.zip) | [view files](https://archive.org/download/cc19da_extra-datasets/nb/Deceased-Reconciliation.zip/))
+- FOI-ATI-9925: NB COVID-19 deaths by date of death and health region obtained through an access to information request (2020–2022) ([ZIP](https://archive.org/download/cc19da_extra-datasets/nb/FOI-ATI-9925.zip) | [view files](https://archive.org/download/cc19da_extra-datasets/nb/FOI-ATI-9925.zip/) | [README](https://archive.org/download/cc19da_extra-datasets/nb/FOI-ATI-9925.zip/README.md))
 
 ## nl (Newfoundland and Labrador)
 - nl_hr_geometry: NL health region boundaries and COVID-19 data ([ZIP](https://archive.org/download/cc19da_extra-datasets/nl/nl_hr_geometry.zip) | [view files](https://archive.org/download/cc19da_extra-datasets/nl/nl_hr_geometry.zip/))
@@ -117,6 +118,7 @@ All extra datasets are hosted in a [single item on the Internet Archive](https:/
 
 ## sk (Saskatchewan)
 - tests: SK COVID-19 cases and testing dataset ([ZIP](https://archive.org/download/cc19da_extra-datasets/sk/tests.zip) | [view files](https://archive.org/download/cc19da_extra-datasets/sk/tests.zip/))
+- FOI-HE10-22G: SK COVID-19 cases by reporting zone obtained through a freedom of information request (2020) ([ZIP](https://archive.org/download/cc19da_extra-datasets/sk/FOI-HE10-22G.zip) | [view files](https://archive.org/download/cc19da_extra-datasets/sk/FOI-HE10-22G.zip/) | [README](https://archive.org/download/cc19da_extra-datasets/sk/FOI-HE10-22G.zip/README.md))
 
 ## yt (Yukon)
 - eco-live-update-transcript: YT COVID-19 Facebook live update transcripts ([ZIP](https://archive.org/download/cc19da_extra-datasets/yt/eco-live-update-transcript.zip) | [view files](https://archive.org/download/cc19da_extra-datasets/yt/eco-live-update-transcript.zip/))
