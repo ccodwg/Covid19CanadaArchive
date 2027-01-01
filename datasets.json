@@ -339,7 +339,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Alberta"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The archived page on 2023-05-05 shows a service unavailable message."
+        }
       },
       {
         "id_name": "AB - COVID-19 vaccine distribution (webpage)",
@@ -364,7 +366,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Alberta"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The archived pages on 2023-05-05 and from 2023-09-27 to 2023-10-05 show a service unavailable message."
+        }
       },
       {
         "id_name": "AB - Acute Care Outbreaks in Alberta",
@@ -627,7 +631,9 @@
           "meta_licence_url": "",
           "meta_group_1": "British Columbia"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The most recent bulletin preserved as a PDF is dated 2023-02-13. Captures from 2023-02-14 to 2023-03-01 repeat the bulletin dated 2022-10-17. From 2023-03-02 to 2024-01-31, the .pdf files contain the VCH outbreaks webpage. These pages refer to 61 distinct bulletin dates for which this collection has no matching PDF. The pages preserve links and guidance but omit the facility-level tables."
+        }
       },
       {
         "id_name": "BC - BCCDC COVID-19 Surveillance Dashboard (2) - Introduction (webpage)",
@@ -702,7 +708,9 @@
           "meta_licence_url": "",
           "meta_group_1": "British Columbia"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The 2023-08-28 capture contains a Tableau Public service outage notice."
+        }
       },
       {
         "id_name": "BC - BCCDC COVID-19 Surveillance Dashboard (2) - Map (webpage)",
@@ -752,7 +760,9 @@
           "meta_licence_url": "",
           "meta_group_1": "British Columbia"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The 2023-09-16 capture contains a gateway timeout message."
+        }
       },
       {
         "id_name": "BC - BCCDC COVID-19 Surveillance Dashboard (2) - Spring Booster (webpage)",
@@ -777,7 +787,9 @@
           "meta_licence_url": "",
           "meta_group_1": "British Columbia"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The 2023-10-10 capture contains a Tableau worksheet error."
+        }
       },
       {
         "id_name": "BC - BCCDC COVID-19 Surveillance Dashboard (2) - Data Notes (webpage)",
@@ -831,7 +843,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Canada"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The 2023-08-07 capture contains a 403 Forbidden message."
+        }
       },
       {
         "id_name": "CAN - Vaccines and treatments for COVID-19: Vaccine rollout (webpage)",
@@ -1358,7 +1372,7 @@
           "meta_group_1": "Canada"
         },
         "notes": {
-          "notes_data": "The archived JSON file from 2021-09-14 is empty."
+          "notes_data": "The archived JSON file from 2021-09-14 is empty. The JSON files captured on 2021-10-29 and 2021-11-04 are truncated and cannot be parsed in full."
         }
       },
       {
@@ -2141,7 +2155,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Canada"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The CSV captured on 2023-01-31 is truncated and ends partway through a record."
+        }
       },
       {
         "id_name": "CAN - Vaccination coverage: Vaccination coverage by age and sex (alternative)",
@@ -2163,7 +2179,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Canada"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The CSV captured on 2023-07-26 is truncated and ends partway through a record."
+        }
       },
       {
         "id_name": "CAN - Vaccination coverage: Vaccination coverage by age and sex (4)",
@@ -2185,7 +2203,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Canada"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The CSV captured on 2023-09-10 is truncated and ends partway through a record."
+        }
       },
       {
         "id_name": "CAN - Vaccination coverage: Last booster dose by vaccine",
@@ -2395,7 +2415,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Canada"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The CSV captured on 2021-09-28 is truncated and ends partway through a record."
+        }
       },
       {
         "id_name": "CAN - COVID-19 international data: International case and death time series update date",
@@ -2661,7 +2683,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Canada"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The captures from 2023-09-19 to 2023-09-21 resolve to the same three-page PDF. All three pages are blank."
+        }
       },
       {
         "id_name": "CAN - COVID-19 wastewater surveillance dashboard - Report (FR)",
@@ -3636,7 +3660,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Nunavut"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The 2023-09-14 capture shows a browser challenge and the 2023-09-15 capture shows a resource limit error. From 2023-12-07 to 2024-01-31, the captures show a page not found message."
+        }
       }
     ],
     "on": [
@@ -3664,7 +3690,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Ontario"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The CSV captures from 2022-08-02 to 2022-08-09 are truncated at 8 MiB and end partway through a record. The 2022-08-10 capture returns to the usual format and size."
+        }
       },
       {
         "id_name": "ON - Confirmed positive cases of COVID19 in Ontario (2020)",
@@ -3933,7 +3961,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Ontario"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "From 2023-07-19 to 2023-07-24, the captures show a 403 message indicating that the request was blocked."
+        }
       },
       {
         "id_name": "ON - Status of cases in provincial correctional institutions",
@@ -4031,7 +4061,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Ontario"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The CSV captures from 2022-08-02 to 2022-08-09 are truncated at 8 MiB and end partway through a record. The 2022-08-10 capture returns to the usual format and size."
+        }
       },
       {
         "id_name": "ON - Deaths involving COVID-19 by Fatality Type",
@@ -4191,7 +4223,9 @@
           "meta_group_1": "Ontario",
           "meta_group_2": "Public Health Ontario"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The last PDF capture is dated 2023-09-07. From 2023-09-08 to 2024-01-31, the .pdf files contain the Ontario Respiratory Virus Tool landing page. Public Health Ontario discontinued the report and incorporated its information into the tool. For the separate webpage collection beginning 2023-09-19, see 8c6c9c2b-205b-4fdc-b146-3c09df940e86."
+        }
       },
       {
         "id_name": "ON - Public Health Ontario: COVID-19 Data and Surveillance - SARS-CoV-2 Whole Genome Sequencing in Ontario",
@@ -4681,7 +4715,7 @@
           "meta_group_2": "Toronto"
         },
         "notes": {
-          "notes_data": "Data are extracted at 3 PM on the Monday of a given week and posted by Wednesday. Starting on 2022-07-27, archived files have the .xlsx extension even though some contain CSV data, including the file from 2022-08-02."
+          "notes_data": "Data are extracted at 3 PM on the Monday of a given week and posted by Wednesday. From 2022-07-27, all captures labelled .xlsx contain CSV data, including the 2022-08-02 file. Read these files as CSV."
         }
       },
       {
@@ -4988,7 +5022,9 @@
           "meta_group_1": "Ontario",
           "meta_group_2": "Public Health Units"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The 2023-07-24 capture contains a timeout message. The 2023-08-15 capture displays only a one-pixel GIF."
+        }
       },
       {
         "id_name": "ON - Durham (PHU) - COVID-19 data - status of cases (webpage)",
@@ -5014,7 +5050,9 @@
           "meta_group_1": "Ontario",
           "meta_group_2": "Public Health Units"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The archived pages from 2023-10-19 to 2024-01-31 show a Power BI message that the content is unavailable."
+        }
       },
       {
         "id_name": "ON - Eastern (PHU) - COVID-19 data (webpage)",
@@ -5063,7 +5101,9 @@
           "meta_group_1": "Ontario",
           "meta_group_2": "Public Health Units"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The 2022-07-08 capture contains a notice that the website was unavailable during the Rogers outage."
+        }
       },
       {
         "id_name": "ON - Haldimand-Norfolk (PHU) - COVID-19 data - vaccinations (webpage)",
@@ -5089,7 +5129,9 @@
           "meta_group_1": "Ontario",
           "meta_group_2": "Public Health Units"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The archived pages from 2023-07-22 to 2023-07-25 show a Power BI message that the content is unavailable."
+        }
       },
       {
         "id_name": "ON - Haldimand-Norfolk (PHU) - COVID-19 data - case status & demography (webpage)",
@@ -5115,7 +5157,9 @@
           "meta_group_1": "Ontario",
           "meta_group_2": "Public Health Units"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The archived pages from 2023-07-22 to 2023-07-25 show a Power BI message that the content is unavailable."
+        }
       },
       {
         "id_name": "ON - Haliburton Kawartha Pineridge (PHU) - COVID-19 data - cases and contacts table (webpage)",
@@ -5141,7 +5185,9 @@
           "meta_group_1": "Ontario",
           "meta_group_2": "Public Health Units"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The archived pages from 2022-09-27 to 2024-01-31 show a Power BI message that the content is unavailable."
+        }
       },
       {
         "id_name": "ON - Halton (PHU) - COVID-19 data - case counts (webpage)",
@@ -5221,7 +5267,9 @@
           "meta_group_1": "Ontario",
           "meta_group_2": "Public Health Units"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The archived pages from 2022-01-12 to 2022-01-16 and from 2023-02-21 to 2024-01-31 show a Power BI message that the content is unavailable."
+        }
       },
       {
         "id_name": "ON - Lambton (PHU) - COVID-19 data - Cases details and trends (2) (webpage)",
@@ -5326,7 +5374,7 @@
           "meta_group_2": "Public Health Units"
         },
         "notes": {
-          "notes_data": "From 2022-04-27 to 2022-04-28, this dataset captured the 'Testing' tab. From 2022-04-29 to 2022-05-01, this dataset captured the 'Cases' tab."
+          "notes_data": "From 2022-04-27 to 2022-04-28, this dataset captured the 'Testing' tab. From 2022-04-29 to 2022-05-01, this dataset captured the 'Cases' tab. The archived pages from 2022-06-04 to 2024-01-31 show a Power BI message that the content is unavailable."
         }
       },
       {
@@ -5431,7 +5479,9 @@
           "meta_group_1": "Ontario",
           "meta_group_2": "Public Health Units"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The archived pages from 2023-10-04 to 2024-01-31 show a page not found message."
+        }
       },
       {
         "id_name": "ON - Renfrew (PHU) - COVID-19 data (webpage)",
@@ -5477,7 +5527,9 @@
           "meta_group_1": "Ontario",
           "meta_group_2": "Public Health Units"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "From 2023-11-20 to 2024-01-31, the captures show the general Health Stats homepage."
+        }
       },
       {
         "id_name": "ON - Simcoe Muskoka (PHU) - COVID-19 data - case and vaccine summary table (webpage)",
@@ -5607,7 +5659,7 @@
           "meta_group_2": "Public Health Units"
         },
         "notes": {
-          "notes_data": "The archived copy of this webpage from 2022-04-24 is empty."
+          "notes_data": "The archived copy of this webpage from 2022-04-24 is empty. The 2021-12-18 capture shows a gateway timeout message."
         }
       },
       {
@@ -5634,7 +5686,9 @@
           "meta_group_1": "Ontario",
           "meta_group_2": "Public Health Units"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The archived pages from 2022-11-12 to 2024-01-31 show a Power BI message that the content is unavailable."
+        }
       },
       {
         "id_name": "ON - York (PHU) - Individual-level case data",
@@ -5661,7 +5715,9 @@
           "meta_group_1": "Ontario",
           "meta_group_2": "Public Health Units"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The CSV captured on 2022-03-14 is truncated and ends partway through a record."
+        }
       },
       {
         "id_name": "ON - Respiratory illness surveillance in KFL&A - Dashboard (Transmission risk assessment) (webpage)",
@@ -6053,7 +6109,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Quebec"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "From 2023-04-12 to 2024-01-31, the captures contain Québec’s general COVID-19 situation page with a link to vaccination data."
+        }
       },
       {
         "id_name": "QC - COVID-19 vaccination data (webpage EN)",
@@ -6078,7 +6136,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Quebec"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "From 2023-04-12 to 2024-01-31, the captures contain Québec’s general COVID-19 situation page with a link to vaccination data."
+        }
       },
       {
         "id_name": "QC - Variants under enhanced surveillance - Weekly time series of variant proportions from random sequencing",
@@ -6204,7 +6264,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Quebec"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "From 2022-04-11 to 2022-04-21, the archived pages show a Cloudflare browser verification prompt."
+        }
       },
       {
         "id_name": "QC - COVID-19 time series by region and demographics",
@@ -6551,7 +6613,9 @@
           "meta_group_1": "Other: Non-governmental sources",
           "meta_group_2": "Canada"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The archived pages from 2022-04-04 to 2024-01-31 show an access denial."
+        }
       },
       {
         "id_name": "Other: CAN - COVID-19 - Loblaw Companies Ltd.",
@@ -6577,7 +6641,9 @@
           "meta_group_1": "Other: Non-governmental sources",
           "meta_group_2": "Canada"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The archived page on 2023-01-10 shows an access denial."
+        }
       },
       {
         "id_name": "Other: CAN - COVID-19 - Loblaw Companies Ltd. - Ontario store list with free rapid tests",
@@ -7278,7 +7344,7 @@
           "meta_group_1": "Alberta"
         },
         "notes": {
-          "notes_data": "This is a JS-enabled backup of the original page."
+          "notes_data": "This is a JS-enabled backup of the original page. The 2023-05-05 capture shows a Cloudflare 524 timeout."
         }
       },
       {
@@ -7684,7 +7750,9 @@
           "meta_licence_url": "",
           "meta_group_1": "British Columbia"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The archived JSON responses from 2022-02-04 to 2022-06-16 report that a token is required."
+        }
       },
       {
         "id_name": "BC - Public exposures: school exposures (Vancouver Coastal webpage)",
@@ -7710,7 +7778,7 @@
           "meta_group_1": "British Columbia"
         },
         "notes": {
-          "notes_data": "Warning: some early files are .png screenshots and named differently. Vancouver Coastal reported its first school outbreak on 2020-09-22. However, due to a change in the page format, the first day these data were captured in the dataset was 2020-10-05. Screenshots prior to this date omit the list of schools. However, it is unlikely that any schools were removed from the list prior to it first being captured on 2020-10-05."
+          "notes_data": "Warning: some early files are .png screenshots and named differently. Vancouver Coastal reported its first school outbreak on 2020-09-22. However, due to a change in the page format, the first day these data were captured in the dataset was 2020-10-05. Screenshots prior to this date omit the list of schools. However, it is unlikely that any schools were removed from the list prior to it first being captured on 2020-10-05. The captures from 2021-09-10 to 2021-09-19 contain a 401 Unauthorized response. The captures from 2021-09-20 to 2021-09-28 show the general Vancouver Coastal Health COVID-19 page. The school exposures page reappears on 2021-09-29."
         }
       },
       {
@@ -7788,7 +7856,7 @@
           "meta_group_1": "British Columbia"
         },
         "notes": {
-          "notes_data": "Through 2021-11-14, this webpage was archived as .png screenshots with file names beginning with 'public-exposures-screenshot'. From 2021-11-15 onward, it was archived as HTML."
+          "notes_data": "Through 2021-11-14, this webpage was archived as .png screenshots with file names beginning with 'public-exposures-screenshot'. From 2021-11-15 onward, it was archived as HTML. The 2021-01-18 screenshot shows a page not found message. From 2022-06-30 to 2022-11-17, the captures show the BCCDC homepage."
         }
       },
       {
@@ -7842,7 +7910,7 @@
           "meta_group_1": "British Columbia"
         },
         "notes": {
-          "notes_data": "Warning: some early files are .png screenshots and named differently. The archived copy of this webpage from 2021-10-17 is empty."
+          "notes_data": "Warning: some early files are .png screenshots and named differently. The archived copy of this webpage from 2021-10-17 is empty. From 2021-11-16 to 2021-12-14, the captures contain an Interior Health news listing. The 2022-08-02 capture shows an expired certificate message."
         }
       },
       {
@@ -7866,7 +7934,7 @@
           "meta_group_1": "British Columbia"
         },
         "notes": {
-          "notes_data": "Warning: some early files are .png screenshots and named differently. 2021-12-30: New URL ('https://www.islandhealth.ca/news/covid-19-outbreaks') covers outbreaks only. However, exposure URL ('https://www.islandhealth.ca/news/covid-19-exposures') has not had an update since February 2021."
+          "notes_data": "Warning: some early files are .png screenshots and named differently. 2021-12-30: New URL ('https://www.islandhealth.ca/news/covid-19-outbreaks') covers outbreaks only. However, exposure URL ('https://www.islandhealth.ca/news/covid-19-exposures') has not had an update since February 2021. The archived pages from 2021-08-20 to 2021-12-29 show a page not found message."
         }
       },
       {
@@ -7890,7 +7958,7 @@
           "meta_group_1": "British Columbia"
         },
         "notes": {
-          "notes_data": "Warning: some early files are .png screenshots and named differently. All 38 archived copies of this webpage from 2021-01-28 to 2021-03-06 are empty."
+          "notes_data": "Warning: some early files are .png screenshots and named differently. All 38 archived copies of this webpage from 2021-01-28 to 2021-03-06 are empty. The archived pages from 2021-09-13 to 2021-12-29 show a page not found message."
         }
       },
       {
@@ -8049,7 +8117,9 @@
           "meta_licence_url": "",
           "meta_group_1": "British Columbia"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The archived pages from 2022-10-27 to 2022-11-20 contain a Tableau message that the visualization could not be found."
+        }
       },
       {
         "id_name": "BC - BCCDC COVID-19 Surveillance Dashboard - Map (webpage)",
@@ -8074,7 +8144,9 @@
           "meta_licence_url": "",
           "meta_group_1": "British Columbia"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The archived pages from 2022-10-27 to 2022-11-20 contain a Tableau message that the visualization could not be found."
+        }
       },
       {
         "id_name": "BC - BCCDC COVID-19 Surveillance Dashboard - Vertical Plots (webpage)",
@@ -8099,7 +8171,9 @@
           "meta_licence_url": "",
           "meta_group_1": "British Columbia"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The archived pages from 2022-02-25 to 2022-11-20 contain a Tableau message that the visualization could not be found."
+        }
       },
       {
         "id_name": "BC - BCCDC COVID-19 Surveillance Dashboard - Scatter Plot (webpage)",
@@ -8124,7 +8198,9 @@
           "meta_licence_url": "",
           "meta_group_1": "British Columbia"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The archived pages from 2022-06-23 to 2022-11-20 contain a Tableau message that the visualization could not be found."
+        }
       },
       {
         "id_name": "BC - BCCDC COVID-19 Surveillance Dashboard - Case Trends by LHA 1 (webpage)",
@@ -8149,7 +8225,9 @@
           "meta_licence_url": "",
           "meta_group_1": "British Columbia"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The archived pages from 2022-02-18 to 2022-11-20 contain a Tableau message that the visualization could not be found."
+        }
       },
       {
         "id_name": "BC - BCCDC COVID-19 Surveillance Dashboard - Case Trends by LHA 2 (webpage)",
@@ -8174,7 +8252,9 @@
           "meta_licence_url": "",
           "meta_group_1": "British Columbia"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The archived pages from 2022-02-18 to 2022-11-20 contain a Tableau message that the visualization could not be found."
+        }
       },
       {
         "id_name": "BC - BCCDC COVID-19 Surveillance Dashboard - Weekly Change (webpage)",
@@ -8590,7 +8670,9 @@
           "meta_licence_url": "",
           "meta_group_1": "British Columbia"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The archived JSON responses on 2021-05-04 and on 2021-05-06 report that the query could not be performed."
+        }
       },
       {
         "id_name": "BC - Dashboard 7-day and cumulative cases by HSDA",
@@ -8847,7 +8929,7 @@
           "meta_group_1": "British Columbia"
         },
         "notes": {
-          "notes_data": "This time series was created because the parent time series (4f9dc8b7-7b42-450e-a741-a0f6a621d2af) has a record limit of 1,000."
+          "notes_data": "This time series was created because the parent time series (4f9dc8b7-7b42-450e-a741-a0f6a621d2af) has a record limit of 1,000. The captures from 2022-10-14 to 2022-10-19 contain an empty features array. The first populated capture is dated 2022-10-20. The empty responses do not establish zero counts."
         }
       },
       {
@@ -8871,7 +8953,7 @@
           "meta_group_1": "British Columbia"
         },
         "notes": {
-          "notes_data": "This time series was created because the parent time series (4f9dc8b7-7b42-450e-a741-a0f6a621d2af) has a record limit of 1,000."
+          "notes_data": "This time series was created because the parent time series (4f9dc8b7-7b42-450e-a741-a0f6a621d2af) has a record limit of 1,000. The captures from 2022-10-14 to 2022-10-19 contain an empty features array. The first populated capture is dated 2022-10-20. The empty responses do not establish zero counts."
         }
       },
       {
@@ -8895,7 +8977,7 @@
           "meta_group_1": "British Columbia"
         },
         "notes": {
-          "notes_data": "This time series was created because the parent time series (4f9dc8b7-7b42-450e-a741-a0f6a621d2af) has a record limit of 1,000."
+          "notes_data": "This time series was created because the parent time series (4f9dc8b7-7b42-450e-a741-a0f6a621d2af) has a record limit of 1,000. The captures from 2022-10-14 to 2022-10-19 contain an empty features array. The first populated capture is dated 2022-10-20. The empty responses do not establish zero counts."
         }
       },
       {
@@ -8919,7 +9001,7 @@
           "meta_group_1": "British Columbia"
         },
         "notes": {
-          "notes_data": "This time series was created because the parent time series (4f9dc8b7-7b42-450e-a741-a0f6a621d2af) has a record limit of 1,000."
+          "notes_data": "This time series was created because the parent time series (4f9dc8b7-7b42-450e-a741-a0f6a621d2af) has a record limit of 1,000. The captures from 2022-10-14 to 2022-10-19 contain an empty features array. The first populated capture is dated 2022-10-20. The empty responses do not establish zero counts."
         }
       },
       {
@@ -8943,7 +9025,7 @@
           "meta_group_1": "British Columbia"
         },
         "notes": {
-          "notes_data": "This time series was created because the parent time series (4f9dc8b7-7b42-450e-a741-a0f6a621d2af) has a record limit of 1,000."
+          "notes_data": "This time series was created because the parent time series (4f9dc8b7-7b42-450e-a741-a0f6a621d2af) has a record limit of 1,000. The captures from 2022-10-14 to 2022-10-19 contain an empty features array. The first populated capture is dated 2022-10-20. The empty responses do not establish zero counts."
         }
       },
       {
@@ -8967,7 +9049,7 @@
           "meta_group_1": "British Columbia"
         },
         "notes": {
-          "notes_data": "This time series was created because the parent time series (4f9dc8b7-7b42-450e-a741-a0f6a621d2af) has a record limit of 1,000."
+          "notes_data": "This time series was created because the parent time series (4f9dc8b7-7b42-450e-a741-a0f6a621d2af) has a record limit of 1,000. The captures from 2022-10-14 to 2022-10-19 contain an empty features array. The first populated capture is dated 2022-10-20. The empty responses do not establish zero counts."
         }
       },
       {
@@ -9067,7 +9149,7 @@
           "meta_group_1": "British Columbia"
         },
         "notes": {
-          "notes_data": "Warning: some early files are .png screenshots and named differently. The archived copy of this webpage from 2021-10-17 is empty."
+          "notes_data": "Warning: some early files are .png screenshots and named differently. The archived copy of this webpage from 2021-10-17 is empty. Both captures on 2021-09-14 and the capture on 2021-11-15 lack the school exposure list. From 2021-11-16 to 2021-12-14, the captures contain an Interior Health news listing. The 2022-08-02 capture shows an expired certificate message. From 2023-03-02 to 2023-08-19, the captures contain 403 access denied messages."
         }
       },
       {
@@ -9505,7 +9587,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Canada"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "All archived CSVs contain only the column names statementsEN and statementsFR. There are no statement rows."
+        }
       },
       {
         "id_name": "CAN - COVID-19 epidemiology update (Cases by probable exposure setting)",
@@ -9623,7 +9707,7 @@
           "meta_group_1": "Canada"
         },
         "notes": {
-          "notes_data": "Five archived copies of this webpage are empty (2021-11-30, 2022-07-24, 2022-08-16, 2022-09-24 and 2022-09-29)."
+          "notes_data": "Five archived copies of this webpage are empty (2021-11-30, 2022-07-24, 2022-08-16, 2022-09-24 and 2022-09-29). From 2022-05-11 to 2022-11-17, all captures except the four empty ones in that interval contain a Canada.ca page not found message."
         }
       },
       {
@@ -9718,7 +9802,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Canada"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The CSV captured on 2021-10-27 is truncated and ends partway through a record."
+        }
       },
       {
         "id_name": "CAN - Vaccination coverage: Vaccination coverage by age and sex (current week)",
@@ -10214,7 +10300,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Canada"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The .xlsx file captured on 2022-04-04 contains an HTML service outage notice."
+        }
       },
       {
         "id_name": "CAN - COVID-19 epidemiology update (Cases following vaccination - cases by vaccination status and gender)",
@@ -10688,7 +10776,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Manitoba"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The archived JSON responses from 2021-05-21 to 2021-08-30 report that a token is required."
+        }
       },
       {
         "id_name": "MB - Vaccine dashboard: projected vaccine doses",
@@ -10710,7 +10800,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Manitoba"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The archived JSON responses on 2021-04-10 and from 2021-04-12 to 2021-08-30 report that a token is required."
+        }
       },
       {
         "id_name": "MB - Vaccine dashboard: uptake by Health District",
@@ -10732,7 +10824,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Manitoba"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The archived JSON responses from 2021-12-21 to 2021-12-26 report that a token is required."
+        }
       },
       {
         "id_name": "MB - Vaccine dashboard: vaccination by age group and sex",
@@ -10754,7 +10848,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Manitoba"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The archived JSON responses from 2021-12-21 to 2021-12-26 report that a token is required."
+        }
       },
       {
         "id_name": "MB - Vaccine dashboard: vaccination coverage",
@@ -10776,7 +10872,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Manitoba"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The archived JSON responses from 2021-12-21 to 2021-12-26 report that a token is required."
+        }
       },
       {
         "id_name": "MB - Vaccine dashboard: vaccination summary by Regional Health Authority",
@@ -10798,7 +10896,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Manitoba"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The archived JSON responses from 2021-12-21 to 2021-12-26 report that a token is required."
+        }
       },
       {
         "id_name": "MB - Vaccine dashboard: inventory, delivered, administered, scheduled",
@@ -10820,7 +10920,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Manitoba"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The archived JSON responses from 2021-12-21 to 2021-12-26 report that a token is required."
+        }
       },
       {
         "id_name": "MB - Vaccine dashboard: vaccination time series",
@@ -10843,7 +10945,7 @@
           "meta_group_1": "Manitoba"
         },
         "notes": {
-          "notes_data": "This time series does not include third doses."
+          "notes_data": "This time series does not include third doses. The archived JSON responses from 2021-12-21 to 2021-12-26 report that a token is required."
         }
       },
       {
@@ -10957,7 +11059,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Manitoba"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The archived JSON response on 2022-02-08 reports that a token is required."
+        }
       },
       {
         "id_name": "MB - COVID education cases last 2 weeks",
@@ -10981,7 +11085,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Manitoba"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The archived JSON response on 2022-02-08 reports that a token is required."
+        }
       },
       {
         "id_name": "MB - COVID-19 Variant of Concern Cases in Manitoba",
@@ -11025,7 +11131,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Manitoba"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The archived JSON responses from 2021-12-17 to 2022-02-22 report that a token is required."
+        }
       },
       {
         "id_name": "MB - Vaccine dashboard First Nations: vaccination by Tribal Council Region",
@@ -11047,7 +11155,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Manitoba"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The archived JSON responses from 2021-12-17 to 2022-02-22 report that a token is required."
+        }
       },
       {
         "id_name": "MB - Vaccine dashboard First Nations: vaccination by Regional Health Authority",
@@ -11069,7 +11179,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Manitoba"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The archived JSON responses from 2021-12-17 to 2022-02-22 report that a token is required."
+        }
       },
       {
         "id_name": "MB - Vaccine dashboard First Nations: vaccination summary on reserve and off reserve",
@@ -11091,7 +11203,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Manitoba"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The archived JSON responses from 2021-12-17 to 2022-02-22 report that a token is required."
+        }
       },
       {
         "id_name": "MB - Vaccine dashboard First Nations: vaccination time series",
@@ -11113,7 +11227,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Manitoba"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The archived JSON responses from 2021-12-17 to 2022-02-22 report that a token is required."
+        }
       },
       {
         "id_name": "MB - Vaccine dashboard First Nations: vaccination by age group and sex",
@@ -11135,7 +11251,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Manitoba"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The archived JSON responses from 2021-12-17 to 2022-02-22 report that a token is required."
+        }
       },
       {
         "id_name": "MB - COVID-19 Cases by vaccination status",
@@ -11157,7 +11275,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Manitoba"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The archived JSON responses from 2021-12-24 to 2022-02-22 report that a token is required."
+        }
       },
       {
         "id_name": "MB - COVID-19 By-law Enforcement (Winnipeg)",
@@ -11614,7 +11734,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Manitoba"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The archived JSON responses from 2022-03-25 to 2022-03-27 report that a token is required."
+        }
       },
       {
         "id_name": "MB - COVID education cases last 2 weeks (2)",
@@ -11636,7 +11758,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Manitoba"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The archived JSON responses from 2022-03-25 to 2022-03-27 report that a token is required."
+        }
       },
       {
         "id_name": "MB - Manitoba school divisions",
@@ -11685,7 +11809,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Manitoba"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The captures from 2022-03-25 to 2022-03-27 show an ArcGIS sign-in page."
+        }
       },
       {
         "id_name": "MB - Select COVID-19 Outbreaks in Manitoba",
@@ -11707,7 +11833,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Manitoba"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The archived JSON responses from 2022-03-25 to 2022-03-27 report that a token is required."
+        }
       },
       {
         "id_name": "MB - Vaccine dashboard: vaccination time series (2)",
@@ -11841,7 +11969,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Manitoba"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The archived JSON response on 2021-09-01 reports that access is unauthorized."
+        }
       },
       {
         "id_name": "MB - Vaccine dashboard: uptake by Health District (2)",
@@ -12290,7 +12420,9 @@
           "meta_licence_url": "",
           "meta_group_1": "New Brunswick"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The 2021-05-12 capture contains a query error. From 2021-12-07 to 2022-01-17, the JSON responses report an invalid URL."
+        }
       },
       {
         "id_name": "NB - Current COVID-19 statistics by Health Zone",
@@ -12380,7 +12512,9 @@
           "meta_licence_url": "",
           "meta_group_1": "New Brunswick"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "From 2022-01-04 to 2022-03-14, the captures show the general New Brunswick COVID-19 homepage."
+        }
       },
       {
         "id_name": "NB - Counties",
@@ -12468,7 +12602,9 @@
           "meta_licence_url": "",
           "meta_group_1": "New Brunswick"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The archived JSON responses from 2022-03-13 to 2022-04-11 report that the URL is invalid."
+        }
       },
       {
         "id_name": "NB - COVID-19 hospitalization/ICU time series",
@@ -12600,7 +12736,9 @@
           "meta_licence_url": "",
           "meta_group_1": "New Brunswick"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "On 2022-02-28, the 22:10 ET capture contains an invalid URL error. The 22:34 ET capture contains the data."
+        }
       },
       {
         "id_name": "NB - COVID-19 vaccine data (2)",
@@ -12716,7 +12854,9 @@
           "meta_licence_url": "",
           "meta_group_1": "New Brunswick"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The 2021-06-25 capture contains a query error. On 2022-02-28, the 22:10 ET capture contains an invalid URL error. The 22:34 ET capture contains the data."
+        }
       },
       {
         "id_name": "NB - COVID-19 vaccine coverage by age groups",
@@ -12738,7 +12878,9 @@
           "meta_licence_url": "",
           "meta_group_1": "New Brunswick"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "On 2022-02-28, the 22:10 ET capture contains an invalid URL error. The 22:34 ET capture contains the data."
+        }
       },
       {
         "id_name": "NB - COVID-19 case and outcome rates by vaccine status",
@@ -13658,7 +13800,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Northwest Territories"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The archived page on 2022-02-20 shows only a loading screen."
+        }
       },
       {
         "id_name": "NT - Northwest Territories COVID-19 dashboard - Wastewater (webpage)",
@@ -13684,7 +13828,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Northwest Territories"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The archived page on 2022-02-20 shows only a loading screen."
+        }
       },
       {
         "id_name": "NT - Northwest Territories COVID-19 dashboard - Vaccinations coverage (webpage)",
@@ -13710,7 +13856,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Northwest Territories"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The archived page on 2022-02-20 shows only a loading screen."
+        }
       },
       {
         "id_name": "NT - Northwest Territories COVID-19 dashboard - Vaccinations doses (webpage)",
@@ -13758,7 +13906,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Northwest Territories"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The 2021-01-11 capture shows a network communication error. The 2021-05-24 capture shows a maintenance notice."
+        }
       }
     ],
     "ns": [
@@ -14293,7 +14443,7 @@
           "meta_group_1": "Nova Scotia"
         },
         "notes": {
-          "notes_data": "The first 168 archived copies of this webpage (2021-05-12 to 2021-10-23) have the .json extension. The file from 2021-05-12 contains HTML."
+          "notes_data": "The first 168 captures of this webpage, from 2021-05-12 to 2021-10-23, contain HTML with a .json extension. The extension changed to .html on 2021-10-24."
         }
       },
       {
@@ -14341,7 +14491,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Nova Scotia"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "From 2021-12-29 to 2022-06-25, the captures show the Back to School homepage without the school exposure lists."
+        }
       },
       {
         "id_name": "NS - Nova Scotia (COVID-19): cases (webpage)",
@@ -14435,7 +14587,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Nova Scotia"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "From 2023-05-31 to 2023-06-21, the captured page provides a link to epidemiological summaries in place of the dashboard."
+        }
       },
       {
         "id_name": "NS - Nova Scotia COVID-19 Dashboard: Weekly Data (3)",
@@ -14557,7 +14711,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Nunavut"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The archived pages from 2022-06-03 to 2023-09-13 show a page not found message."
+        }
       },
       {
         "id_name": "NU - COVID-19 Exposure Notices (webpage)",
@@ -14582,7 +14738,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Nunavut"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The archived pages from 2022-04-11 to 2023-09-13 show a page not found message."
+        }
       }
     ],
     "on": [
@@ -15408,7 +15566,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Ontario"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "From 2021-08-09 to 2022-06-16, the captures show Ontario’s vaccination data page. Case numbers appear mainly as links to other pages."
+        }
       },
       {
         "id_name": "ON - Hospitalizations (webpage)",
@@ -16230,7 +16390,9 @@
           "meta_group_1": "Ontario",
           "meta_group_2": "Ontario universities"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "From 2022-07-21 to 2022-11-17, the captures contain a notice that the website section has moved."
+        }
       },
       {
         "id_name": "ON - City of Toronto COVID-19 Outbreak Data",
@@ -16334,7 +16496,7 @@
           "meta_group_1": "Ontario"
         },
         "notes": {
-          "notes_data": "Some early files are .png screenshots and named differently."
+          "notes_data": "Some early files are .png screenshots and named differently. The 2020-10-06 screenshot shows only the site header. The 2020-10-18 screenshot is blank."
         }
       },
       {
@@ -16379,7 +16541,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Ontario"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The 2022-05-14 CSV covers a shorter historical period than the captures on 2022-05-13 and 2022-05-15. It ends with a complete record."
+        }
       },
       {
         "id_name": "ON - Status of COVID-19 cases in Ontario by Public Health Unit (PHU)",
@@ -16683,7 +16847,9 @@
           "meta_group_1": "Ontario",
           "meta_group_2": "Public Health Units"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The archived pages on 2022-01-20 and from 2022-08-12 to 2022-08-16 show a Power BI message that the content is unavailable."
+        }
       },
       {
         "id_name": "ON - Daily change in cases by PHU",
@@ -16753,7 +16919,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Ontario"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The CSV captures from 2022-08-02 to 2022-08-09 are truncated at 8 MiB and end partway through a record. The 2022-08-10 capture returns to the usual format and size."
+        }
       },
       {
         "id_name": "ON - Long term care homes: Summary data",
@@ -17803,7 +17971,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Prince Edward Island"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The archived pages from 2022-01-18 to 2022-02-15 show a page not found message."
+        }
       },
       {
         "id_name": "PE - COVID-19 news releases (webpage)",
@@ -17947,7 +18117,7 @@
           "meta_group_1": "Prince Edward Island"
         },
         "notes": {
-          "notes_data": "This page contains no data since they are not embedded in the page but pulled from the live 'Vaccine rollout' Google Sheet."
+          "notes_data": "This page contains no data since they are not embedded in the page but pulled from the live 'Vaccine rollout' Google Sheet. The archived pages from 2023-06-02 to 2023-06-03 and on 2023-06-07 show a maintenance notice."
         }
       },
       {
@@ -17972,7 +18142,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Prince Edward Island"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The archived pages from 2023-06-02 to 2023-06-03 and on 2023-06-07 show a maintenance notice."
+        }
       },
       {
         "id_name": "PE - PEI COVID-19 Testing and Case Data - Cases by epidemiological week (image)",
@@ -18666,7 +18838,9 @@
           "meta_group_1": "Quebec",
           "meta_group_2": "Montreal"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The archived JSON responses from 2021-07-07 to 2021-10-01 report that a token is required."
+        }
       },
       {
         "id_name": "QC - Montréal vaccination dashboard - Vaccine coverage by age group (2)",
@@ -18759,7 +18933,9 @@
           "meta_group_1": "Quebec",
           "meta_group_2": "Montreal"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The archived JSON responses from 2021-07-07 to 2021-12-27 report that the URL is invalid."
+        }
       },
       {
         "id_name": "QC - Variants under enhanced surveillance (cumulative) 2 (last 8 weeks, archived)",
@@ -18878,7 +19054,9 @@
           "meta_group_1": "Quebec",
           "meta_group_2": "Quebec universities"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The captures from 2022-05-25 to 2022-06-01 contain McGill’s general coronavirus homepage."
+        }
       },
       {
         "id_name": "QC - McGill University - COVID-19 Situation Dashboard",
@@ -18901,7 +19079,9 @@
           "meta_group_1": "Quebec",
           "meta_group_2": "Quebec universities"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The captures from 2022-05-25 to 2022-06-02 contain McGill’s general coronavirus homepage."
+        }
       },
       {
         "id_name": "QC - Montréal vaccination dashboard - Vaccine administration time series (2)",
@@ -18972,7 +19152,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Quebec"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The Archive standardized the filenames of seven early captures. The 2020-09-04 to 2020-09-06 captures (original prefix etat_situation_ecole) cover 2020-08-26 to 2020-09-03, including adult education and vocational training. The 2020-09-05 and 2020-09-06 copies omit the École secondaire d’Amos, pavillon La Forêt entry present on 2020-09-04. The 2020-09-08 and 2020-09-09 copies (liste-ecole-cas-rapportes) report cases since 2020-09-01 among 791 responding establishments, with data as of 2020-09-04. The list captured on 2020-09-15 at 08:33 ET reports through 2020-09-11 and describes a 14-day listing period after a reported positive diagnosis. Coverage and inclusion rules changed across these editions."
+        }
       },
       {
         "id_name": "QC - List of schools - public and private school system (CSV)",
@@ -19021,7 +19203,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Quebec"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The archived pages from 2022-04-29 to 2022-06-17 show a page not found message."
+        }
       },
       {
         "id_name": "QC - Highlights - Public and Private School Systems (webpage EN)",
@@ -19046,7 +19230,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Quebec"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The archived pages from 2022-04-29 to 2022-06-17 show a page not found message."
+        }
       },
       {
         "id_name": "QC - Liste des écoles comptant des cas de COVID-19 (webpage FR)",
@@ -19071,7 +19257,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Quebec"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The archived pages from 2021-07-06 to 2021-08-23 and from 2022-02-25 to 2022-06-17 show a page not found message."
+        }
       },
       {
         "id_name": "QC - List of schools reporting COVID-19 cases (webpage EN)",
@@ -19096,7 +19284,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Quebec"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The archived pages from 2021-07-06 to 2021-08-23 and from 2022-02-25 to 2022-06-17 show a page not found message."
+        }
       },
       {
         "id_name": "QC - Deaths by RSS (health region) and number of pre-existing conditions",
@@ -19633,7 +19823,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Quebec"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The file labelled .jpg on 2021-03-19 contains a PNG image."
+        }
       },
       {
         "id_name": "QC - Comparisons (countries)",
@@ -19657,7 +19849,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Quebec"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The captures from 2022-12-14 to 2023-07-22 contain the CSV header with no data rows. Earlier captures contain data."
+        }
       },
       {
         "id_name": "QC - Montréal situation in emergency rooms - daily update (report)",
@@ -20507,7 +20701,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Saskatchewan"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "From 2020-12-18 to 2021-02-24, the captures show a dashboard page not found message."
+        }
       },
       {
         "id_name": "SK - Saskatchewan's Dashboard - Hospitalized Cases (webpage)",
@@ -20813,7 +21009,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Yukon"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The captures from 2021-10-20 to 2021-11-03 show a page not found message. The 2021-11-09 capture shows a website error."
+        }
       },
       {
         "id_name": "YT - COVID-19 data dashboard - Cases by vaccine status weekly time series",
@@ -21103,7 +21301,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Yukon"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The captures from 2022-06-27 to 2022-07-03 contain an empty features array between populated captures. The empty responses do not establish zero counts."
+        }
       },
       {
         "id_name": "YT - Historical COVID-19 data dashboard - Vaccine coverage by age group",
@@ -21353,7 +21553,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Yukon"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "From 2022-11-10 to 2022-11-15, the captures show Yukon’s general COVID-19 information page."
+        }
       },
       {
         "id_name": "YT - Enforcement statistics: COVID-19 (webpage)",
@@ -21376,7 +21578,7 @@
           "meta_group_1": "Yukon"
         },
         "notes": {
-          "notes_data": "The archived copy of this webpage from 2021-12-25 is empty."
+          "notes_data": "The archived copy of this webpage from 2021-12-25 is empty. The captures from 2021-08-27 to 2021-12-24 and from 2021-12-26 to 2022-11-15 contain Yukon’s general COVID-19 information page."
         }
       },
       {
@@ -21399,7 +21601,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Yukon"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The archived pages from 2023-09-14 to 2023-09-17 show a message that the request was rejected."
+        }
       }
     ],
     "other/can": [
@@ -21520,7 +21724,9 @@
           "meta_group_1": "Other: Non-governmental sources",
           "meta_group_2": "Canada"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The CSV files captured on 2022-03-15 and 2022-04-07 contain only Canadian records. Their columns differ from those in the adjacent international editions."
+        }
       },
       {
         "id_name": "Other: CAN - Radio-Canada - Quebec data",
@@ -21707,7 +21913,9 @@
           "meta_group_1": "Other: Non-governmental sources",
           "meta_group_2": "Canada"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The archived .txt files contain JSON data."
+        }
       },
       {
         "id_name": "Other: CAN - Covid Canada (skel625)",
