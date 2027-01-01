@@ -224,7 +224,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Alberta"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The January 2024 captures show the 2023–2024 respiratory season, beginning 2023-08-27. The season extends to 2024-08-24, beyond the end of Archive collection."
+        }
       },
       {
         "id_name": "AB - Alberta respiratory virus statistics - Variants (webpage)",
@@ -527,7 +529,9 @@
           "meta_licence_url": "",
           "meta_group_1": "British Columbia"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The saved pages include summary counts. The interactive table showing current hospital and critical care occupancy by health authority is empty in the archived HTML."
+        }
       },
       {
         "id_name": "BC - BCCDC Wastewater Surveillance (webpage)",
@@ -798,7 +802,9 @@
           "meta_licence_url": "",
           "meta_group_1": "British Columbia"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The 2023-06-06 capture is a 504 gateway timeout page and the 2023-08-28 capture is a Tableau Public error message. Neither contains the dashboard notes."
+        }
       }
     ],
     "can": [
@@ -1276,7 +1282,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Canada"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The Archive used pandas to re-export the 23:01 ET captures on 2020-08-25 and 2020-08-26. Of the 656 and 657 blank entries in percentrecover, respectively, 132 and 133 were explicit N/A values in the corresponding source files. The 2021-09-01 edition shows the temporary increase of one million Canadian cases described for the separately collected download (f7db31d0-6504-4a55-86f7-608664517bdb). The weekly series in this file first appears in the 2022-07-22 capture."
+        }
       },
       {
         "id_name": "CAN - COVID-19 epidemiology update (Epidemiology update - as above but YYYY-MM-DD format)",
@@ -1301,7 +1309,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Canada"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "Check the edition before comparing counts. The 2021-09-01 file gives 2,490,354 Canadian cases for 2021-08-28, versus 1,490,354 in both adjacent editions. The 2022-05-10 file transposes month and day on some dates. The 2022-06-10 switch from daily to weekly reporting revised historical totals and introduced fractional counts and two columns named ratetotal_last7. For 2022-06-04 the Canadian case total rose from 2,391,431 in the 2022-06-14 file to 3,882,147 the next day. Further revisions on 2022-07-29 affected Québec and Canada. See also covid19.csv (5bd8bfe4-b332-4bc6-90ad-fec7ec7f9cfb) and the separate weekly export (314c507d-7e48-476e-937b-965499f51e8e)."
+        }
       },
       {
         "id_name": "CAN - COVID-19 epidemiology update (Epidemiology update v2)",
@@ -1323,7 +1333,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Canada"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "This weekly export is separate from covid19-download.csv (f7db31d0-6504-4a55-86f7-608664517bdb) and covid19.csv (5bd8bfe4-b332-4bc6-90ad-fec7ec7f9cfb). The Canadian case total for 2022-06-04 changed from 2,391,431 to 3,882,147 between the 2022-06-14 and 2022-06-15 editions. The 2022-10-28 edition retrospectively filled in Saskatchewan’s weekly cases and deaths for the 11 weeks ending 2022-07-02 through 2022-09-10. Earlier zeros do not establish that no events occurred."
+        }
       },
       {
         "id_name": "CAN - COVID-19 epidemiology update (Epidemiology update - JSON format)",
@@ -1480,7 +1492,7 @@
           "meta_group_1": "Canada"
         },
         "notes": {
-          "notes_data": "On December 5, 2022, PHAC switched from the System for Analyzing Laboratory Test counts (SALT) to the Respiratory Virus Detection Surveillance System (RVDSS) for monitoring SARS-CoV-2 laboratory testing. RVDSS is a longstanding surveillance system that collects the number of tests performed and positive results for respiratory viruses from laboratories across Canada. RVDSS COVID-19 data are available from the week of August 28, 2022, and SALT data from February 1, 2020. The two systems are not directly comparable. Test positivity is generally higher in RVDSS because testing is primarily conducted for clinical investigations among people with symptoms or known exposure to COVID-19. Laboratory participation in RVDSS varies over time and across provinces and territories, limiting comparisons of testing volumes. Test counts may be used to contextualize weekly percent positivity."
+          "notes_data": "On December 5, 2022, PHAC switched from the System for Analyzing Laboratory Test counts (SALT) to the Respiratory Virus Detection Surveillance System (RVDSS) for monitoring SARS-CoV-2 laboratory testing. RVDSS is a longstanding surveillance system that collects the number of tests performed and positive results for respiratory viruses from laboratories across Canada. RVDSS COVID-19 data are available from the week of August 28, 2022. The two systems are not directly comparable. Test positivity is generally higher in RVDSS because testing is primarily conducted for clinical investigations among people with symptoms or known exposure to COVID-19. Laboratory participation in RVDSS varies over time and across provinces and territories, limiting comparisons of testing volumes. Test counts may be used to contextualize weekly percent positivity. The first archived edition is dated 2022-12-06. This COVID-19 export differs from the seasonal detections series. For the week ending 2023-09-02, Northwest Territories tests were blank with update=0 on 2023-09-12 and zero with update=1 on 2023-09-19. A rate with zero tests is undefined. The zero does not establish that no tests occurred. For SALT see 366ce221-c1c9-4f41-a917-8ff4648f6a40."
         }
       },
       {
@@ -1525,7 +1537,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Canada"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "In the weekly editions from 2023-01-30 through 2024-01-29, Canada’s cumulative cases and deaths each match the largest regional count for every week examined through 2023. Do not use these fields as national totals or difference them to estimate weekly counts. Check the published weekly counts separately, allowing for missing regional values. For the earlier series see 746c01f3-e597-4413-89e0-afa561bf81d8."
+        }
       },
       {
         "id_name": "CAN - COVID-19 epidemiology update (Health region UID table)",
@@ -1635,7 +1649,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Canada"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The 2020-11-26 file ends with undated rows, including 1,137 with values in an unnamed column. Check the edition when comparing historical occupancy. For 2020-04-29, COVID_ICU changed from 510 in the 2024-01-18 file to 277 in the 2024-01-25 file."
+        }
       },
       {
         "id_name": "CAN - COVID-19 epidemiology update (Cases on First Nations reserves)",
@@ -1899,7 +1915,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Canada"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The 2023-09-19 notes describe a change in New Brunswick’s death definition effective 2023-09-03. Previously, the attending physician identified COVID-19 as a primary or contributing cause. The new definition counts deaths of confirmed cases during a hospital stay. New Brunswick’s first Respiratory Watch report (2e985e29-fbf0-4039-99d5-4eb8870862cc) covers the preceding week."
+        }
       },
       {
         "id_name": "CAN - COVID-19 epidemiology update (Activity levels)",
@@ -1965,7 +1983,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Canada"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "Counts are doses administered. Distinguish the observation date (as_of_date) from report_date and the capture date. Check the updated flag for repeated values. Manitoba’s 2,858,274 doses as of 2022-05-15 were reported on 2022-05-16 and captured on 2022-05-19. The 2022-09-29 edition first reported fourth-dose counts, including 9,405 for that observation. Do not assign the difference between the total and listed doses to a single dose number. See 194a0002-5ad1-4016-8788-e7a216216a92 for grouped data."
+        }
       },
       {
         "id_name": "CAN - Vaccines administered: Vaccination administration (update date)",
@@ -2009,7 +2029,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Canada"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "This export groups doses by week and vaccine product. Its week_end dates can differ from the as_of_date and report_date in c4631a95-cb44-4d21-ae39-f1ad54daf814. For example, the Manitoba observation for 2022-05-15 in that series has no matching week_end here."
+        }
       },
       {
         "id_name": "CAN - Vaccines administered: Vaccination administration by dose number (4)",
@@ -2209,7 +2231,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Canada"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "Coverage counts people by vaccination status. From 2021-06-05 it follows residence. Population revisions can change percentages. In Québec, one dose after laboratory-confirmed infection could qualify as a completed primary series. From 2022-08-14, Québec’s completed primary series estimate was unavailable in the provincial series, and the corresponding Canadian estimate excluded Québec. Exclusions in age-specific tables varied by age group. The 2022-11-14 capture reflects revised eligibility and shows Québec’s second additional dose estimate resuming at 4.6% for 2022-09-11. In the 2021-07-16 edition Québec’s completed series counts are blank for the 14 weeks ending 2021-01-02 through 2021-04-03. Earlier zeros do not establish that nobody was vaccinated. The final edition shows positive counts with percentages below 0.1% for Canada, Alberta and British Columbia on 2021-01-09 and British Columbia on 2021-01-16. See 8f94c6d6-8d82-4c03-a3a8-15b8cf063e50."
+        }
       },
       {
         "id_name": "CAN - Vaccination coverage: Vaccination coverage by province (update date)",
@@ -2253,7 +2277,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Canada"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "Match the notes to the edition of the coverage map (d0bfcd85-9552-47a5-a699-aa6fe4815e00) or dose series (c4631a95-cb44-4d21-ae39-f1ad54daf814). For Nunavut, the 2022-04-29 notes say dose 3 included fourth and later doses before 2022-04-24. The 2023-03-31 notes say data for fifth and later doses were unavailable before 2023-03-26."
+        }
       },
       {
         "id_name": "CAN - Vaccination coverage: Legend buckets",
@@ -2545,7 +2571,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Canada"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "Check the edition, fractionid and measureid before comparing viral loads. In the 2024-01-31 capture of covN2 measurements, North Battleford, Prince Albert and Saskatoon have mixed samples on 2023-05-31. The first liquid samples are dated 2023-06-01 for North Battleford and 2023-06-02 for Prince Albert and Saskatoon. The 2023-07-01 capture labels the 2023-06-02 samples at all three sites as mixed."
+        }
       },
       {
         "id_name": "CAN - COVID-19 wastewater surveillance dashboard - Wastewater trends",
@@ -3318,7 +3346,9 @@
           "meta_licence_url": "",
           "meta_group_1": "New Brunswick"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "In Table 2, cases are assigned to regions by the case address in laboratory data. Hospitalizations can include incidental infections confirmed within 14 days before admission, on admission or during the stay. Table 3 records ICU status at admission. Coverage of later transfers is unclear. The first report covers 2023-08-27 to 2023-09-02. Compare COVIDWATCH (25a997a0-60b9-45e2-8e1c-3fbfe4ae99e7) and PHAC’s separate death definition (c9a9072d-6a5e-4476-8550-7c25783f9a63)."
+        }
       },
       {
         "id_name": "NB - Vitalité Health Network - Weekly report",
@@ -3576,7 +3606,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Nova Scotia"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The cover of the 2024-01-26 capture identifies week 3, 2024-01-14 through 2024-01-20. Some running heads say week 2 for the same dates. Check the report edition when comparing case counts, as earlier weeks can be revised."
+        }
       }
     ],
     "nt": [],
@@ -3777,7 +3809,7 @@
           "meta_group_1": "Ontario"
         },
         "notes": {
-          "notes_data": "The method used to count COVID-19 deaths has changed, effective December 1, 2022. Prior to December 1, 2022, deaths were counted based on the date the death was updated in the public health unit’s system. Going forward, deaths are counted on the date they occurred. A small number of COVID deaths (fewer than 20) do not have recorded death dates and will be excluded from this file."
+          "notes_data": "The method used to count COVID-19 deaths has changed, effective December 1, 2022. Prior to December 1, 2022, deaths were counted based on the date the death was updated in the public health unit’s system. Going forward, deaths are counted on the date they occurred. A small number of COVID deaths (fewer than 20) do not have recorded death dates and will be excluded from this file. Historical counts can change. For 2023-08-26, cumulative deaths increased by 586 between the 2023-11-23 and 2023-11-30 editions."
         }
       },
       {
@@ -3850,7 +3882,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Ontario"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "Between the 2023-05-11 and 2023-05-18 editions most hospital dates moved two days earlier and ICU dates one day earlier. Do not shift the revised dates again. For 2020-04-30 the revised file retains current positives but loses the former positives in the earlier ICU total. North split into North East and North West on 2023-08-03. Historical regional allocations changed for hospital counts on 2023-08-31 and ICU counts on 2023-11-16. The 2023-09-29 file uses MM/DD/YYYY. ICU data are missing for 2023-09-09 through 2023-10-20 in the 2023-11-16 file. West coverage may be incomplete from 2023-10-24."
+        }
       },
       {
         "id_name": "ON - Breakdown of COVID-19 positive hospital admissions",
@@ -3947,7 +3981,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Ontario"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The field previous_day_total_doses_administered counts doses up to 8 p.m. on the day before report_date. The field total_doses_administered is cumulative. Use the separate individual counts for people vaccinated."
+        }
       },
       {
         "id_name": "ON - COVID-19 Vaccine data by age",
@@ -4051,7 +4087,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Ontario"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The 2023-04-13 file contains a 137-byte XML document with an empty body and no CSV data. The 2023-04-12 and 2023-04-14 files contain CSV data."
+        }
       },
       {
         "id_name": "ON - Availability of adult and pediatric ICU beds and occupancy for COVID-related critical illness (CRCI)",
@@ -4075,7 +4113,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Ontario"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "Compared with the preceding distinct edition, dates moved one day earlier on 2023-09-29, one day later on 2023-11-09 and one day earlier again on 2023-11-16. The 2023-09-29 file uses MM/DD/YYYY. Check the values restored on 2023-11-23 before using them. For 2023-10-20, reported ICU occupancy exceeds capacity for adults (2,870 patients and 2,421 beds) and children (186 patients and 131 beds)."
+        }
       },
       {
         "id_name": "ON - Ontario Respiratory Virus Tool - Webpage",
@@ -4101,7 +4141,9 @@
           "meta_group_1": "Ontario",
           "meta_group_2": "Public Health Ontario"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The Archive captures the Respiratory Virus Tool webpage. Table exports obtained separately from Public Health Ontario have their own extraction dates and may contain revised data."
+        }
       },
       {
         "id_name": "ON - Ontario Respiratory Virus Tool - Technical notes (report)",
@@ -4709,7 +4751,9 @@
           "meta_group_1": "Ontario",
           "meta_group_2": "Toronto"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The files dated 2023-05-17, 2023-05-18, 2023-05-22, 2023-05-26, 2023-05-27 and 2023-05-29 contain Google Drive virus scan warning pages in HTML instead of the technical notes PDF."
+        }
       },
       {
         "id_name": "ON - Ottawa Demographics and Source of Infection for Cases, Deaths, and Hospitalizations",
@@ -4737,7 +4781,7 @@
           "meta_group_2": "Ottawa"
         },
         "notes": {
-          "notes_data": "There was an interruption in the data on 2022-07-05, use JSON version (f392e8df-b816-4841-b5a5-ca46150b7486)."
+          "notes_data": "For the 2022-07-05 gap in the CSV, use the JSON capture (f392e8df-b816-4841-b5a5-ca46150b7486). The 2020-12-10 CSV uses internal headings and YY-MM-DD dates. NewCases counts cases by report date and CountID by episode date. On 2022-07-06 both formats shortened the cumulative death and new hospital admission headings to 31 characters. The 2023-09-18 CSV repeats the 2023-06-21 file and omits 84 dates restored on 2023-09-19. Check both formats for coverage."
         }
       },
       {
@@ -4762,7 +4806,7 @@
           "meta_group_2": "Ottawa"
         },
         "notes": {
-          "notes_data": "Replaces CSV version (d8d4cbc6-d0a5-4544-ad3e-5a3c3060f973) on 2022-07-05."
+          "notes_data": "Replaces CSV version (d8d4cbc6-d0a5-4544-ad3e-5a3c3060f973) on 2022-07-05. Distinguish cases by report date from cases by episode date. On 2022-07-06 both formats shortened the cumulative death and new hospital admission headings to 31 characters. In 24 distinct JSON files with exactly 1,000 dates, the same-day CSVs include additional dates. Check both formats for coverage. On 2023-09-18 the JSON retained more recent data than the CSV."
         }
       },
       {
@@ -5936,7 +5980,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Quebec"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "Doses are grouped by place of administration. Check the edition when comparing dose numbers. For 2022-11-06, the Québec cumulative count of fifth and later doses (RSS99_DOSE5etplus_cumu) changed from 4,190,560 in the 2022-11-27 capture to 759,693 in the 2022-11-28 capture."
+        }
       },
       {
         "id_name": "QC - Portrait des doses administrées par région de résidence de la personne vaccinée",
@@ -6182,7 +6228,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Quebec"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The 2023-12-06 edition replaced the earlier hospital and ICU series. Admissions identified by positive tests (hos_quo_testpos_n) and qualifying emergency diagnoses (hos_quo_dxurg_n) can overlap. Do not add them. The 2023-03-22 file separates unknown admission diagnoses, which the 2023-03-29 file groups with other diagnoses. Excluding unknowns can understate early admissions for COVID-19. See f0c25e20-2a6c-4f9a-adc3-61b28ab97245 for the MSSS census."
+        }
       },
       {
         "id_name": "QC - COVID-19 data (notices)",
@@ -6256,7 +6304,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Quebec"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The 2020-08-26 23:01 ET capture has garbled French characters and 64 NoRLS codes lost a leading zero. The RLS labels give all 96 populated codes in four-digit form. For example, 111.0 corresponds to 0111. The noon capture is unaffected."
+        }
       },
       {
         "id_name": "QC - COVID-19 data by age group and sex",
@@ -6304,7 +6354,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Quebec"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The 2023-12-05 edition includes hospital and ICU census counts. The 2023-12-06 edition replaces the history with a broader hospital measure covering positive tests and qualifying emergency diagnoses, without comparable ICU detail. For 2023-12-04, ACT_Total_RSS99 changed from 1,779 to 2,241. Compare the separate INSPQ measures in 3b93b663-4b3f-43b4-a23d-cbf6d149d2c5."
+        }
       },
       {
         "id_name": "QC - Daily hospitalizations by age group",
@@ -6468,7 +6520,7 @@
           "meta_group_1": "Saskatchewan"
         },
         "notes": {
-          "notes_data": "CRISP reports are released every 2 weeks."
+          "notes_data": "CRISP reports usually appeared every two weeks. The 2023-04-27 report announced monthly reporting for the summer and the 2023-09-15 report announced a return to two-week intervals on 2023-09-29. Use the 2023-10-02 reissue for the corrected week labels in Table 4 on page 5 of the 2023-09-29 report. The table’s counts are unchanged. The 2023-10-14 and 2023-11-04 files contain HTML. Use the 2023-10-13 and 2023-10-27 reports, respectively."
         }
       }
     ],
@@ -6777,7 +6829,7 @@
           "meta_group_1": "Alberta"
         },
         "notes": {
-          "notes_data": "Some historical versions of this file may have misaligned/incorrect column names. Additionally, this file is missing for 2020-11-29."
+          "notes_data": "From 2021-02-08 through 2021-04-22, the headings are misaligned. Remove the third heading, “Region classification”, and append “Population” to the headings. Keep the initial ID and all six data columns. The Archive has no file for 2020-11-29."
         }
       },
       {
@@ -7177,7 +7229,7 @@
           "meta_group_1": "Alberta"
         },
         "notes": {
-          "notes_data": "Versions of this file from 2021-01-27 to 2021-04-25 have misaligned column names. The final column name is missing and should be 'Case type'. This was due to the unexpected removal of the initial, unnamed ID column. Additionally, this file is missing for 2020-11-30."
+          "notes_data": "In captures dated 2021-01-27 through 2021-04-22, except 2021-02-28, the headings are misaligned because the initial ID column disappeared but its blank heading remained. Drop the blank first heading and append “Case type” to the headings. Keep all six data columns. In these files “Case status” records the outcome. “Date reported” refers to the case and can precede release. It does not date a death. The Archive assigned 23-59 timestamps to two delayed collections. The export labelled 2020-10-21_23-59 was collected on 2020-10-22 at 12:22 ET and contains case reports through 2020-10-20. The export labelled 2020-11-30_23-59 was collected on 2020-12-01 at 07:24 ET and contains case reports through 2020-11-29. For differences in deaths by zone, see d3b170a7-bb86-4bb0-b362-2adc5e6438c2."
         }
       },
       {
@@ -7271,7 +7323,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Alberta"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "Deaths by zone can differ from the case export (59da1de8-3b4e-429a-9e18-b67ba3834002). For 2021-12-08 the export reaches the page total of 3,271 only when two deaths with blank zone fields are included. For 2021-12-22 it gives 3,300 deaths against 3,299 on the page. For 2022-01-26 and 2022-11-21 the page’s zones sum to one fewer death than the provincial total and show zero for Unknown. Each export has one death explicitly coded Unknown. The 2023-05-05 capture is a 520 error page."
+        }
       },
       {
         "id_name": "AB - COVID-19 Alberta statistics: Summary data time series",
@@ -7316,7 +7370,7 @@
           "meta_group_1": "Alberta"
         },
         "notes": {
-          "notes_data": "As of 2022-10-12, data are reported at the level of Zone rather than Local Geographic Area."
+          "notes_data": "As of 2022-10-12, data are reported at the level of Zone rather than Local Geographic Area. The last distinct file with local geographic areas and municipalities is dated 2022-09-28. Captures through 2022-10-11 repeat that file. The 2022-10-12 file uses five zones for earlier dates too."
         }
       },
       {
@@ -8936,7 +8990,9 @@
           "meta_licence_url": "",
           "meta_group_1": "British Columbia"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "Use Vancouver local dates for Date_Updat. Hospitalized is cumulative. CurrentlyHosp and CurrentlyICU measure occupancy. From 2022-01-14 the hospital census uses hospital location and includes patients testing positive regardless of admission reason (see 52dc153d-5a23-4a46-9689-c9b4c4cb7150). Reported ICU occupancy sometimes exceeds hospital occupancy. The occupancy geography of “Out of Canada” is uncertain. Its ICU values are missing on 2022-03-01 and 2022-03-25."
+        }
       },
       {
         "id_name": "BC - Dashboard 7-day and cumulative cases by HSDA (2)",
@@ -9592,7 +9648,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Canada"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The 2022-05-07 edition removed “Repatriated” and the “Not Reported” rows for British Columbia, Manitoba, New Brunswick and Ontario. Saskatchewan’s breakdown changed from six named regions to thirteen. See bd0f827d-1e48-46ce-87bd-ea4188ccdfd0 for the later series and a warning about its weekly national totals."
+        }
       },
       {
         "id_name": "CAN - Monkeypox epidemiology update (English report)",
@@ -9709,7 +9767,7 @@
           "meta_group_1": "Canada"
         },
         "notes": {
-          "notes_data": "This is the original testing time series reported prior to December 5, 2022. It used the System for Analyzing Laboratory Test counts (SALT)."
+          "notes_data": "This is the original testing time series reported prior to December 5, 2022. It used the System for Analyzing Laboratory Test counts (SALT). In the 2022-11-28 edition, numtests_total for 2020-01-01 is 76 for Canada and zero for every province and territory. See e41c63ec-ac54-47c9-8cf3-da2e1146aa75 for the weekly RVDSS series."
         }
       },
       {
@@ -10582,7 +10640,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Canada"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "These counts describe doses distributed or allocated. They do not establish delivery dates or the number of people vaccinated. The federal allocation code changed from 99 to 90 in the 2021-06-25 capture. From 2021-07-05, distinguish as_of_date from report_date and the capture date. Several reports can refer to the same as_of_date. Check the updated flag before comparing reports."
+        }
       },
       {
         "id_name": "CAN - Vaccines distributed: Vaccination distribution (update date)",
@@ -11142,7 +11202,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Manitoba"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "Current_Hospitalizations and Current_ICU_Patients correspond to the active counts in 8cb83971-19f0-4dfc-b832-69efc1036ddd where comparable. The 2022-01-25 JSON contains an empty features array. The companion CSV (61fa90f1-4547-4429-a1fa-858d1f93b010) is also blank that day."
+        }
       },
       {
         "id_name": "MB - COVID-19 data by RHA and district (JSON to CSV)",
@@ -11167,7 +11229,7 @@
           "meta_group_1": "Manitoba"
         },
         "notes": {
-          "notes_data": "The archived CSV file from 2022-01-25 contains only a blank line."
+          "notes_data": "The archived CSV file from 2022-01-25 contains only a blank line. Current_Hospitalizations and Current_ICU_Patients correspond to the active hospital and ICU counts in 8cb83971-19f0-4dfc-b832-69efc1036ddd where the series overlap. Both fields show all zeros on 2020-10-03 and 2020-10-31. Treat these as unreliable. Regional counts fall short of provincial totals on 2020-09-25, 2020-09-26 and 2020-10-07. See also the JSON version (0261e07b-85ce-4952-99d1-6e1e9a440291)."
         }
       },
       {
@@ -11396,7 +11458,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Manitoba"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "Active_Hospitalizations and Active_ICU_Patients correspond to the current counts in 61fa90f1-4547-4429-a1fa-858d1f93b010 and 0261e07b-85ce-4952-99d1-6e1e9a440291. Total_Hospitalizations and Total_ICU_Patients also include patients no longer infectious. All four fields are blank on 2021-04-27, 2021-05-01, 2021-05-29 and 2021-11-30. Avoid deriving non-infectious patient counts by subtraction. On eight dates in 2021 the differences imply more such patients in ICU than in hospital in the same region."
+        }
       },
       {
         "id_name": "MB - Summary Statistics by Geography (official)",
@@ -11866,7 +11930,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Manitoba"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The 2022 pages for weeks 11 through 44 embed the reports in remotely hosted frames. The ZIP preserves the outer pages only. Opening a page offline does not recover the embedded report or its data."
+        }
       },
       {
         "id_name": "MB - Provincial Respiratory Surveillance Report - COVID-19 and Seasonal Influenza (Report) (PDF)",
@@ -12578,7 +12644,9 @@
           "meta_licence_url": "",
           "meta_group_1": "New Brunswick"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "These are health zone snapshots. It is unclear which case definitions applied from 2021-03-08 through 2022-03-29. Hospital admissions and discharges are distinct from current occupancy, and the hospital fields can be blank. For provincial hospitalization and ICU counts by date see 40d93d2b-5c85-4592-b844-fb78b5ae5cec."
+        }
       },
       {
         "id_name": "NB - Provincial case, death, recovered time series (2)",
@@ -12600,7 +12668,9 @@
           "meta_licence_url": "",
           "meta_group_1": "New Brunswick"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "Hospitalizations and ICU include both the “for” and “with” COVID-19 groups. For 2022-01-21 the next day’s edition reversed the “for” and “with” COVID-19 counts. HospForC19 and ICUForC19 changed from 73 and 3 to 52 and 11, while HospWithC19 and ICUWithC19 changed from 52 and 11 to 73 and 3. See 4f194e3b-39fd-4fe0-b420-8cefa9001f7e for health zone snapshots. On 2022-02-28 use the 22:34 ET capture. The 22:10 file contains an “Invalid URL” error."
+        }
       },
       {
         "id_name": "NB - COVID-19 vaccine time series (2)",
@@ -12622,7 +12692,9 @@
           "meta_licence_url": "",
           "meta_group_1": "New Brunswick"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "On 2022-02-28 use the 22:34 ET capture for vaccination data. The 22:10 file contains an “Invalid URL” error."
+        }
       },
       {
         "id_name": "NB - Provincial cumulative test statistics by age and sex",
@@ -12888,7 +12960,9 @@
           "meta_licence_url": "",
           "meta_group_1": "New Brunswick"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "Check the reporting period on the cover. The 2022-12-18 to 2022-12-31 report spans two weeks and the four reports from 2023-04-30 through 2023-08-26 span four or five weeks each. Table 4 assigns regions using laboratory data. It does not specify residence or treating facility. The 2023-08-29 report counts admissions for COVID-19 only. See 2e985e29-fbf0-4039-99d5-4eb8870862cc for the subsequent definition."
+        }
       }
     ],
     "nl": [
@@ -13069,7 +13143,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Newfoundland and Labrador"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The 2021-06-06 22:04 ET file contains an “Unauthorized access” error. The 2021-06-07 capture includes data for 2021-06-06. For regional snapshots see f0e10f54-a4db-48d8-9c4e-8571e663ca28 and 34f45670-34ed-415c-86a6-e14d77fcf6db."
+        }
       },
       {
         "id_name": "NL - Dashboard Regional Health Authority summary",
@@ -13091,7 +13167,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Newfoundland and Labrador"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "Check date_updated for each authority. In the 2021-12-01 capture Western shows 2021-12-29. On 2021-05-13 Eastern reports one hospitalized patient and the provincial series (13a35524-89bf-46a2-afc5-d88ef81bfa82) reports zero. The 2022-03-07 file repeats 2022-03-04 with 16 in hospital and 6 in ICU. The 2022-03-07 advisory gives 25 and 5. The 2022-03-08 capture labelled 2022-03-07 gives 25 and 9. For the later regional series see 34f45670-34ed-415c-86a6-e14d77fcf6db."
+        }
       },
       {
         "id_name": "NL - Dashboard cumulative cases by Primary Health Care Zone",
@@ -13386,7 +13464,7 @@
           "meta_group_1": "Newfoundland and Labrador"
         },
         "notes": {
-          "notes_data": "Only the mortality, hospitalization and ICU values appear to be accurate."
+          "notes_data": "The meaning of Hospital and ICU changed while the field names stayed the same. The 2022-12-21 update reports 19 hospital and 2 ICU patients present. The 2023-01-04 update reports 35 hospital and 5 ICU admissions over 2022-12-18 to 2022-12-31. Use the published reporting period. Feature edit times cannot date individual admissions. Treat fields other than deaths, hospitalizations and ICU counts with caution."
         }
       },
       {
@@ -13453,7 +13531,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Newfoundland and Labrador"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "Use Epi_Week to match weeks across editions. For 2023-W34, Week_Starting changed from 2023-08-21 at midnight UTC in the 2023-09-02 capture to 2023-08-20 at midnight Newfoundland time in the 2023-10-03 capture."
+        }
       },
       {
         "id_name": "NL - Vaccination coverage by age group",
@@ -14328,7 +14408,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Nova Scotia"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The 2022-05-26 capture gives “May 26” in REPDATE without the year. The 2022-06-02 update includes the year."
+        }
       },
       {
         "id_name": "NS - Nova Scotia COVID-19 Dashboard (webpage)",
@@ -14375,7 +14457,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Nova Scotia"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The 2023-06-01 through 2023-06-21 captures contain a “Token Required” error. The last capture with weekly data is dated 2023-05-31."
+        }
       },
       {
         "id_name": "NS - Nova Scotia COVID-19 Dashboard: Positive PCR test time series (PCR only/PCR after rapid test)",
@@ -14397,7 +14481,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Nova Scotia"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "Captures from 2023-06-01 through 2023-06-21 contain a “Token Required” error. The last capture with PCR data is dated 2023-05-31."
+        }
       },
       {
         "id_name": "NS - Nova Scotia COVID-19 Dashboard: Hospital/ICU admissions time series",
@@ -14419,7 +14505,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Nova Scotia"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "XADM_DT is the hospital admission date, including for ADM_ICU. It does not date transfer to ICU. The 2023-02-16 edition starts on 2022-07-01 and retrospectively revises hospital and ICU classifications from that date. Keep earlier history separate. The 2022-03-24 file contains 112 PCR rows with the same fields as 369d8d34-c8f7-4594-8e5c-7c4ccc00a7a4. Captures from 2023-06-01 through 2023-06-21 contain a “Token Required” error. The last capture with admissions data is dated 2023-05-31."
+        }
       }
     ],
     "nu": [
@@ -15980,7 +16068,9 @@
           "meta_group_1": "Ontario",
           "meta_group_2": "Public Health Ontario"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "Check the date and language inside each PDF. The 2022-02-20 and 2022-02-21 captures both cover cases through 2022-02-19. The 2022-04-28 capture is in French and covers cases through 2022-04-27. Cumulative hospital and ICU figures count cases ever admitted. For weekly ICU admissions see ecbd0ad8-6425-445f-a89a-294431c0100f and for general weekly summaries see 3b3bd20f-9d8c-45e2-8ed9-9bc8f0672b54. For occupied beds see 4b214c24-8542-4d26-a850-b58fc4ef6a30."
+        }
       },
       {
         "id_name": "ON - Verify Ontario downloads",
@@ -16538,7 +16628,9 @@
           "meta_group_1": "Ontario",
           "meta_group_2": "Public Health Ontario"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The ICU admission charts use the first recorded ICU admission for each case, grouped by admission week. They do not measure occupied beds. See 6eee7470-216f-4332-84ab-8d28875688d6 for daily cumulative outcomes and 3b3bd20f-9d8c-45e2-8ed9-9bc8f0672b54 for general weekly summaries."
+        }
       },
       {
         "id_name": "ON - Northwestern (PHU) - COVID-19 data (webpage)",
@@ -16731,7 +16823,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Ontario"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The column “Total patients approved for testing as of Reporting Date” counts patients approved for testing through 2020-03-29, patients tested from 2020-03-30 through 2020-04-14 and tests from 2020-04-15. Through the 2021-07-01 edition, 19 approval totals span 2020-02-04 to 2020-02-28. The 2021-07-02 edition places them in the same order on consecutive dates from 2020-02-12 through 2020-03-01. Other early fields moved too. The reason is unknown."
+        }
       },
       {
         "id_name": "ON - Summary of cases associated with outbreaks",
@@ -16778,7 +16872,9 @@
           "meta_group_1": "Ontario",
           "meta_group_2": "Public Health Ontario"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "Check the week covered on the first page. The separate severe outcomes reports (ecbd0ad8-6425-445f-a89a-294431c0100f) give ICU admissions by week. Daily summaries (6eee7470-216f-4332-84ab-8d28875688d6) include cumulative hospital and ICU counts."
+        }
       },
       {
         "id_name": "ON - Children's Hospital of Eastern Ontario (CHEO) - COVID-19 webpage and admissions dashboard",
@@ -17025,7 +17121,7 @@
           "meta_group_2": "Public Health Ontario"
         },
         "notes": {
-          "notes_data": "This set of time series contains tabs for Ontario and various PHUs."
+          "notes_data": "This set of time series contains tabs for Ontario and various PHUs. For the other workbooks in this series see 6803d544-1aa1-47fa-a045-0e2ead2b995e and 95107720-6285-411d-adad-c154b1d4bf33."
         }
       },
       {
@@ -17050,7 +17146,7 @@
           "meta_group_2": "Public Health Ontario"
         },
         "notes": {
-          "notes_data": "This set of time series contains tabs for Ontario and various PHUs."
+          "notes_data": "This set of time series contains tabs for Ontario and various PHUs. For the other workbooks in this series see 75f397c6-ebb2-478e-b8b3-0ee7d4cf2a5d and 95107720-6285-411d-adad-c154b1d4bf33."
         }
       },
       {
@@ -17075,7 +17171,7 @@
           "meta_group_2": "Public Health Ontario"
         },
         "notes": {
-          "notes_data": "This set of time series contains tabs for Ontario and various PHUs."
+          "notes_data": "This set of time series contains tabs for Ontario and various PHUs. For the other workbooks in this series see 75f397c6-ebb2-478e-b8b3-0ee7d4cf2a5d and 6803d544-1aa1-47fa-a045-0e2ead2b995e."
         }
       },
       {
@@ -18498,7 +18594,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Quebec"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The 2020-08-26 23:01 ET capture has garbled French characters and generated “Unnamed:” column headings. The noon capture is unaffected."
+        }
       },
       {
         "id_name": "QC - COVID-19 data (charts original)",
@@ -18520,7 +18618,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Quebec"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The 2020-08-26 23:01 ET capture has garbled French characters and generated “Unnamed:” column headings. The noon capture is unaffected."
+        }
       },
       {
         "id_name": "QC - Montréal vaccination dashboard - Vaccine coverage by age group",
@@ -19754,7 +19854,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Quebec"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The 2021-06-16 file has no header. Its first row contains data for 2020-03-17. Use the headings in the adjacent editions. The 2022-04-29 file includes an undated row."
+        }
       },
       {
         "id_name": "QC - Status report on confirmed cases and deaths by CHSLD",
@@ -19884,7 +19986,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Quebec"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The 2020-08-26 23:01 ET capture has garbled French characters. The noon capture is unaffected."
+        }
       },
       {
         "id_name": "QC - Situation in Quebec",
@@ -20025,7 +20129,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Saskatchewan"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The release date inside this dashboard is 2020-09-13. It covers the original six regions. The later dashboard (6e5dd7b2-c6b8-4fd0-8236-ef34873233d2) includes overlapping dates with different boundaries. See db9a7e2e-1a1f-4b98-a31a-24460910fc2d for the CSV."
+        }
       },
       {
         "id_name": "SK - Saskatchewan's Dashboard - Seven-day Average of Daily New Cases (highlights, charts, tables - legacy)",
@@ -20253,7 +20359,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Saskatchewan"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The thirteen-zone chart starts on 2020-08-04 and overlaps the earlier six-region dashboard (927b7ff1-c2e5-4074-80ab-35015022a8e6). Check the CSV (db9a7e2e-1a1f-4b98-a31a-24460910fc2d) before interpreting blank chart values. The 2021-10-06 dashboard lists six zones without ICU beds."
+        }
       },
       {
         "id_name": "SK - Saskatchewan's Dashboard - Hospitalized Cases",
@@ -20277,7 +20385,7 @@
           "meta_group_1": "Saskatchewan"
         },
         "notes": {
-          "notes_data": "Data from the original six reporting regions (up to 2020-09-13) was downloaded from here: https://publications.saskatchewan.ca/#/categories/4810 (https://publications.saskatchewan.ca/#/categories/4808). The new dataset with thirteen reporting regions does not include historical data."
+          "notes_data": "The source for the original six reporting regions through 2020-09-13 is https://publications.saskatchewan.ca/#/categories/4810 (https://publications.saskatchewan.ca/#/categories/4808). The six-region series (dashboard 927b7ff1-c2e5-4074-80ab-35015022a8e6) overlaps the thirteen-zone series from 2020-08-04 through 2020-09-13. Boundaries differ. Inpatient counts exclude ICU. In the 2022-02-06 CSV, distinguish empty subzone rows from 174 blank ICU cells on zone rows across 29 dates from 2021-09-15 to 2022-01-30. The 2021-10-06 dashboard (6e5dd7b2-c6b8-4fd0-8236-ef34873233d2) identifies the six affected zones as having no ICU beds. Some chart blanks correspond to explicit CSV zeros."
         }
       },
       {
@@ -20300,7 +20408,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Saskatchewan"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The thirteen-zone history begins on 2020-08-04. The companion CSV (61cfdd06-7749-4ae6-9975-d8b4f10d5651) switched to these zones on 2020-09-14. Use the provincial total separately from the sum of named zones."
+        }
       },
       {
         "id_name": "SK - Saskatchewan's Dashboard - Total Cases",
@@ -20324,7 +20434,7 @@
           "meta_group_1": "Saskatchewan"
         },
         "notes": {
-          "notes_data": "Dataset switches from original six reporting regions to thirteen reporting regions on 2020-09-14. The new dataset does not include historical data."
+          "notes_data": "The CSV switched from six regions to thirteen zones on 2020-09-14. The new series includes zone observations from 2020-08-04, overlapping the earlier series through 2020-09-13. Boundaries differ. The provincial total can exceed the sum of the named zones. See 95de79d5-5e5c-45c2-bbab-41daf3dbee5d for the dashboard."
         }
       },
       {
@@ -20769,7 +20879,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Yukon"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "REPORT_DATE_RECEIVED records when public health received the case report. Midnight UTC falls on the preceding calendar day in Yukon. The historical CSV (da39e741-b37d-4d18-99c1-a47bcddf1769) uses that local date. The capture date refers to the file as a whole."
+        }
       },
       {
         "id_name": "YT - Historical COVID-19 data dashboard - Cases time series",
@@ -20791,7 +20903,9 @@
           "meta_licence_url": "https://open.yukon.ca/open-government-licence-yukon",
           "meta_group_1": "Yukon"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "This file uses Yukon calendar dates for reports received by public health. The corresponding midnight UTC timestamps in 8eb9a22f-a2c0-4bdb-8f6c-ef8134901efe display one calendar day later in UTC. The filename includes the reference date 2022-11-01 and the later timestamp 2022-11-16 at 19:17 ET."
+        }
       },
       {
         "id_name": "YT - COVID-19 data dashboard - Cumulative and active cases by community",
@@ -21077,7 +21191,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Yukon"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "DATE_RESULTED gives the test result date. Midnight UTC falls on the previous Yukon calendar day used in df85acd3-c536-4b85-8ee1-5edcfde28a08. The 2022-07-21 version persisted through 2022-07-24. The 2022-07-25 update dropped 27 dates from 2020-02-27 through 2020-03-24 UTC, accounting for 252 tests."
+        }
       },
       {
         "id_name": "YT - Historical COVID-19 data dashboard - Testing time series",
@@ -21099,7 +21215,9 @@
           "meta_licence_url": "https://open.yukon.ca/open-government-licence-yukon",
           "meta_group_1": "Yukon"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "Test results are dated in Yukon local time. For example, 2020-03-24 here corresponds to 2020-03-25 at midnight UTC in 4a33ab2c-32a4-4630-8f6b-2bac2b1ce7ca. Earlier dashboard editions include additional dates. The filename includes the reference date 2022-11-01 and the later timestamp 2022-11-16 at 19:17 ET."
+        }
       },
       {
         "id_name": "YT - COVID-19 data dashboard - Hospitalization time series",
@@ -21121,7 +21239,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Yukon"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The first admission timestamp, 2020-07-15 at midnight UTC, corresponds to 2020-07-14 in the Yukon local calendar used by d720af0b-070a-4f67-ba5e-b1393757ba79. This calendar difference is separate from revisions. The 2022-11-07 capture changed DAILY_HOSP for 2022-10-30 UTC from zero to one."
+        }
       },
       {
         "id_name": "YT - Historical COVID-19 data dashboard - Hospitalization time series",
@@ -21143,7 +21263,9 @@
           "meta_licence_url": "https://open.yukon.ca/open-government-licence-yukon",
           "meta_group_1": "Yukon"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "This file uses local hospital admission dates. The first admission on 2020-07-14 corresponds to 2020-07-15 at midnight UTC in 2fb9f970-04e0-4502-ae4a-67ec866dcad9. The filename includes the reference date 2022-11-01 and the later timestamp 2022-11-16 at 19:17 ET."
+        }
       },
       {
         "id_name": "YT - Historical COVID-19 data dashboard - Data dictionary",
