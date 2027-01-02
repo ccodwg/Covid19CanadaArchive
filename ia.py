@@ -1,9 +1,14 @@
-# ia.py: Update metadata for Canadian COVID-19 Data Archive items on archive.org
+# ia.py: Upload Canadian COVID-19 Data Archive ZIPs and update metadata on archive.org
 # https://github.com/ccodwg/Covid19CanadaArchive
 # Maintainer: Jean-Paul R. Soucy
 #
 # Run from the repository root with uv installed. Configure credentials once before writing:
 #   uvx --from internetarchive ia configure
+#
+# Create or replace one or more prepared dataset ZIPs and sync their metadata:
+#   uv run --with internetarchive ia.py --upload /path/to/cc19da_UUID1.zip --dry-run
+#   uv run --with internetarchive ia.py --upload /path/to/cc19da_UUID1.zip /path/to/cc19da_UUID2.zip
+# Replacements do not save the old ZIP in IA file history. Dry runs only read IA metadata.
 #
 # Preview changes (replace UUID1 and UUID2 with actual UUIDs):
 #   uv run --with internetarchive ia.py --dry-run
@@ -23,6 +28,7 @@ from html import escape
 from io import BytesIO
 from pathlib import Path
 from urllib.parse import quote
+from zipfile import BadZipFile, ZipFile
 
 import internetarchive as ia
 
@@ -59,7 +65,7 @@ def gen_description(uuid):
     '''
     if 'url_fun_python' in d:
         descr += f'Dynamic URL retrieved from: <a href="{d["metadata"]["meta_url"]}">{d["metadata"]["meta_url"]}</a><br>'
-    else:
+    elif d.get('url') and d['url'] != 'NA':
         # Internet Archive encodes extra # characters in the link target.
         base, separator, fragment = d['url'].partition('#')
         href = base + separator + fragment.replace('#', '%23')
@@ -129,7 +135,11 @@ def gen_metadata(uuid):
     md = {
         'title': title,
         'mediatype': 'data',
-        'date': '2024-01-31',
+        'date': {  # Date of receipt for access to information disclosures
+            '58d1fdaa-25a2-42b6-85f6-806377798e7e': '2026-10-29',
+            '6cad1b76-d211-4e2d-b9fd-4f5006e94208': '2026-12-09',
+            'fd8fbaab-108b-42b6-b9e5-a5c32a26c661': '2023-01-31',
+        }.get(uuid, '2024-01-31'),
         'description': descr,
         'subject': subjects,
         'creator': 'Canadian COVID-19 Data Archive',
@@ -148,7 +158,7 @@ def gen_item_name(uuid):
 
 # compare generated metadata with archive.org metadata
 def metadata_equal(key, generated, existing):
-    if key == 'description':
+    if key == 'description' and isinstance(existing, str):
         existing = existing.replace(' rel="ugc nofollow"', '')
         existing = existing.replace('<br />', '<br>')
         generated = generated.strip().replace('<br></div>', '</div>')
@@ -156,26 +166,88 @@ def metadata_equal(key, generated, existing):
 
     return generated == existing
 
-# update metadata for a UUID
-def update_uuid_metadata(uuid, dry_run=False):
-    item = ia.get_item(gen_item_name(uuid))
-    md = gen_metadata(uuid)
-
+# Use the same comparison for metadata-only updates and existing dataset uploads.
+def sync_metadata(item, md, dry_run=False):
     changed = any(
         not metadata_equal(key, value, item.metadata.get(key))
         for key, value in md.items()
     )
 
     if not changed:
-        print(f'Unchanged: {uuid}')
+        print(f'Metadata unchanged: {item.identifier}')
     elif dry_run:
-        print(f'Would update: {uuid}')
+        print(f'Would update metadata: {item.identifier}')
     else:
-        print(f'Updating: {uuid}')
+        print(f'Updating metadata: {item.identifier}', flush=True)
         response = item.modify_metadata(md)
-        if not response.ok:
-            print(f'Failed: {uuid} (HTTP {response.status_code})')
+        response.raise_for_status()
+        result = response.json()
+        if not result.get('success'):
+            raise RuntimeError(f'Metadata update failed for {item.identifier}: {result}')
         time.sleep(1)
+
+def update_uuid_metadata(uuid, dry_run=False):
+    md = gen_metadata(uuid)
+    item = ia.get_item(gen_item_name(uuid))
+    if not item.exists:
+        print(f'Missing item: {item.identifier} (use --upload to create it)')
+        return
+    sync_metadata(item, md, dry_run)
+
+def dataset_zip_uuid(path):
+    """Require the canonical filename and a nonempty, readable ZIP directory."""
+    uuid = path.stem.removeprefix('cc19da_')
+    if uuid not in ds or path.name != gen_item_name(uuid) + '.zip':
+        raise ValueError(f'Expected cc19da_<catalogue UUID>.zip: {path}')
+    if not path.is_file():
+        raise ValueError(f'Not a file: {path}')
+    with ZipFile(path) as archive:
+        if not any(not member.is_dir() for member in archive.infolist()):
+            raise ValueError(f'Empty dataset ZIP: {path}')
+    return uuid
+
+def upload_dataset(zip_path, dry_run=False):
+    """Publish an existing ZIP as-is. Only a new item gets metadata on the PUT."""
+    path = Path(zip_path)
+    uuid = dataset_zip_uuid(path)
+    identifier = gen_item_name(uuid)
+    md = gen_metadata(uuid)
+    item = ia.get_item(identifier)
+    if item.is_dark or (item.exists and item.metadata.get('identifier') != identifier):
+        raise RuntimeError(f'Cannot confirm the existing IA item: {identifier}')
+
+    new_item = not item.exists
+    remote = item.get_file(path.name)
+    action = 'Create' if new_item else ('Replace' if remote.exists else 'Add')
+    with path.open('rb') as body:
+        # Compare against IA file metadata without downloading the previous ZIP.
+        unchanged = False
+        if remote.md5 and str(remote.size) == str(path.stat().st_size):
+            print(f'Checking MD5: {path.name}', flush=True)
+            digest = hashlib.md5(usedforsecurity=False)
+            for chunk in iter(lambda: body.read(1024 * 1024), b''):
+                digest.update(chunk)
+            unchanged = digest.hexdigest() == remote.md5
+            body.seek(0)
+
+        if unchanged:
+            print(f'ZIP unchanged: {path.name}')
+        elif dry_run:
+            print(f'Would {action.lower()}: {identifier}/{path.name}')
+            if new_item:
+                print(f'Would set initial metadata: {identifier}')
+        else:
+            print(f'{action}: {identifier}/{path.name}', flush=True)
+            response = item.upload_file(
+                body, key=path.name, metadata=md if new_item else None,
+                headers={'x-archive-keep-old-version': '0'},
+                verify=True, verbose=True, queue_derive=True,
+            )
+            response.raise_for_status()
+            print(f'Uploaded: {path.name}')
+
+    if not new_item:
+        sync_metadata(item, md, dry_run)
 
 def sync_catalogue(dry_run=False):
     item = ia.get_item('cc19da_ops')
@@ -185,6 +257,7 @@ def sync_catalogue(dry_run=False):
     elif dry_run:
         print('Would replace cc19da_ops/datasets.json')
     else:
+        # Preserve the operational catalogue's separate revision history.
         item.upload_file(BytesIO(catalogue), key='datasets.json', verify=True,
                          headers={'x-archive-keep-old-version': '1'})
         print(f'Uploaded cc19da_ops/datasets.json (MD5 {checksum})')
@@ -207,8 +280,23 @@ def update_metadata(uuids=None, dry_run=False):
 # command line interface
 if __name__ == '__main__':
     parser = argparse.ArgumentParser()
-    parser.add_argument('--uuid', nargs='+', help='Item UUIDs and/or "datasets" to sync datasets.json')
-    parser.add_argument('--dry-run', action='store_true')
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument('--uuid', nargs='+', help='Item UUIDs and/or "datasets" to sync datasets.json')
+    mode.add_argument('--upload', nargs='+', type=Path, metavar='ZIP',
+                      help='Create or replace cc19da_<UUID>.zip files and sync their metadata')
+    parser.add_argument('--dry-run', action='store_true', help='Read IA metadata without writing')
     args = parser.parse_args()
 
-    update_metadata(args.uuid, dry_run=args.dry_run)
+    if args.upload:
+        # Preflight the entire batch before the first remote write.
+        try:
+            uuids = [dataset_zip_uuid(path) for path in args.upload]
+        except (OSError, BadZipFile, ValueError) as exc:
+            parser.error(str(exc))
+        if len(set(uuids)) != len(uuids):
+            parser.error('Specify only one ZIP per dataset')
+        for i, path in enumerate(args.upload, 1):
+            print(f'[{i}/{len(args.upload)}] {path}', flush=True)
+            upload_dataset(path, dry_run=args.dry_run)
+    else:
+        update_metadata(args.uuid, dry_run=args.dry_run)
