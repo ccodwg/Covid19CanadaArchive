@@ -3611,7 +3611,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Nova Scotia"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The 2022 reports include weekly and monthly editions. File times are estimated from download modification times and may be later than the date on the report."
+        }
       },
       {
         "id_name": "NS - Communicable Disease Prevention and Control Respiratory Watch Report",
@@ -4621,7 +4623,10 @@
           "legacy_ssl": "True",
           "user": "True"
         },
-        "supplementary": {},
+        "supplementary": {
+          "ICES-COVID-19-Dashboard-Data-Notes.pdf": "Dashboard data notes and caveats (July 5, 2021)",
+          "ICES-COVID19-Dashboard-Terms-of-Reference.pdf": "Dashboard terms of reference (July 5, 2021)"
+        },
         "metadata": {
           "meta_name": "Vaccine coverage estimates for selected age groups by FSA",
           "meta_url": "https://www.ices.on.ca/DAS/AHRQ/COVID-19-Dashboard",
@@ -4630,7 +4635,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Ontario"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "Supplementary dashboard data notes and terms of reference dated July 5, 2021 also cover other ICES tables. The terms describe non-commercial use and acknowledgement requirements for the data."
+        }
       },
       {
         "id_name": "ON - ICES dashboard vaccine coverage estimates by priority groups",
@@ -4656,7 +4663,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Ontario"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "For dashboard documentation dated July 5, 2021, see the supplementary files under cd168371-86f5-41f3-9555-580cd50f9b3a."
+        }
       },
       {
         "id_name": "ON - ICES dashboard vaccine coverage estimates for adults with developmental disabilities",
@@ -4723,13 +4732,13 @@
           "meta_name": "Dataset",
           "meta_url": "https://open.toronto.ca/dataset/covid-19-cases-in-toronto/",
           "meta_url_name": "COVID-19 Cases in Toronto",
-          "meta_licence": "",
-          "meta_licence_url": "",
+          "meta_licence": "Open Government Licence - Toronto",
+          "meta_licence_url": "https://open.toronto.ca/open-data-licence/",
           "meta_group_1": "Ontario",
           "meta_group_2": "Toronto"
         },
         "notes": {
-          "notes_data": "Data are extracted at 3 PM on the Monday of a given week and posted by Wednesday. From 2022-07-27, all captures labelled .xlsx contain CSV data, including the 2022-08-02 file. Read these files as CSV. Two CSV files recovered from Eric Brown’s repository (https://github.com/eebrown/data2019nCoV) provide intermittent coverage in August 2020. Their collection times are estimates based on Git commit times."
+          "notes_data": "Data are extracted at 3 PM on the Monday of a given week and posted by Wednesday. From 2022-07-27, all captures labelled .xlsx contain CSV data, including the 2022-08-02 file. Read these files as CSV. Two CSV files recovered from Eric Brown’s repository (https://github.com/eebrown/data2019nCoV) provide intermittent coverage in August 2020. Their collection times are estimates based on Git commit times. Earlier July 2020 CSVs include forward sortation areas. The July 10, 15 and 22 files lack Assigned_ID. The July 22 download repeats July 15. Times are estimated from the original file modification times. Contains information licensed under the Open Government Licence – Toronto."
         }
       },
       {
@@ -5092,7 +5101,9 @@
           "meta_group_1": "Ontario",
           "meta_group_2": "Public Health Units"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "Interim PDF updates for January 2022 are archived separately under 1360edce-2c1e-42ea-baa3-4e556bbac264."
+        }
       },
       {
         "id_name": "ON - Grey Bruce (PHU) - COVID-19 data (webpage)",
@@ -5335,7 +5346,9 @@
           "meta_group_1": "Ontario",
           "meta_group_2": "Public Health Units"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "A summary workbook from December 6, 2021 is archived separately under 8e62913a-ea41-4423-b978-1802c95aba6e."
+        }
       },
       {
         "id_name": "ON - Niagara (PHU) - COVID-19 data - daily & active cases (webpage)",
@@ -5995,7 +6008,9 @@
         "file_ext": "csv",
         "dl_fun": "dl_file",
         "args": {},
-        "supplementary": {},
+        "supplementary": {
+          "listevariables_notesmetho_tsp_20201119.pdf": "Liste de variables et notes méthodologiques (19 novembre 2020)"
+        },
         "metadata": {
           "meta_name": "Cumulative time series of confirmed cases and deaths",
           "meta_url": "https://www.donneesquebec.ca/recherche/dataset/covid-19-portrait-quotidien-des-cas-confirmes",
@@ -6004,7 +6019,9 @@
           "meta_licence_url": "https://www.donneesquebec.ca/licence/#cc-by",
           "meta_group_1": "Quebec"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The supplementary methodological notes dated November 19, 2020 also describe the regional and demographic file (0c577d5e-999e-42c5-b4c1-66b3787c3a04)."
+        }
       },
       {
         "id_name": "QC - Portrait quotidien des cas confirmés répartis par région, groupe d’âge et sexe",
@@ -6026,7 +6043,9 @@
           "meta_licence_url": "https://www.donneesquebec.ca/licence/#cc-by",
           "meta_group_1": "Quebec"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "For the November 19, 2020 list of variables and methodological notes, see the supplementary document under d546a7f6-27ac-4305-bad6-b04435211e79."
+        }
       },
       {
         "id_name": "QC - Portrait des doses administrées par région d'administration (lieu de vaccination)",
@@ -6628,7 +6647,7 @@
           "meta_group_2": "Canada"
         },
         "notes": {
-          "notes_data": "The archived pages from 2022-04-04 to 2024-01-31 show an access denial."
+          "notes_data": "The archived pages from 2022-04-04 to 2024-01-31 show an access denial. The January 9, 2021 copy was recovered from the Wayback Machine. Its time is the Wayback capture time in Eastern Time. The HTML includes replay navigation."
         }
       },
       {
@@ -7687,7 +7706,10 @@
         "file_ext": "pdf",
         "dl_fun": "dl_file",
         "args": {},
-        "supplementary": {},
+        "supplementary": {
+          "public-exposures-flights-tables-Archived-2020.pdf": "Archived domestic and international flight exposures (2020)",
+          "public-exposures-flights-tables-Archived-2021.pdf": "Archived domestic and international flight exposures (2021)"
+        },
         "metadata": {
           "meta_name": "Public exposures - flights",
           "meta_url": "http://www.bccdc.ca/health-info/diseases-conditions/covid-19/public-exposures",
@@ -7696,7 +7718,9 @@
           "meta_licence_url": "",
           "meta_group_1": "British Columbia"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The supplementary lists cover domestic and international flights with a reported case in 2020 and 2021. They were distributed separately from the current exposure list."
+        }
       },
       {
         "id_name": "BC - Public exposures: regional exposure events (Vancouver Coastal webpage)",
@@ -8412,7 +8436,9 @@
           "meta_licence_url": "",
           "meta_group_1": "British Columbia"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The September and October 2020 cumulative maps are individual PNGs. Their filenames use estimated retrieval times from the original file modification times. The later compilation is a PDF."
+        }
       },
       {
         "id_name": "BC - Cumulative/weekly COVID-19 case counts by Local Health Area (LHA) maps (2022)",
@@ -8594,7 +8620,9 @@
           "meta_licence_url": "",
           "meta_group_1": "British Columbia"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "BCCDC originally published the Excel workbook at https://www.bccdc.ca/Health-Info-Site/Documents/BCCDC_COVID19_LHA_CHSA_Data.xlsx. Five early workbooks use the approval or preparation dates in the Notes sheet, with 20:00 assigned to each edition."
+        }
       },
       {
         "id_name": "BC - BC COVID-19 Data (Case data)",
@@ -8607,7 +8635,10 @@
         "file_ext": "csv",
         "dl_fun": "dl_file",
         "args": {},
-        "supplementary": {},
+        "supplementary": {
+          "BCCDC_COVID19_Dashboard_Case_Details_2020-07-08_reconstructed.csv": "Reconstructed case details for 2020-07-08 (CSV)",
+          "BCCDC_COVID19_Dashboard_Case_Details_2020-07-13_reconstructed.csv": "Reconstructed case details for 2020-07-13 (CSV)"
+        },
         "metadata": {
           "meta_name": "Case data",
           "meta_url": "http://www.bccdc.ca/health-info/diseases-conditions/covid-19/data",
@@ -8617,7 +8648,7 @@
           "meta_group_1": "British Columbia"
         },
         "notes": {
-          "notes_data": "The format of the column 'Reported_Date' is %Y-%m-%d except for 2020-08-24 to 2020-08-26 where it is %m/%d/%Y. Due to Excel's aggressive date conversion, the column 'Age_Group' may occasionally contain '19-Oct' rather than '10-19' (e.g., see this Twitter thread (https://twitter.com/vb_jens/status/1298661723876909056)). This archive may not represent a perfect record of the appearance of '19-Oct' as some files may have been processed in Excel prior to upload, either removing or introducing the anomalous value. On 2020-11-16 (a Monday), BCCDC retracted their daily datasets from their website and replaced them with datasets from the previous Friday (2020-11-13). These datasets have been saved as 'BCCDC_COVID19_Dashboard_Case_Details_2020-11-16_23-05.csv' and 'BCCDC_COVID19_Dashboard_Lab_Information_2020-11-16_23-05', whereas the retracted datasets have been preserved as 'BCCDC_COVID19_Dashboard_Case_Details_2020-11-16_19-27' and 'BCCDC_COVID19_Dashboard_Lab_Information_2020-11-16_19-27'."
+          "notes_data": "The format of the column 'Reported_Date' is %Y-%m-%d except for 2020-08-24 to 2020-08-26 where it is %m/%d/%Y. Due to Excel's aggressive date conversion, the column 'Age_Group' may occasionally contain '19-Oct' rather than '10-19' (e.g., see this Twitter thread (https://twitter.com/vb_jens/status/1298661723876909056)). This archive may not represent a perfect record of the appearance of '19-Oct' as some files may have been processed in Excel prior to upload, either removing or introducing the anomalous value. On 2020-11-16 (a Monday), BCCDC retracted their daily datasets from their website and replaced them with datasets from the previous Friday (2020-11-13). These datasets have been saved as 'BCCDC_COVID19_Dashboard_Case_Details_2020-11-16_23-05.csv' and 'BCCDC_COVID19_Dashboard_Lab_Information_2020-11-16_23-05', whereas the retracted datasets have been preserved as 'BCCDC_COVID19_Dashboard_Case_Details_2020-11-16_19-27' and 'BCCDC_COVID19_Dashboard_Lab_Information_2020-11-16_19-27'. One exception to the August date format is the August 24, 2020 capture at 19:16, which uses %Y-%m-%d. The 19:33 capture uses %m/%d/%Y. Additional early capture times are estimated from file modification times. Two supplementary CSVs reconstruct the July 8 and 13, 2020 releases from contributed working files. They retain the first five fields and case order, omit annotations and blank rows, and restore 19-Oct to 10-19. They are not original downloads. The July 9 files contain only 3,008 of 3,028 reported cases. No missing rows were inferred. The January 7, 2021 capture at 20:54 differs in age distribution from the one at 22:28 despite the same number of rows."
         }
       },
       {
@@ -9190,6 +9221,54 @@
           "meta_group_1": "British Columbia"
         },
         "notes": {}
+      },
+      {
+        "id_name": "BC - BC Vital Statistics Agency - Deaths by Local Health Area, 2020",
+        "uuid": "b318c5fe-4b2b-4004-af1d-a3fdd90e9ba1",
+        "active": "False",
+        "url": "NA",
+        "dir_parent": "bc",
+        "dir_file": "deaths-by-lha",
+        "file_name": "deaths-by-lha-2020",
+        "file_ext": "pdf",
+        "dl_fun": "dl_file",
+        "args": {},
+        "supplementary": {},
+        "metadata": {
+          "meta_name": "Deaths by Local Health Area, 2020",
+          "meta_url": "https://www2.gov.bc.ca/assets/gov/birth-adoption-death-marriage-and-divorce/statistics-reports/death-reports/deaths-by-lha-2020.pdf",
+          "meta_url_name": "BC Vital Statistics Agency",
+          "meta_licence": "",
+          "meta_licence_url": "",
+          "meta_group_1": "British Columbia"
+        },
+        "notes": {
+          "notes_data": "Monthly deaths from all causes by Local Health Area of residence in 2020. The July 12, 2021 edition preserved here reports 41,148 deaths. The July 26 revision reports 41,150."
+        }
+      },
+      {
+        "id_name": "BC - BCCDC - Weekly update on Variants of Concern",
+        "uuid": "61c3b413-de4c-4713-a39f-1e8ca3d9b73f",
+        "active": "False",
+        "url": "https://www.bccdc.ca/Health-Info-Site/Documents/VoC/VoC_Weekly_Summary_2022-06-23.pdf",
+        "dir_parent": "bc",
+        "dir_file": "bc-voc-weekly-summary",
+        "file_name": "VoC_Weekly_Summary",
+        "file_ext": "pdf",
+        "dl_fun": "dl_file",
+        "args": {},
+        "supplementary": {},
+        "metadata": {
+          "meta_name": "Weekly update on Variants of Concern",
+          "meta_url": "http://www.bccdc.ca/health-info/diseases-conditions/covid-19/data",
+          "meta_url_name": "BC COVID-19 Data",
+          "meta_licence": "",
+          "meta_licence_url": "",
+          "meta_group_1": "British Columbia"
+        },
+        "notes": {
+          "notes_data": "The June 23, 2022 report includes sequencing results for epidemiological week 23."
+        }
       }
     ],
     "can": [
@@ -10767,6 +10846,84 @@
           "meta_group_1": "Canada"
         },
         "notes": {}
+      },
+      {
+        "id_name": "CAN - CIHI - COVID-19 hospitalization and emergency department statistics",
+        "uuid": "5eccce70-9fce-4be8-98f1-b022cd035620",
+        "active": "False",
+        "url": "NA",
+        "dir_parent": "can",
+        "dir_file": "cihi-covid-hospital-emergency",
+        "file_name": "covid-19-hospitalization-emergency-department-statistics",
+        "file_ext": "xlsx",
+        "dl_fun": "dl_file",
+        "args": {},
+        "supplementary": {
+          "covid-19-hospitalization-emergency-department-statistics-apr-2021-sep-2021-en.xlsx": "Companion tables for April to September 2021"
+        },
+        "metadata": {
+          "meta_name": "Hospitalization and emergency department statistics",
+          "meta_url": "https://www.cihi.ca/en/covid-19-hospitalization-and-emergency-department-statistics",
+          "meta_url_name": "COVID-19 hospitalization and emergency department statistics",
+          "meta_licence": "",
+          "meta_licence_url": "",
+          "meta_group_1": "Canada",
+          "meta_group_2": "Canadian Institute for Health Information"
+        },
+        "notes": {
+          "notes_data": "The March 8, 2022 CIHI download includes two workbooks. The indexed workbook covers January 2020 to March 2021. The companion workbook for April to September 2021 is in supplementary files."
+        }
+      },
+      {
+        "id_name": "CAN - Esri Canada - Regional health boundaries",
+        "uuid": "b8b0dcfe-bee3-48c6-94f2-0aacbf19ea84",
+        "active": "False",
+        "url": "NA",
+        "dir_parent": "can",
+        "dir_file": "esri-regional-health-boundaries",
+        "file_name": "RegionalHealthBoundaries",
+        "file_ext": "zip",
+        "dl_fun": "dl_file",
+        "args": {},
+        "supplementary": {
+          "RegionalHealthBoundaries-2020-09-16-fgdb.zip": "Regional health boundaries, September 16, 2020 (file geodatabase)"
+        },
+        "metadata": {
+          "meta_name": "Regional health boundaries and population estimates",
+          "meta_url": "https://resources-covid19canada.hub.arcgis.com/datasets/regionalhealthboundaries-1",
+          "meta_url_name": "Esri Canada COVID-19 resources",
+          "meta_licence": "",
+          "meta_licence_url": "",
+          "meta_group_1": "Canada",
+          "meta_group_2": "Esri Canada"
+        },
+        "notes": {
+          "notes_data": "The ZIPs contain shapefiles with health region boundaries, counts and population estimates by age. The filenames use the export dates with an assigned time of 20:00. The September 16, 2020 file geodatabase is an alternative format. Esri Canada credits Environics Analytics for population data."
+        }
+      },
+      {
+        "id_name": "CAN - Health regions and COVID-19 zones - 2020 population estimates",
+        "uuid": "36ebd8b6-1c98-4f9d-938b-ad35dbdc5315",
+        "active": "False",
+        "url": "NA",
+        "dir_parent": "can",
+        "dir_file": "covid-zone-population-estimates",
+        "file_name": "HR_Covid_Zones_PopEstimates2020",
+        "file_ext": "zip",
+        "dl_fun": "dl_file",
+        "args": {},
+        "supplementary": {},
+        "metadata": {
+          "meta_name": "Health regions and COVID-19 zones, 2020",
+          "meta_url": "https://archive.org/details/cc19da_extra-datasets",
+          "meta_url_name": "Historical health region geography",
+          "meta_licence": "",
+          "meta_licence_url": "",
+          "meta_group_1": "Canada"
+        },
+        "notes": {
+          "notes_data": "The shapefile contains health region boundaries, COVID-19 reporting zones in Saskatchewan and 2020 population estimates."
+        }
       }
     ],
     "mb": [
@@ -13119,6 +13276,84 @@
         "notes": {
           "notes_data": "Check the reporting period on the cover. The 2022-12-18 to 2022-12-31 report spans two weeks and the four reports from 2023-04-30 through 2023-08-26 span four or five weeks each. Table 4 assigns regions using laboratory data. It does not specify residence or treating facility. The 2023-08-29 report counts admissions for COVID-19 only. See 2e985e29-fbf0-4039-99d5-4eb8870862cc for the subsequent definition."
         }
+      },
+      {
+        "id_name": "NB - ATI 9925 - Daily COVID-19 deaths by health region",
+        "uuid": "6cad1b76-d211-4e2d-b9fd-4f5006e94208",
+        "active": "False",
+        "url": "NA",
+        "dir_parent": "nb",
+        "dir_file": "ati-9925-daily-deaths",
+        "file_name": "ATI-9925-daily-deaths",
+        "file_ext": "pdf",
+        "dl_fun": "dl_file",
+        "args": {},
+        "supplementary": {
+          "COVID-19 deaths After Reconcilation_2026-10-29_07-50.pdf": "Superseded daily regional disclosure, June 1 to October 15, 2022",
+          "COVID-19 deaths Before Reconcilation_2026-10-29_07-50.pdf": "Superseded daily regional disclosure, March 1, 2020 to May 31, 2022",
+          "README.md": "ATI 9925 background, files and reconciliation notes"
+        },
+        "metadata": {
+          "meta_name": "Daily deaths by health region",
+          "meta_url": "https://www2.gnb.ca/content/gnb/en/departments/health.html",
+          "meta_url_name": "New Brunswick Department of Health - ATI 9925",
+          "meta_licence": "",
+          "meta_licence_url": "",
+          "meta_group_1": "New Brunswick",
+          "meta_group_2": "Access to information requests"
+        },
+        "notes": {
+          "notes_data": "Received by Jean-Paul R. Soucy from the New Brunswick Department of Health on December 9, 2026. The revised disclosure covers March 1, 2020 to October 15, 2022 and supersedes both October 29 components. It totals 715 deaths, one fewer than the monthly disclosure (58d1fdaa-25a2-42b6-85f6-806377798e7e). See the supplementary README and the reconciliation report (71dc5c7b-f61f-4967-b923-57a2cd7c5d5a)."
+        }
+      },
+      {
+        "id_name": "NB - ATI 9925 - Monthly provincial COVID-19 deaths",
+        "uuid": "58d1fdaa-25a2-42b6-85f6-806377798e7e",
+        "active": "False",
+        "url": "NA",
+        "dir_parent": "nb",
+        "dir_file": "ati-9925-monthly-deaths",
+        "file_name": "ATI-9925-monthly-deaths",
+        "file_ext": "pdf",
+        "dl_fun": "dl_file",
+        "args": {},
+        "supplementary": {},
+        "metadata": {
+          "meta_name": "Monthly provincial deaths",
+          "meta_url": "https://www2.gnb.ca/content/gnb/en/departments/health.html",
+          "meta_url_name": "New Brunswick Department of Health - ATI 9925",
+          "meta_licence": "",
+          "meta_licence_url": "",
+          "meta_group_1": "New Brunswick",
+          "meta_group_2": "Access to information requests"
+        },
+        "notes": {
+          "notes_data": "Received by Jean-Paul R. Soucy from the New Brunswick Department of Health on October 29, 2026. The monthly tables cover March 1, 2020 to October 15, 2022. They total 716 deaths, compared with 715 in the revised daily series. The counts differ in September through November 2021. See 6cad1b76-d211-4e2d-b9fd-4f5006e94208 for that series and the shared README."
+        }
+      },
+      {
+        "id_name": "NB - Department of Health - COVID-19 Report - Deceased Reconciliation",
+        "uuid": "71dc5c7b-f61f-4967-b923-57a2cd7c5d5a",
+        "active": "False",
+        "url": "https://www2.gnb.ca/content/dam/gnb/Departments/eco-bce/Promo/covid-19/report-rapport/Deceased-Reconciliation.pdf",
+        "dir_parent": "nb",
+        "dir_file": "deceased-reconciliation",
+        "file_name": "Deceased-Reconciliation",
+        "file_ext": "pdf",
+        "dl_fun": "dl_file",
+        "args": {},
+        "supplementary": {},
+        "metadata": {
+          "meta_name": "Deceased Reconciliation",
+          "meta_url": "https://www2.gnb.ca/content/dam/gnb/Departments/eco-bce/Promo/covid-19/report-rapport/Deceased-Reconciliation.pdf",
+          "meta_url_name": "New Brunswick Department of Health",
+          "meta_licence": "",
+          "meta_licence_url": "",
+          "meta_group_1": "New Brunswick"
+        },
+        "notes": {
+          "notes_data": "The October 14, 2022 report describes the reconciliation of reported deaths. Figure 6 uses date of death despite its axis label. See also the revised daily disclosure (6cad1b76-d211-4e2d-b9fd-4f5006e94208)."
+        }
       }
     ],
     "nl": [
@@ -13610,7 +13845,9 @@
         "file_ext": "json",
         "dl_fun": "dl_file",
         "args": {},
-        "supplementary": {},
+        "supplementary": {
+          "nl_hr_geometry.json": "Health region polygons and summary attributes (March 15, 2022, Esri JSON)"
+        },
         "metadata": {
           "meta_name": "Health region summary",
           "meta_url": "https://experience.arcgis.com/experience/280d17f9bd5d47e9870b6aba8222e5f4",
@@ -13620,7 +13857,7 @@
           "meta_group_1": "Newfoundland and Labrador"
         },
         "notes": {
-          "notes_data": "The meaning of Hospital and ICU changed while the field names stayed the same. The 2022-12-21 update reports 19 hospital and 2 ICU patients present. The 2023-01-04 update reports 35 hospital and 5 ICU admissions over 2022-12-18 to 2022-12-31. Use the published reporting period. Feature edit times cannot date individual admissions. Treat fields other than deaths, hospitalizations and ICU counts with caution."
+          "notes_data": "The meaning of Hospital and ICU changed while the field names stayed the same. The 2022-12-21 update reports 19 hospital and 2 ICU patients present. The 2023-01-04 update reports 35 hospital and 5 ICU admissions over 2022-12-18 to 2022-12-31. Use the published reporting period. Feature edit times cannot date individual admissions. Treat fields other than deaths, hospitalizations and ICU counts with caution. The supplementary March 15, 2022 JSON includes polygon geometry for the four regions. Its attributes match the indexed 22:10 capture. The coordinates use Web Mercator (EPSG:3857)."
         }
       },
       {
@@ -15093,7 +15330,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Ontario"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "For dashboard documentation dated July 5, 2021, see the supplementary files under cd168371-86f5-41f3-9555-580cd50f9b3a."
+        }
       },
       {
         "id_name": "ON - 2021-22: Summary of cases in schools",
@@ -15461,7 +15700,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Ontario"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "For dashboard documentation dated July 5, 2021, see the supplementary files under cd168371-86f5-41f3-9555-580cd50f9b3a."
+        }
       },
       {
         "id_name": "ON - ICES dashboard percent positivity by age group and Public Health Unit (PHU)",
@@ -15483,7 +15724,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Ontario"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "For dashboard documentation dated July 5, 2021, see the supplementary files under cd168371-86f5-41f3-9555-580cd50f9b3a."
+        }
       },
       {
         "id_name": "ON - Public Health Ontario: COVID-19 Data and Surveillance - Trends of COVID-19 Incidence in Ontario",
@@ -16420,7 +16663,11 @@
         "dl_fun": "dl_file",
         "args": {},
         "supplementary": {
-          "Workplace Outbreak Dashboard_Technical Notes.pdf": "Technical notes on community and workplace outbreaks (January 2021)"
+          "Workplace Outbreak Dashboard_Technical Notes.pdf": "Technical notes on community and workplace outbreaks (January 2021)",
+          "8eb0-Toronto-Active-Institutional-Outbreaks-September-18-2020_2020-09-20_12-26.xlsx": "Active institutional outbreaks, September 18, 2020",
+          "96bc-Toronto-Active-Institutional-Outbreaks-September-21-2020_2020-09-21_20-47.xlsx": "Active institutional outbreaks, September 21, 2020",
+          "8f4d-Toronto-Active-Shelter-Outbreaks-September-21-2020_2020-09-21_20-47.xlsx": "Active shelter outbreaks, September 21, 2020",
+          "9658-Toronto-Active-Shelter-Outbreaks-September-18-2020_2020-09-20_12-26.xlsx": "Active shelter outbreaks, September 18, 2020"
         },
         "metadata": {
           "meta_name": "Dataset",
@@ -16431,7 +16678,9 @@
           "meta_group_1": "Ontario",
           "meta_group_2": "Toronto"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The September 2020 supplementary workbooks list outbreaks in hospitals and retirement homes separately from those in shelters. The later workbook includes both settings alongside other outbreak categories."
+        }
       },
       {
         "id_name": "ON - Peterborough (PHU) - Local COVID tracker - Overview (webpage)",
@@ -16668,7 +16917,8 @@
         "dl_fun": "dl_file",
         "args": {},
         "supplementary": {
-          "External Dashboard Technical Notes.DOCX.pdf": "Dashboard summary and technical notes (October 2020)"
+          "External Dashboard Technical Notes.DOCX.pdf": "Dashboard summary and technical notes (October 2020)",
+          "Toronto Daily Status 2021-12-09.pdf": "Weekday status of cases (December 9, 2021, PDF)"
         },
         "metadata": {
           "meta_name": "Dataset",
@@ -16680,7 +16930,7 @@
           "meta_group_2": "Toronto"
         },
         "notes": {
-          "notes_data": "From 2022-06-18 to 2023-02-21, this dataset and 'Case & Outbreak Counts' (31a231af-14e0-4610-ba81-c4f3830af9ab) were downloaded from the same workbook. The files are identical on all 249 dates."
+          "notes_data": "From 2022-06-18 to 2023-02-21, this dataset and 'Case & Outbreak Counts' (31a231af-14e0-4610-ba81-c4f3830af9ab) were downloaded from the same workbook. The files are identical on all 249 dates. A supplementary PDF shows the weekday status display for December 9, 2021."
         }
       },
       {
@@ -16707,7 +16957,7 @@
           "meta_group_2": "Toronto"
         },
         "notes": {
-          "notes_data": "From 2022-06-18 to 2023-02-21, this dataset and 'Hospitalizations & Deaths' (63f6f5a1-717b-437f-80ff-b1737dcc9ca2) were downloaded from the same workbook. The files are identical on 242 of the 249 dates."
+          "notes_data": "From 2022-06-18 to 2023-02-21, this dataset and 'Hospitalizations & Deaths' (63f6f5a1-717b-437f-80ff-b1737dcc9ca2) were downloaded from the same workbook. The files are identical on 242 of the 249 dates. Additional June to August 2020 downloads are from Alf Whitehead (https://github.com/alfwhitehead/covid-datasets). Their times are estimated from Git commits. On June 9, the 15:05 workbook differs from the evening capture in neighbourhood counts and rates."
         }
       },
       {
@@ -17935,6 +18185,730 @@
           "meta_group_1": "Ontario"
         },
         "notes": {}
+      },
+      {
+        "id_name": "ON - City of Toronto - COVID-19 wastewater surveillance dashboard",
+        "uuid": "b2f67146-ca04-460f-a4cb-a7109264be0b",
+        "active": "False",
+        "url": "https://www.toronto.ca/wp-content/uploads/2022/04/9501-2022-04-19d-Toronto-PHU.pdf",
+        "dir_parent": "on",
+        "dir_file": "toronto-wastewater-dashboard",
+        "file_name": "9501-2022-04-19d-Toronto-PHU",
+        "file_ext": "pdf",
+        "dl_fun": "dl_file",
+        "args": {},
+        "supplementary": {},
+        "metadata": {
+          "meta_name": "Toronto summary",
+          "meta_url": "https://www.toronto.ca/home/covid-19/covid-19-pandemic-data/covid-19-wastewater-surveillance/",
+          "meta_url_name": "COVID-19: Wastewater Surveillance",
+          "meta_licence": "",
+          "meta_licence_url": "",
+          "meta_group_1": "Ontario",
+          "meta_group_2": "Toronto"
+        },
+        "notes": {
+          "notes_data": "The city reused a URL containing April 19. This report covers May 15 to June 13, 2022, was printed June 14 and was saved June 18."
+        }
+      },
+      {
+        "id_name": "ON - Eastern (PHU) - Local status updates and statistics",
+        "uuid": "1360edce-2c1e-42ea-baa3-4e556bbac264",
+        "active": "False",
+        "url": "NA",
+        "dir_parent": "on",
+        "dir_file": "on-phu-eastern-interim",
+        "file_name": "eastern",
+        "file_ext": "pdf",
+        "dl_fun": "dl_file",
+        "args": {},
+        "supplementary": {},
+        "metadata": {
+          "meta_name": "Interim updates (PDF)",
+          "meta_url": "https://eohu.ca/en/covid/covid-19-status-update-for-eohu-region",
+          "meta_url_name": "Eastern (PHU) - COVID-19 data",
+          "meta_licence": "",
+          "meta_licence_url": "",
+          "meta_group_1": "Ontario",
+          "meta_group_2": "Public Health Units"
+        },
+        "notes": {
+          "notes_data": "The four original filenames say 2021. The reports and modification times place them in January 2022. The interim update dated January 25 was saved on January 26. See also the archived webpage (cd1db4e8-c4e5-4b24-86a5-2294281919c6)."
+        }
+      },
+      {
+        "id_name": "ON - Huron Perth (PHU) - COVID-19 summary",
+        "uuid": "9e448517-6c62-4d98-920d-11eb91b75344",
+        "active": "False",
+        "url": "NA",
+        "dir_parent": "on",
+        "dir_file": "on-phu-huron-perth-summary",
+        "file_name": "HPPH-COVID-19-summary",
+        "file_ext": "pdf",
+        "dl_fun": "dl_file",
+        "args": {},
+        "supplementary": {},
+        "metadata": {
+          "meta_name": "Summary (PDF)",
+          "meta_url": "https://www.hpph.ca/en/health-matters/covid-19-in-huron-and-perth.aspx",
+          "meta_url_name": "Huron Perth (PHU) - COVID-19 data",
+          "meta_licence": "",
+          "meta_licence_url": "",
+          "meta_group_1": "Ontario",
+          "meta_group_2": "Public Health Units"
+        },
+        "notes": {
+          "notes_data": "The January 25, 2022 edition was saved the following morning. Some text in the dashboard exports may not extract in reading order."
+        }
+      },
+      {
+        "id_name": "ON - ICES - Vaccine coverage by neighbourhood COVID-19 risk among immigrants, refugees and other newcomers",
+        "uuid": "31c477d4-95fe-44e6-8a96-e2b50d948045",
+        "active": "False",
+        "url": "https://www.ices.on.ca/~/media/Files/COVID-19/ICES-Report-COVID-19-Vaccine-coverage-by-neighbourhood-risk-among-immigrants.ashx?la=en-CA",
+        "dir_parent": "on",
+        "dir_file": "ices-vaccine-coverage-newcomers",
+        "file_name": "ICES-Report-COVID-19-Vaccine-coverage-by-neighbourhood-risk-among-immigrants",
+        "file_ext": "pdf",
+        "dl_fun": "dl_file",
+        "args": {},
+        "supplementary": {},
+        "metadata": {
+          "meta_name": "Vaccine coverage by neighbourhood risk among newcomers",
+          "meta_url": "https://www.ices.on.ca/DAS/AHRQ/COVID-19-Dashboard",
+          "meta_url_name": "ICES COVID-19 Dashboard",
+          "meta_licence": "",
+          "meta_licence_url": "",
+          "meta_group_1": "Ontario",
+          "meta_group_2": "ICES"
+        },
+        "notes": {
+          "notes_data": "Report dated April 29, 2021. The file was saved in July 2021."
+        }
+      },
+      {
+        "id_name": "ON - Middlesex-London (PHU) - Summary of COVID-19 cases",
+        "uuid": "8e62913a-ea41-4423-b978-1802c95aba6e",
+        "active": "False",
+        "url": "NA",
+        "dir_parent": "on",
+        "dir_file": "on-phu-middlesex-london-summary",
+        "file_name": "summary_of_covid-19_cases_in_middlesex-london",
+        "file_ext": "xlsx",
+        "dl_fun": "dl_file",
+        "args": {},
+        "supplementary": {},
+        "metadata": {
+          "meta_name": "Summary workbook",
+          "meta_url": "https://www.healthunit.com/novel-coronavirus",
+          "meta_url_name": "Middlesex-London (PHU) - Summary of COVID-19 Cases in Middlesex-London",
+          "meta_licence": "",
+          "meta_licence_url": "",
+          "meta_group_1": "Ontario",
+          "meta_group_2": "Public Health Units"
+        },
+        "notes": {
+          "notes_data": "This workbook includes a list of cases, daily status, testing and vaccination tables. The dashboard webpage is archived under b32a2f6b-7745-4bb1-9f9b-7ad0000d98a0."
+        }
+      },
+      {
+        "id_name": "ON - Ministry of Health - Coronavirus situation reports",
+        "uuid": "5c857c63-a6d3-4d92-97ce-85f50e04fcd1",
+        "active": "False",
+        "url": "NA",
+        "dir_parent": "on",
+        "dir_file": "moh-situation-reports",
+        "file_name": "coronavirussituationreport",
+        "file_ext": "pdf",
+        "dl_fun": "dl_file",
+        "args": {},
+        "supplementary": {},
+        "metadata": {
+          "meta_name": "Situation reports 1 to 20",
+          "meta_url": "https://myrnao.ca/daily_situational_reports_from_ontarios_moh_eoc",
+          "meta_url_name": "Daily Situational Reports from Ontario’s MOH EOC",
+          "meta_licence": "",
+          "meta_licence_url": "",
+          "meta_group_1": "Ontario"
+        },
+        "notes": {
+          "notes_data": "Ontario Ministry of Health emergency management reports for January 25 to February 13, 2020. The filenames use report dates with an assigned time of 20:00. The files were saved in December 2020. Reports 1 to 3 include a distribution notice."
+        }
+      },
+      {
+        "id_name": "ON - Ontario Science Table - Current status",
+        "uuid": "f36db175-1603-4f08-b66e-bfa9c3b3f8a8",
+        "active": "False",
+        "url": "NA",
+        "dir_parent": "on",
+        "dir_file": "ost-current-status",
+        "file_name": "Current-Status",
+        "file_ext": "png",
+        "dl_fun": "dl_file",
+        "args": {},
+        "supplementary": {},
+        "metadata": {
+          "meta_name": "Current status",
+          "meta_url": "https://covid19-sciencetable.ca/ontario-dashboard/",
+          "meta_url_name": "Ontario COVID-19 Science Advisory Table - Ontario Dashboard",
+          "meta_licence": "",
+          "meta_licence_url": "",
+          "meta_group_1": "Ontario",
+          "meta_group_2": "Ontario Science Table"
+        },
+        "notes": {
+          "notes_data": "Summary tables show indicators with different reference dates. Dates identify Ontario Dashboard editions. The images were recovered in September 2022. The edition time of 20:00 is assigned. See https://doi.org/10.47326/ocsat.dashboard.2021.1.0."
+        }
+      },
+      {
+        "id_name": "ON - Ontario Science Table - Daily deaths",
+        "uuid": "0d6aae3f-60dd-42f3-91ad-fe09e235e589",
+        "active": "False",
+        "url": "NA",
+        "dir_parent": "on",
+        "dir_file": "ost-daily-deaths",
+        "file_name": "Daily-COVID-19-Deaths-in-Ontario",
+        "file_ext": "png",
+        "dl_fun": "dl_file",
+        "args": {},
+        "supplementary": {},
+        "metadata": {
+          "meta_name": "Daily deaths",
+          "meta_url": "https://covid19-sciencetable.ca/ontario-dashboard/",
+          "meta_url_name": "Ontario COVID-19 Science Advisory Table - Ontario Dashboard",
+          "meta_licence": "",
+          "meta_licence_url": "",
+          "meta_group_1": "Ontario",
+          "meta_group_2": "Ontario Science Table"
+        },
+        "notes": {
+          "notes_data": "On April 27, 2021 the vertical axis identifies deaths but an annotation refers to new cases. Dates identify Ontario Dashboard editions. The images were recovered in September 2022. The edition time of 20:00 is assigned. See https://doi.org/10.47326/ocsat.dashboard.2021.1.0."
+        }
+      },
+      {
+        "id_name": "ON - Ontario Science Table - Distribution of variants",
+        "uuid": "bfa08ac2-88f1-43d3-8023-12d3e5e7aadb",
+        "active": "False",
+        "url": "NA",
+        "dir_parent": "on",
+        "dir_file": "ost-variants",
+        "file_name": "Distribution-of-Variant",
+        "file_ext": "png",
+        "dl_fun": "dl_file",
+        "args": {},
+        "supplementary": {},
+        "metadata": {
+          "meta_name": "Distribution of variants",
+          "meta_url": "https://covid19-sciencetable.ca/ontario-dashboard/",
+          "meta_url_name": "Ontario COVID-19 Science Advisory Table - Ontario Dashboard",
+          "meta_licence": "",
+          "meta_licence_url": "",
+          "meta_group_1": "Ontario",
+          "meta_group_2": "Ontario Science Table"
+        },
+        "notes": {
+          "notes_data": "Variant categories change over time. Dates identify Ontario Dashboard editions. The images were recovered in September 2022. The edition time of 20:00 is assigned. See https://doi.org/10.47326/ocsat.dashboard.2021.1.0."
+        }
+      },
+      {
+        "id_name": "ON - Ontario Science Table - Effective reproduction number - Combined",
+        "uuid": "67a28c4b-a33f-4466-b0c5-b7a0e21ab3e1",
+        "active": "False",
+        "url": "NA",
+        "dir_parent": "on",
+        "dir_file": "ost-rt-combined",
+        "file_name": "Effective-Reproduction-Number-Rt_Combined",
+        "file_ext": "png",
+        "dl_fun": "dl_file",
+        "args": {},
+        "supplementary": {},
+        "metadata": {
+          "meta_name": "Effective reproduction number - Combined",
+          "meta_url": "https://covid19-sciencetable.ca/ontario-dashboard/",
+          "meta_url_name": "Ontario COVID-19 Science Advisory Table - Ontario Dashboard",
+          "meta_licence": "",
+          "meta_licence_url": "",
+          "meta_group_1": "Ontario",
+          "meta_group_2": "Ontario Science Table"
+        },
+        "notes": {
+          "notes_data": "For the preceding split panels see 457a5bb6-f4bc-4e72-b8db-95343c607ef1. Later figures caution that R(t) cannot be estimated accurately after December 23, 2021. Dates identify Ontario Dashboard editions. The images were recovered in September 2022. The edition time of 20:00 is assigned. See https://doi.org/10.47326/ocsat.dashboard.2021.1.0."
+        }
+      },
+      {
+        "id_name": "ON - Ontario Science Table - Effective reproduction number - Variant groups",
+        "uuid": "457a5bb6-f4bc-4e72-b8db-95343c607ef1",
+        "active": "False",
+        "url": "NA",
+        "dir_parent": "on",
+        "dir_file": "ost-rt-by-variant",
+        "file_name": "Effective-Reproduction-Number-Rt",
+        "file_ext": "png",
+        "dl_fun": "dl_file",
+        "args": {},
+        "supplementary": {},
+        "metadata": {
+          "meta_name": "Effective reproduction number - Variant groups",
+          "meta_url": "https://covid19-sciencetable.ca/ontario-dashboard/",
+          "meta_url_name": "Ontario COVID-19 Science Advisory Table - Ontario Dashboard",
+          "meta_licence": "",
+          "meta_licence_url": "",
+          "meta_group_1": "Ontario",
+          "meta_group_2": "Ontario Science Table"
+        },
+        "notes": {
+          "notes_data": "Separate panels compare new variants of concern and early variants. For the combined series see 67a28c4b-a33f-4466-b0c5-b7a0e21ab3e1. Dates identify Ontario Dashboard editions. The images were recovered in September 2022. The edition time of 20:00 is assigned. See https://doi.org/10.47326/ocsat.dashboard.2021.1.0."
+        }
+      },
+      {
+        "id_name": "ON - Ontario Science Table - Estimated incidence - Combined",
+        "uuid": "f80662a3-a469-4d39-a324-9f1f522339c6",
+        "active": "False",
+        "url": "NA",
+        "dir_parent": "on",
+        "dir_file": "ost-incidence-combined",
+        "file_name": "Estimated-Incidence_Combined",
+        "file_ext": "png",
+        "dl_fun": "dl_file",
+        "args": {},
+        "supplementary": {},
+        "metadata": {
+          "meta_name": "Estimated incidence - Combined",
+          "meta_url": "https://covid19-sciencetable.ca/ontario-dashboard/",
+          "meta_url_name": "Ontario COVID-19 Science Advisory Table - Ontario Dashboard",
+          "meta_licence": "",
+          "meta_licence_url": "",
+          "meta_group_1": "Ontario",
+          "meta_group_2": "Ontario Science Table"
+        },
+        "notes": {
+          "notes_data": "Earlier figures include separate variant estimates. Later figures identify changes in testing after December 23, 2021. See also d2502d66-edb4-4d4f-ad6e-290e7ad2718f. Dates identify Ontario Dashboard editions. The images were recovered in September 2022. The edition time of 20:00 is assigned. See https://doi.org/10.47326/ocsat.dashboard.2021.1.0."
+        }
+      },
+      {
+        "id_name": "ON - Ontario Science Table - Estimated incidence - Variant groups",
+        "uuid": "d2502d66-edb4-4d4f-ad6e-290e7ad2718f",
+        "active": "False",
+        "url": "NA",
+        "dir_parent": "on",
+        "dir_file": "ost-incidence-by-variant",
+        "file_name": "Estimated-Incidence-per-100000-Inhabitants-per-Week-in-Ontario",
+        "file_ext": "png",
+        "dl_fun": "dl_file",
+        "args": {},
+        "supplementary": {},
+        "metadata": {
+          "meta_name": "Estimated incidence - Variant groups",
+          "meta_url": "https://covid19-sciencetable.ca/ontario-dashboard/",
+          "meta_url_name": "Ontario COVID-19 Science Advisory Table - Ontario Dashboard",
+          "meta_licence": "",
+          "meta_licence_url": "",
+          "meta_group_1": "Ontario",
+          "meta_group_2": "Ontario Science Table"
+        },
+        "notes": {
+          "notes_data": "Separate panels compare new variants of concern and early variants. For the combined figure see f80662a3-a469-4d39-a324-9f1f522339c6. Dates identify Ontario Dashboard editions. The images were recovered in September 2022. The edition time of 20:00 is assigned. See https://doi.org/10.47326/ocsat.dashboard.2021.1.0."
+        }
+      },
+      {
+        "id_name": "ON - Ontario Science Table - Estimated incidence by public health unit",
+        "uuid": "8f640e81-1592-4a5a-9fa7-9f00661c6f5b",
+        "active": "False",
+        "url": "NA",
+        "dir_parent": "on",
+        "dir_file": "ost-incidence-by-phu",
+        "file_name": "Estimated-Incidence_Combined_by-PHU",
+        "file_ext": "png",
+        "dl_fun": "dl_file",
+        "args": {},
+        "supplementary": {},
+        "metadata": {
+          "meta_name": "Estimated incidence by public health unit",
+          "meta_url": "https://covid19-sciencetable.ca/ontario-dashboard/",
+          "meta_url_name": "Ontario COVID-19 Science Advisory Table - Ontario Dashboard",
+          "meta_licence": "",
+          "meta_licence_url": "",
+          "meta_group_1": "Ontario",
+          "meta_group_2": "Ontario Science Table"
+        },
+        "notes": {
+          "notes_data": "Bars compare health units using daily rates per million inhabitants. Dates identify Ontario Dashboard editions. The images were recovered in September 2022. The edition time of 20:00 is assigned. See https://doi.org/10.47326/ocsat.dashboard.2021.1.0."
+        }
+      },
+      {
+        "id_name": "ON - Ontario Science Table - Hospitalizations and ICU occupancy",
+        "uuid": "70ed34ab-e395-4f33-8a4f-ce11464b147b",
+        "active": "False",
+        "url": "NA",
+        "dir_parent": "on",
+        "dir_file": "ost-hospital-icu",
+        "file_name": "Daily-COVID-19-Hospitalizations-and-ICU-Occupancy-in-Ontario",
+        "file_ext": "png",
+        "dl_fun": "dl_file",
+        "args": {},
+        "supplementary": {},
+        "metadata": {
+          "meta_name": "Hospitalizations and ICU occupancy",
+          "meta_url": "https://covid19-sciencetable.ca/ontario-dashboard/",
+          "meta_url_name": "Ontario COVID-19 Science Advisory Table - Ontario Dashboard",
+          "meta_licence": "",
+          "meta_licence_url": "",
+          "meta_group_1": "Ontario",
+          "meta_group_2": "Ontario Science Table"
+        },
+        "notes": {
+          "notes_data": "The figure shows patients in hospital and in intensive care. Dates identify Ontario Dashboard editions. The images were recovered in September 2022. The edition time of 20:00 is assigned. See https://doi.org/10.47326/ocsat.dashboard.2021.1.0."
+        }
+      },
+      {
+        "id_name": "ON - Ontario Science Table - Mobility indicators - High-risk activities",
+        "uuid": "fb0a5384-e1fb-4f3d-8ac0-422e2c5f24b2",
+        "active": "False",
+        "url": "NA",
+        "dir_parent": "on",
+        "dir_file": "ost-mobility-high-risk",
+        "file_name": "Mobility-Indicators-of-High-Risk-Activities",
+        "file_ext": "png",
+        "dl_fun": "dl_file",
+        "args": {},
+        "supplementary": {},
+        "metadata": {
+          "meta_name": "Mobility indicators - High-risk activities",
+          "meta_url": "https://covid19-sciencetable.ca/ontario-dashboard/",
+          "meta_url_name": "Ontario COVID-19 Science Advisory Table - Ontario Dashboard",
+          "meta_licence": "",
+          "meta_licence_url": "",
+          "meta_group_1": "Ontario",
+          "meta_group_2": "Ontario Science Table"
+        },
+        "notes": {
+          "notes_data": "Panels cover workplaces, retail and recreation, and transit. Dates identify Ontario Dashboard editions. The images were recovered in September 2022. The edition time of 20:00 is assigned. See https://doi.org/10.47326/ocsat.dashboard.2021.1.0."
+        }
+      },
+      {
+        "id_name": "ON - Ontario Science Table - Mobility indicators - Low-risk activities",
+        "uuid": "b801459a-e246-438e-814b-0e053cfcaa3c",
+        "active": "False",
+        "url": "NA",
+        "dir_parent": "on",
+        "dir_file": "ost-mobility-low-risk",
+        "file_name": "Mobility-Indicators-of-Low-Risk-Activities",
+        "file_ext": "png",
+        "dl_fun": "dl_file",
+        "args": {},
+        "supplementary": {},
+        "metadata": {
+          "meta_name": "Mobility indicators - Low-risk activities",
+          "meta_url": "https://covid19-sciencetable.ca/ontario-dashboard/",
+          "meta_url_name": "Ontario COVID-19 Science Advisory Table - Ontario Dashboard",
+          "meta_licence": "",
+          "meta_licence_url": "",
+          "meta_group_1": "Ontario",
+          "meta_group_2": "Ontario Science Table"
+        },
+        "notes": {
+          "notes_data": "Early editions include walking alongside home and parks. Dates identify Ontario Dashboard editions. The images were recovered in September 2022. The edition time of 20:00 is assigned. See https://doi.org/10.47326/ocsat.dashboard.2021.1.0."
+        }
+      },
+      {
+        "id_name": "ON - Ontario Science Table - Out-of-home mobility",
+        "uuid": "84fb0083-cd4f-4306-8c8a-0d1db4ce0a9c",
+        "active": "False",
+        "url": "NA",
+        "dir_parent": "on",
+        "dir_file": "ost-mobility-out-of-home",
+        "file_name": "Out-of-Home-Mobility",
+        "file_ext": "png",
+        "dl_fun": "dl_file",
+        "args": {},
+        "supplementary": {},
+        "metadata": {
+          "meta_name": "Out-of-home mobility",
+          "meta_url": "https://covid19-sciencetable.ca/ontario-dashboard/",
+          "meta_url_name": "Ontario COVID-19 Science Advisory Table - Ontario Dashboard",
+          "meta_licence": "",
+          "meta_licence_url": "",
+          "meta_group_1": "Ontario",
+          "meta_group_2": "Ontario Science Table"
+        },
+        "notes": {
+          "notes_data": "Some editions include the Oxford Stringency Index. Dates identify Ontario Dashboard editions. The images were recovered in September 2022. The edition time of 20:00 is assigned. See https://doi.org/10.47326/ocsat.dashboard.2021.1.0."
+        }
+      },
+      {
+        "id_name": "ON - Ontario Science Table - Percentage vaccinated by age",
+        "uuid": "b2ee1a79-cbd8-4b95-9b63-ae5477ea6ec1",
+        "active": "False",
+        "url": "NA",
+        "dir_parent": "on",
+        "dir_file": "ost-vaccinated-by-age",
+        "file_name": "Percentage-Vaccinated-by-Age",
+        "file_ext": "png",
+        "dl_fun": "dl_file",
+        "args": {},
+        "supplementary": {},
+        "metadata": {
+          "meta_name": "Percentage vaccinated by age",
+          "meta_url": "https://covid19-sciencetable.ca/ontario-dashboard/",
+          "meta_url_name": "Ontario COVID-19 Science Advisory Table - Ontario Dashboard",
+          "meta_licence": "",
+          "meta_licence_url": "",
+          "meta_group_1": "Ontario",
+          "meta_group_2": "Ontario Science Table"
+        },
+        "notes": {
+          "notes_data": "Dose categories and age bands change over time. Dates identify Ontario Dashboard editions. The images were recovered in September 2022. The edition time of 20:00 is assigned. See https://doi.org/10.47326/ocsat.dashboard.2021.1.0."
+        }
+      },
+      {
+        "id_name": "ON - Ontario Science Table - Percentage vaccinated by public health unit",
+        "uuid": "ac8f16b3-ce50-4ac1-a3a7-cdc10f546278",
+        "active": "False",
+        "url": "NA",
+        "dir_parent": "on",
+        "dir_file": "ost-vaccinated-by-phu",
+        "file_name": "Percentage-Vaccinated-by-PHU",
+        "file_ext": "png",
+        "dl_fun": "dl_file",
+        "args": {},
+        "supplementary": {},
+        "metadata": {
+          "meta_name": "Percentage vaccinated by public health unit",
+          "meta_url": "https://covid19-sciencetable.ca/ontario-dashboard/",
+          "meta_url_name": "Ontario COVID-19 Science Advisory Table - Ontario Dashboard",
+          "meta_licence": "",
+          "meta_licence_url": "",
+          "meta_group_1": "Ontario",
+          "meta_group_2": "Ontario Science Table"
+        },
+        "notes": {
+          "notes_data": "The figure compares coverage across health units by dose. Dates identify Ontario Dashboard editions. The images were recovered in September 2022. The edition time of 20:00 is assigned. See https://doi.org/10.47326/ocsat.dashboard.2021.1.0."
+        }
+      },
+      {
+        "id_name": "ON - Ontario Science Table - Protection against infection, hospitalization and ICU admission",
+        "uuid": "05ddc2d1-ef58-4098-b2d6-c520ac820370",
+        "active": "False",
+        "url": "NA",
+        "dir_parent": "on",
+        "dir_file": "ost-protection",
+        "file_name": "Protection-Against-Infection-Hospital-and-ICU-Admission-with-2-Vaccine-Doses",
+        "file_ext": "png",
+        "dl_fun": "dl_file",
+        "args": {},
+        "supplementary": {},
+        "metadata": {
+          "meta_name": "Protection against infection, hospitalization and ICU admission",
+          "meta_url": "https://covid19-sciencetable.ca/ontario-dashboard/",
+          "meta_url_name": "Ontario COVID-19 Science Advisory Table - Ontario Dashboard",
+          "meta_licence": "",
+          "meta_licence_url": "",
+          "meta_group_1": "Ontario",
+          "meta_group_2": "Ontario Science Table"
+        },
+        "notes": {
+          "notes_data": "Later figures refer to at least two vaccine doses and PCR-confirmed infections. Dates identify Ontario Dashboard editions. The images were recovered in September 2022. The edition time of 20:00 is assigned. See https://doi.org/10.47326/ocsat.dashboard.2021.1.0."
+        }
+      },
+      {
+        "id_name": "ON - Ontario Science Table - Province-wide wastewater signal",
+        "uuid": "d62897f7-6d97-48da-8515-9e2a8b837789",
+        "active": "False",
+        "url": "NA",
+        "dir_parent": "on",
+        "dir_file": "ost-wastewater-ontario",
+        "file_name": "Province-Wide-COVID-19-Wastewater-Signal-in-Ontario",
+        "file_ext": "png",
+        "dl_fun": "dl_file",
+        "args": {},
+        "supplementary": {},
+        "metadata": {
+          "meta_name": "Province-wide wastewater signal",
+          "meta_url": "https://covid19-sciencetable.ca/ontario-dashboard/",
+          "meta_url_name": "Ontario COVID-19 Science Advisory Table - Ontario Dashboard",
+          "meta_licence": "",
+          "meta_licence_url": "",
+          "meta_group_1": "Ontario",
+          "meta_group_2": "Ontario Science Table"
+        },
+        "notes": {
+          "notes_data": "Regional panels are archived under c26b5836-e412-490a-8d41-ac3ed3787897 and 8ad4ed5c-39b7-49cd-a506-e87f8e8b25c6. See 8161f3d0-5805-4056-bfbe-a0335b9dd957 for the later Public Health Ontario figure. Dates identify Ontario Dashboard editions. The images were recovered in September 2022. The edition time of 20:00 is assigned. See https://doi.org/10.47326/ocsat.dashboard.2021.1.0."
+        }
+      },
+      {
+        "id_name": "ON - Ontario Science Table - Public health units with exponential growth",
+        "uuid": "48fe68f8-7881-438f-a6a9-f4c5f05a0e00",
+        "active": "False",
+        "url": "NA",
+        "dir_parent": "on",
+        "dir_file": "ost-phu-growth",
+        "file_name": "Number-of-Public-Health-Units-With-Exponential-Growth-in-Ontario",
+        "file_ext": "png",
+        "dl_fun": "dl_file",
+        "args": {},
+        "supplementary": {},
+        "metadata": {
+          "meta_name": "Public health units with exponential growth",
+          "meta_url": "https://covid19-sciencetable.ca/ontario-dashboard/",
+          "meta_url_name": "Ontario COVID-19 Science Advisory Table - Ontario Dashboard",
+          "meta_licence": "",
+          "meta_licence_url": "",
+          "meta_group_1": "Ontario",
+          "meta_group_2": "Ontario Science Table"
+        },
+        "notes": {
+          "notes_data": "The chart counts health units with a reproduction number above one. Dates identify Ontario Dashboard editions. The images were recovered in September 2022. The edition time of 20:00 is assigned. See https://doi.org/10.47326/ocsat.dashboard.2021.1.0."
+        }
+      },
+      {
+        "id_name": "ON - Ontario Science Table - Risk by vaccination status - Current estimates",
+        "uuid": "6b4ad5e7-9653-47cc-ac50-cab88b91e42b",
+        "active": "False",
+        "url": "NA",
+        "dir_parent": "on",
+        "dir_file": "ost-risk-by-vaccination",
+        "file_name": "Current-COVID-19-Risk-in-Ontario-by-Vaccination-Status",
+        "file_ext": "png",
+        "dl_fun": "dl_file",
+        "args": {},
+        "supplementary": {},
+        "metadata": {
+          "meta_name": "Risk by vaccination status - Current estimates",
+          "meta_url": "https://covid19-sciencetable.ca/ontario-dashboard/",
+          "meta_url_name": "Ontario COVID-19 Science Advisory Table - Ontario Dashboard",
+          "meta_licence": "",
+          "meta_licence_url": "",
+          "meta_group_1": "Ontario",
+          "meta_group_2": "Ontario Science Table"
+        },
+        "notes": {
+          "notes_data": "Bar charts compare rates of cases, hospital occupancy and ICU occupancy. The time series are archived under 5e02c901-2bef-405c-af40-cde9f7ca9ca4. Dates identify Ontario Dashboard editions. The images were recovered in September 2022. The edition time of 20:00 is assigned. See https://doi.org/10.47326/ocsat.dashboard.2021.1.0."
+        }
+      },
+      {
+        "id_name": "ON - Ontario Science Table - Risk by vaccination status - Time series",
+        "uuid": "5e02c901-2bef-405c-af40-cde9f7ca9ca4",
+        "active": "False",
+        "url": "NA",
+        "dir_parent": "on",
+        "dir_file": "ost-risk-by-vaccination-trends",
+        "file_name": "Current-COVID-19-Risk-in-Ontario-by-Vaccination-Status-Separate-Charts",
+        "file_ext": "png",
+        "dl_fun": "dl_file",
+        "args": {},
+        "supplementary": {},
+        "metadata": {
+          "meta_name": "Risk by vaccination status - Time series",
+          "meta_url": "https://covid19-sciencetable.ca/ontario-dashboard/",
+          "meta_url_name": "Ontario COVID-19 Science Advisory Table - Ontario Dashboard",
+          "meta_licence": "",
+          "meta_licence_url": "",
+          "meta_group_1": "Ontario",
+          "meta_group_2": "Ontario Science Table"
+        },
+        "notes": {
+          "notes_data": "Line charts show cases, hospital occupancy and ICU occupancy. For the bar charts see 6b4ad5e7-9653-47cc-ac50-cab88b91e42b. Dates identify Ontario Dashboard editions. The images were recovered in September 2022. The edition time of 20:00 is assigned. See https://doi.org/10.47326/ocsat.dashboard.2021.1.0."
+        }
+      },
+      {
+        "id_name": "ON - Ontario Science Table - Test positivity and number of tests",
+        "uuid": "f50b2a59-fa33-4f3a-8512-79c33a0d1971",
+        "active": "False",
+        "url": "NA",
+        "dir_parent": "on",
+        "dir_file": "ost-tests",
+        "file_name": "Test-Positivity-and-Number-of-COVID-19-Tests-in-Ontario",
+        "file_ext": "png",
+        "dl_fun": "dl_file",
+        "args": {},
+        "supplementary": {},
+        "metadata": {
+          "meta_name": "Test positivity and number of tests",
+          "meta_url": "https://covid19-sciencetable.ca/ontario-dashboard/",
+          "meta_url_name": "Ontario COVID-19 Science Advisory Table - Ontario Dashboard",
+          "meta_licence": "",
+          "meta_licence_url": "",
+          "meta_group_1": "Ontario",
+          "meta_group_2": "Ontario Science Table"
+        },
+        "notes": {
+          "notes_data": "The two axes show test volume and percentage positive. Dates identify Ontario Dashboard editions. The images were recovered in September 2022. The edition time of 20:00 is assigned. See https://doi.org/10.47326/ocsat.dashboard.2021.1.0."
+        }
+      },
+      {
+        "id_name": "ON - Ontario Science Table - Vaccination in Ontario",
+        "uuid": "38cc9c13-f9aa-4896-bac1-57f0114f7997",
+        "active": "False",
+        "url": "NA",
+        "dir_parent": "on",
+        "dir_file": "ost-vaccination",
+        "file_name": "COVID-19-Vaccination-in-Ontario",
+        "file_ext": "png",
+        "dl_fun": "dl_file",
+        "args": {},
+        "supplementary": {},
+        "metadata": {
+          "meta_name": "Vaccination in Ontario",
+          "meta_url": "https://covid19-sciencetable.ca/ontario-dashboard/",
+          "meta_url_name": "Ontario COVID-19 Science Advisory Table - Ontario Dashboard",
+          "meta_licence": "",
+          "meta_licence_url": "",
+          "meta_group_1": "Ontario",
+          "meta_group_2": "Ontario Science Table"
+        },
+        "notes": {
+          "notes_data": "The early figure shows daily doses and cumulative vaccinations. Later editions distinguish dose numbers. Dates identify Ontario Dashboard editions. The images were recovered in September 2022. The edition time of 20:00 is assigned. See https://doi.org/10.47326/ocsat.dashboard.2021.1.0."
+        }
+      },
+      {
+        "id_name": "ON - Ontario Science Table - Wastewater signals - North, Central East and Eastern",
+        "uuid": "c26b5836-e412-490a-8d41-ac3ed3787897",
+        "active": "False",
+        "url": "NA",
+        "dir_parent": "on",
+        "dir_file": "ost-wastewater-north-east",
+        "file_name": "COVID-19-Wastewater-Signals-in-Ontario-North-East",
+        "file_ext": "png",
+        "dl_fun": "dl_file",
+        "args": {},
+        "supplementary": {},
+        "metadata": {
+          "meta_name": "Wastewater signals - North, Central East and Eastern",
+          "meta_url": "https://covid19-sciencetable.ca/ontario-dashboard/",
+          "meta_url_name": "Ontario COVID-19 Science Advisory Table - Ontario Dashboard",
+          "meta_licence": "",
+          "meta_licence_url": "",
+          "meta_group_1": "Ontario",
+          "meta_group_2": "Ontario Science Table"
+        },
+        "notes": {
+          "notes_data": "Central East excludes the Greater Toronto Area. Public Health Ontario later published separate regional charts (see 15ae9f5e-7a79-427f-b08a-c4c4b7545555). Dates identify Ontario Dashboard editions. The images were recovered in September 2022. The edition time of 20:00 is assigned. See https://doi.org/10.47326/ocsat.dashboard.2021.1.0."
+        }
+      },
+      {
+        "id_name": "ON - Ontario Science Table - Wastewater signals - South West, Central West and GTA",
+        "uuid": "8ad4ed5c-39b7-49cd-a506-e87f8e8b25c6",
+        "active": "False",
+        "url": "NA",
+        "dir_parent": "on",
+        "dir_file": "ost-wastewater-south-west-gta",
+        "file_name": "COVID-19-Wastewater-Signals-in-Ontario-South-West-GTA",
+        "file_ext": "png",
+        "dl_fun": "dl_file",
+        "args": {},
+        "supplementary": {},
+        "metadata": {
+          "meta_name": "Wastewater signals - South West, Central West and GTA",
+          "meta_url": "https://covid19-sciencetable.ca/ontario-dashboard/",
+          "meta_url_name": "Ontario COVID-19 Science Advisory Table - Ontario Dashboard",
+          "meta_licence": "",
+          "meta_licence_url": "",
+          "meta_group_1": "Ontario",
+          "meta_group_2": "Ontario Science Table"
+        },
+        "notes": {
+          "notes_data": "Central West excludes the Greater Toronto Area. The GTA has a separate panel. Public Health Ontario later published separate regional charts (see 15ae9f5e-7a79-427f-b08a-c4c4b7545555). Dates identify Ontario Dashboard editions. The images were recovered in September 2022. The edition time of 20:00 is assigned. See https://doi.org/10.47326/ocsat.dashboard.2021.1.0."
+        }
       }
     ],
     "pe": [
@@ -18482,7 +19456,7 @@
           "meta_group_1": "Quebec"
         },
         "notes": {
-          "notes_data": "The PDF archived on 2021-01-19 is in English."
+          "notes_data": "The PDF archived on 2021-01-19 is in English. The French update for priority groups 1 to 6 dated January 14, 2021 was saved on January 15. The indexed January 11 and 14 files are in English."
         }
       },
       {
@@ -18902,7 +19876,9 @@
           "meta_licence_url": "",
           "meta_group_1": "Quebec"
         },
-        "notes": {}
+        "notes": {
+          "notes_data": "The April 2020 tables give preliminary cumulative counts of confirmed residents in several types of living environments. The later tables report active cases and deaths. The April 21 edition was saved in March 2021."
+        }
       },
       {
         "id_name": "QC - Montréal vaccination dashboard - Neighbourhoods",
@@ -19678,7 +20654,9 @@
         "args": {
           "user": "True"
         },
-        "supplementary": {},
+        "supplementary": {
+          "age_mtl_csv.csv": "Cumulative cases by age, May to August 2020 (compilation of uncertain origin)"
+        },
         "metadata": {
           "meta_name": "Montréal cases and deaths by age group",
           "meta_url": "https://santemontreal.qc.ca/population/coronavirus-covid-19/situation-du-coronavirus-covid-19-a-montreal/",
@@ -19689,7 +20667,7 @@
           "meta_group_2": "Montreal"
         },
         "notes": {
-          "notes_data": "This file is semicolon-separated since it uses commas as the decimal marker (rather than periods) and is encoded as ISO 8859-15 (rather than UTF-8)."
+          "notes_data": "This file is semicolon-separated since it uses commas as the decimal marker (rather than periods) and is encoded as ISO 8859-15 (rather than UTF-8). The supplementary age_mtl_csv.csv uses commas and gives cumulative cases by age for 80 dates from May 6 to August 27, 2020. It omits deaths and rates. The “miss” category for May 21 has one missing value (NA). Reporting dates can differ from capture dates. The August 27 totals match the August 28 Archive capture."
         }
       },
       {
@@ -20093,7 +21071,7 @@
           "meta_group_1": "Quebec"
         },
         "notes": {
-          "notes_data": "Note that when there are no cases in this living environment, a report is not produced (and thus the file is absent)."
+          "notes_data": "Note that when there are no cases in this living environment, a report is not produced (and thus the file is absent). For April 2020 tables combining centres d’hébergement et de soins de longue durée (CHSLDs) and résidences privées pour aînés (RPAs), see cc7e84eb-c884-4b8f-ba2a-8fefc49a187c. Standalone CHSLD reports from May to July use estimated download times. The May 18 report was saved in March 2021."
         }
       },
       {
@@ -20271,6 +21249,81 @@
           "meta_group_1": "Quebec"
         },
         "notes": {}
+      },
+      {
+        "id_name": "QC - INSPQ - Comparaison des hospitalisations dues à la COVID-19 et à l’influenza",
+        "uuid": "6b4b70c7-0917-4b56-91db-5d5a7da4cbcc",
+        "active": "False",
+        "url": "https://www.inspq.qc.ca/sites/default/files/publications/3087-comparaison-hospitalisations-influenza-vs-covid19.pdf",
+        "dir_parent": "qc",
+        "dir_file": "inspq-hospitalisations-influenza",
+        "file_name": "3087-comparaison-hospitalisations-influenza-vs-covid19",
+        "file_ext": "pdf",
+        "dl_fun": "dl_file",
+        "args": {},
+        "supplementary": {},
+        "metadata": {
+          "meta_name": "Comparaison des hospitalisations dues à la COVID-19 et à l’influenza",
+          "meta_url": "https://www.inspq.qc.ca/sites/default/files/publications/3087-comparaison-hospitalisations-influenza-vs-covid19.pdf",
+          "meta_url_name": "INSPQ - Publications",
+          "meta_licence": "",
+          "meta_licence_url": "",
+          "meta_group_1": "Quebec",
+          "meta_group_2": "INSPQ"
+        },
+        "notes": {
+          "notes_data": "INSPQ publication 3087 compares first-wave COVID-19 hospitalizations with previous influenza seasons."
+        }
+      },
+      {
+        "id_name": "QC - INSPQ - Propagation des variants du SRAS-CoV-2 au Québec",
+        "uuid": "f46a48ad-858e-4734-b170-3001ed6c9803",
+        "active": "False",
+        "url": "NA",
+        "dir_parent": "qc",
+        "dir_file": "inspq-propagation-variants",
+        "file_name": "propagation-variants",
+        "file_ext": "pdf",
+        "dl_fun": "dl_file",
+        "args": {},
+        "supplementary": {},
+        "metadata": {
+          "meta_name": "Propagation des variants du SRAS-CoV-2 au Québec",
+          "meta_url": "https://www.inspq.qc.ca/covid-19/donnees/variants",
+          "meta_url_name": "INSPQ - Données sur les variants",
+          "meta_licence": "",
+          "meta_licence_url": "",
+          "meta_group_1": "Quebec",
+          "meta_group_2": "INSPQ"
+        },
+        "notes": {
+          "notes_data": "Technical briefings on variant frequency and reproduction numbers. The March 26 file uses its save time. The April and May briefings were recovered together on May 4, 2021 and indexed by edition date at 20:00."
+        }
+      },
+      {
+        "id_name": "QC - INSPQ - Vigie des activités de vaccination contre la COVID-19 et de suivi des couvertures vaccinales au Québec",
+        "uuid": "082dd4c9-4e61-44a2-815e-dc9b77ab22e2",
+        "active": "False",
+        "url": "NA",
+        "dir_parent": "qc",
+        "dir_file": "inspq-vigie-vaccination",
+        "file_name": "vigie-vaccination",
+        "file_ext": "pdf",
+        "dl_fun": "dl_file",
+        "args": {},
+        "supplementary": {},
+        "metadata": {
+          "meta_name": "Vigie des activités de vaccination et suivi des couvertures vaccinales",
+          "meta_url": "https://www.inspq.qc.ca/covid-19/donnees/vaccination",
+          "meta_url_name": "INSPQ - Tableau de bord de la vaccination",
+          "meta_licence": "",
+          "meta_licence_url": "",
+          "meta_group_1": "Quebec",
+          "meta_group_2": "INSPQ"
+        },
+        "notes": {
+          "notes_data": "INSPQ published these reports on its vaccination dashboard. The May 18 to 21, 2021 reports were saved together on May 22 and indexed by edition date at 20:00."
+        }
       }
     ],
     "sk": [
@@ -20979,6 +22032,33 @@
           "meta_group_1": "Saskatchewan"
         },
         "notes": {}
+      },
+      {
+        "id_name": "SK - HE10-22G - COVID-19 cases by reporting zone",
+        "uuid": "fd8fbaab-108b-42b6-b9e5-a5c32a26c661",
+        "active": "False",
+        "url": "NA",
+        "dir_parent": "sk",
+        "dir_file": "he10-22g-cases-by-zone",
+        "file_name": "HE10-22G-cases-by-zone",
+        "file_ext": "xlsx",
+        "dl_fun": "dl_file",
+        "args": {},
+        "supplementary": {
+          "README.md": "HE10-22G background and reporting zone definitions"
+        },
+        "metadata": {
+          "meta_name": "Cases by reporting zone",
+          "meta_url": "https://www.saskatchewan.ca/government/government-structure/ministries/health",
+          "meta_url_name": "Saskatchewan Ministry of Health - HE10-22G",
+          "meta_licence": "",
+          "meta_licence_url": "",
+          "meta_group_1": "Saskatchewan",
+          "meta_group_2": "Access to information requests"
+        },
+        "notes": {
+          "notes_data": "Received by Jean-Paul R. Soucy from the Saskatchewan Ministry of Health on January 31, 2023. The 13-zone series covers March 11 to August 26, 2020. It uses laboratory test dates before August 3 and daily reporting tables thereafter. The workbook also includes the six former regions through August 1. See the supplementary README for the transition."
+        }
       }
     ],
     "yt": [
@@ -21619,6 +22699,32 @@
         "notes": {
           "notes_data": "The archived pages from 2023-09-14 to 2023-09-17 show a message that the request was rejected."
         }
+      },
+      {
+        "id_name": "YT - COVID-19 Facebook live update transcripts",
+        "uuid": "73759185-71cd-46ce-a03e-024ecf50a8f8",
+        "active": "False",
+        "url": "NA",
+        "dir_parent": "yt",
+        "dir_file": "live-update-transcripts",
+        "file_name": "eco-live-update-transcript",
+        "file_ext": "pdf",
+        "dl_fun": "dl_file",
+        "args": {},
+        "supplementary": {
+          "eco-live-update-transcript_2021-03-10_20-00.pdf": "File labelled March 10, 2021 containing the March 3 transcript"
+        },
+        "metadata": {
+          "meta_name": "Facebook live update transcripts",
+          "meta_url": "https://yukon.ca/en/health-and-wellness/covid-19-information/latest-updates-covid-19/read-transcripts-facebook-live",
+          "meta_url_name": "Government of Yukon - COVID-19 updates",
+          "meta_licence": "",
+          "meta_licence_url": "",
+          "meta_group_1": "Yukon"
+        },
+        "notes": {
+          "notes_data": "Filenames use the briefing date with an assigned time of 20:00. The July 31, 2021 collection includes a file labelled March 10 that repeats the March 3 text. It is preserved as a supplement. The indexed March 10 transcript was recovered separately from a Wayback Machine copy of the Government of Yukon PDF."
+        }
       }
     ],
     "other/can": [
@@ -21644,7 +22750,7 @@
           "meta_group_2": "Canada"
         },
         "notes": {
-          "notes_data": "Original file name is 'Canada COVID-19 School Report Tracker.kml', renamed to avoid spaces in file name. Some early files are in 'kmz' format, which is compressed but handled almost identically to 'kml'."
+          "notes_data": "Original file name is 'Canada COVID-19 School Report Tracker.kml', renamed to avoid spaces in file name. Some early files are in 'kmz' format, which is compressed but handled almost identically to 'kml'. The additional September and October 2020 exports include morning snapshots, frozen versions and revisions. Times are estimated from file modification times. Shraddha Pai contributed historical exports."
         }
       },
       {

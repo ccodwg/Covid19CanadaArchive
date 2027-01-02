@@ -1,12 +1,12 @@
 # Canadian COVID-19 Data Archive
 
-The Canadian COVID-19 Data Archive is a collection of datasets, documents and webpages related to the COVID-19 pandemic in Canada, with files spanning March 2020 to January 2024. This project supported automated, daily snapshots of Canadian COVID-19 data from governmental and non-governmental sources beginning August 24, 2020 and concluding January 31, 2024. The Archive is maintained by [Jean-Paul R. Soucy](https://jeanpaulsoucy.com/) on behalf of the [COVID-19 Open Data Working Group](https://opencovid.ca/). It is a sister project to the [Timeline of COVID-19 in Canada](https://github.com/ccodwg/CovidTimelineCanada), a definitive dataset for COVID-19 in Canada.
+The Canadian COVID-19 Data Archive is a collection of datasets, documents and webpages related to the COVID-19 pandemic in Canada, with indexed dates spanning January 2020 to December 2026. This project supported automated, daily snapshots of Canadian COVID-19 data from governmental and non-governmental sources beginning August 24, 2020 and concluding January 31, 2024. The Archive is maintained by [Jean-Paul R. Soucy](https://jeanpaulsoucy.com/) on behalf of the [COVID-19 Open Data Working Group](https://opencovid.ca/). It is a sister project to the [Timeline of COVID-19 in Canada](https://github.com/ccodwg/CovidTimelineCanada), a definitive dataset for COVID-19 in Canada.
 
 A searchable catalogue of datasets is available in the [Data Explorer](https://ccodwg.github.io/Covid19CanadaArchive-data-explorer/). See [Accessing the data](#accessing-the-data) for more information.
 
-File name timestamps are given in ET (America/Toronto) in the following format: %Y-%m-%d_%H-%M. Files were archived nightly beginning around 22:00 ET.
+File name timestamps are given in ET (America/Toronto) in the following format: %Y-%m-%d_%H-%M. Regular nightly collection began around 22:00 ET. The index also includes historical editions recovered later and disclosures received after nightly collection ended. For some historical series, 20:00 identifies a dated edition recovered without a reliable collection time. See individual dataset notes for date conventions. A disclosure is indexed by receipt date.
 
-All code in this repository is covered by the [MIT License](https://github.com/ccodwg/Covid19CanadaArchive/blob/master/LICENSE). Archived datasets may be used under the licenses/terms of use assigned to them by the data creators.
+All code in this repository is covered by the [MIT License](https://github.com/ccodwg/Covid19CanadaArchive/blob/master/LICENSE). Archived datasets may be used under the licences and terms assigned by their creators. Archive copies are unofficial.
 
 Table of contents:
 
@@ -24,7 +24,7 @@ A searchable catalogue of datasets, sorted by province/territory (and city/organ
 
 The `dl_archive` function of the R package [`Covid19CanadaData`](https://github.com/ccodwg/Covid19CanadaData) is available for automatically downloading datasets by UUID, filtering by date ranges, and removing duplicate files. See the package's [`README.md`](https://github.com/ccodwg/Covid19CanadaData?tab=readme-ov-file#archived-canadian-covid-19-datasets) for usage examples. Until January 2024, a [JSON API](https://api.opencovid.ca/) was also available with similar functionality.
 
-The [operational files](https://archive.org/details/cc19da_ops) include the [dataset catalogue (`datasets.json`)](https://archive.org/download/cc19da_ops/datasets.json) and the [complete file index (`index.db`)](https://archive.org/download/cc19da_ops/index.db). Use the UUID to match each catalogue entry to its historical captures in the SQLite `archive` table. To download a capture, substitute its UUID and file name in the following URL pattern:
+The [operational files](https://archive.org/details/cc19da_ops) include the [dataset catalogue (`datasets.json`)](https://archive.org/download/cc19da_ops/datasets.json) and the [complete file index (`index.db`)](https://archive.org/download/cc19da_ops/index.db). Use the UUID to match each catalogue entry to its historical captures in the SQLite `archive` table. For duplicate captures, use the file name of the physical original (same UUID and MD5 with `file_duplicate = 0`), even if it is dated later. The [per-UUID indexes](https://github.com/ccodwg/Covid19CanadaArchive-index) give the download address in `file_url`. To download an original, substitute its UUID and file name in the following URL pattern:
 
 ```
 https://archive.org/download/cc19da_{uuid}/cc19da_{uuid}.zip/{file_name}
@@ -32,7 +32,7 @@ https://archive.org/download/cc19da_{uuid}/cc19da_{uuid}.zip/{file_name}
 
 ### Supplementary files
 
-Some datasets include data dictionaries, technical notes or user guides in the `supplementary/` directory of their Internet Archive ZIP file. These files are not included in the historical file index (`index.db`). The Archive also preserves some documentation as separate datasets with their own UUIDs.
+Some datasets include data dictionaries, technical notes, alternative releases, reconstructions or user guides in the `supplementary/` directory of their Internet Archive ZIP file. These files are not included in the historical file index (`index.db`). The Archive also preserves some documentation as separate datasets with their own UUIDs.
 
 In [`datasets.json`](datasets.json), the keys of the `supplementary` object are exact file paths relative to `supplementary/` and the values are short descriptions. An empty object (`{}`) means no supplementary files are listed for that dataset. For example, the COVID-19 epidemiology update includes two data dictionaries:
 
@@ -50,7 +50,8 @@ For a direct download, replace `{file_name}` in the URL pattern above with the U
 
 ## Extra datasets
 
-Extra datasets, not included in the main catalogue, are documented in [`extra-datasets`](https://github.com/ccodwg/Covid19CanadaArchive/tree/master/extra-datasets). Unlike the main Canadian COVID-19 Data Archive collection, these files do not have standardized metadata or file naming conventions. This collection includes federal, provincial, and municipal datasets as well as datasets relating to the work of the COVID-19 Canada Open Data Working Group.
+- [Covid19Canada](https://archive.org/download/cc19da_ccodwg-datasets/Covid19Canada.zip/) mirrors the Working Group's [original dataset](https://github.com/ccodwg/Covid19Canada), last updated May 3, 2022.
+- [covid-19-canada-gov-data](https://archive.org/download/cc19da_ccodwg-datasets/covid-19-canada-gov-data.zip/) contains the earlier GitHub collection from March 24 to December 8, 2020. All files from this collection are integrated into the main Archive.
 
 ## Recommended citation
 
