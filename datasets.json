@@ -3691,7 +3691,10 @@
           "conposcovidloc_2020-05-14_alternative_eebrown.csv": "Alternative line list for 2020-05-14 (age classifications)",
           "conposcovidloc_2020-05-19_alternative_eebrown.csv": "Alternative line list for 2020-05-19 (apparent 2019 episode date error)",
           "conposcovidloc_2020-05-22_alternative_eebrown.csv": "Alternative line list for 2020-05-22 (includes Accurate_Episode_Date)",
-          "conposcovidloc_2020-05-23_alternative_eebrown.csv": "Alternative line list for 2020-05-23 (includes Outbreak_Related)"
+          "conposcovidloc_2020-05-23_alternative_eebrown.csv": "Alternative line list for 2020-05-23 (includes Outbreak_Related)",
+          "conposcovidloc_2020-05-29_alternative_alfwhitehead.csv": "Alternative line list for 2020-05-29 (Alf Whitehead, age classifications)",
+          "conposcovidloc_2020-05-31_alternative_alfwhitehead.csv": "Alternative line list for 2020-05-31 (Alf Whitehead, age classifications)",
+          "conposcovidloc_2020-06-06_alternative_alfwhitehead.csv": "Alternative line list for 2020-06-06 (Alf Whitehead, age classifications)"
         },
         "metadata": {
           "meta_name": "Confirmed positive cases of COVID19 in Ontario",
@@ -3702,7 +3705,7 @@
           "meta_group_1": "Ontario"
         },
         "notes": {
-          "notes_data": "The CSV captures from 2022-08-02 to 2022-08-09 are truncated at 8 MiB and end partway through a record. The 2022-08-10 capture returns to the usual format and size. Six supplementary line lists recovered from Eric Brown’s repository (https://github.com/eebrown/data2019nCoV) are alternatives for May 2020. Dates identify reporting states without establishing release order. Differences include age classifications, missing gender values, an apparent 2019 episode date error and the presence of Accurate_Episode_Date or Outbreak_Related."
+          "notes_data": "The CSV captures from 2022-08-02 to 2022-08-09 are truncated at 8 MiB and end partway through a record. The 2022-08-10 capture returns to the usual format and size. Six supplementary line lists recovered from Eric Brown’s repository (https://github.com/eebrown/data2019nCoV) are alternatives for May 2020. Differences include age classifications, missing gender values, an apparent 2019 episode date error and the presence of Accurate_Episode_Date or Outbreak_Related. Three additional line lists from Alf Whitehead’s repository (https://github.com/alfwhitehead/covid-datasets) preserve alternatives for 2020-05-29, 2020-05-31 and 2020-06-06. They differ in age classifications, missing-value representations and public health unit contact information. For both contributors, dates identify reporting states without establishing release order."
         }
       },
       {
