@@ -1286,7 +1286,12 @@
         "args": {},
         "supplementary": {
           "covid19-data-dictionary.csv": "Data dictionary (English)",
-          "covid19-dictionnaire-de-donnees.csv": "Data dictionary (French)"
+          "covid19-dictionnaire-de-donnees.csv": "Data dictionary (French)",
+          "covid19_collection-2020-04-08-to-2020-04-09_eebrown.csv": "Possible collection dates from 2020-04-08 to 2020-04-09 (inclusive)",
+          "covid19_collection-2020-04-09-to-2020-04-10_eebrown.csv": "Possible collection dates from 2020-04-09 to 2020-04-10 (inclusive)",
+          "covid19_collection-2020-04-16-to-2020-04-17_eebrown.csv": "Possible collection dates from 2020-04-16 to 2020-04-17 (inclusive)",
+          "covid19_collection-2020-04-25-to-2020-04-26_eebrown.csv": "Possible collection dates from 2020-04-25 to 2020-04-26 (inclusive)",
+          "covid19_collection-2020-05-19-to-2020-05-20_eebrown.csv": "Possible collection dates from 2020-05-19 to 2020-05-20 (inclusive)"
         },
         "metadata": {
           "meta_name": "National overview (DD-MM-YYYY)",
@@ -1297,7 +1302,7 @@
           "meta_group_1": "Canada"
         },
         "notes": {
-          "notes_data": "The Archive used pandas to re-export the 23:01 ET captures on 2020-08-25 and 2020-08-26. Of the 656 and 657 blank entries in percentrecover, respectively, 132 and 133 were explicit N/A values in the corresponding source files. The 2021-09-01 edition shows the temporary increase of one million Canadian cases described for the separately collected download (f7db31d0-6504-4a55-86f7-608664517bdb). The weekly series in this file first appears in the 2022-07-22 capture."
+          "notes_data": "The Archive used pandas to re-export the 23:01 ET captures on 2020-08-25 and 2020-08-26. Of the 656 and 657 blank entries in percentrecover, respectively, 132 and 133 were explicit N/A values in the corresponding source files. The 2021-09-01 edition shows the temporary increase of one million Canadian cases described for the separately collected download (f7db31d0-6504-4a55-86f7-608664517bdb). The weekly series in this file first appears in the 2022-07-22 capture. Files recovered from Eric Brown’s repository (https://github.com/eebrown/data2019nCoV) provide intermittent coverage in 2020. Collection times use Git commit times as estimates, except for the inferred date 2020-05-04 (20-00 placeholder). Five supplementary filenames give inclusive ranges of possible collection dates. The 2020-08-25 16:31 ET file covers observations through August 24."
         }
       },
       {
@@ -3680,7 +3685,13 @@
           "user": "True"
         },
         "supplementary": {
-          "conposcovidloc_data_dictionary.xlsx": "Data dictionary (English and French)"
+          "conposcovidloc_data_dictionary.xlsx": "Data dictionary (English and French)",
+          "conposcovidloc_2020-05-01_alternative_eebrown.csv": "Alternative line list for 2020-05-01 (age classifications)",
+          "conposcovidloc_2020-05-02_alternative_eebrown.csv": "Alternative line list for 2020-05-02 (age classifications and missing gender values)",
+          "conposcovidloc_2020-05-14_alternative_eebrown.csv": "Alternative line list for 2020-05-14 (age classifications)",
+          "conposcovidloc_2020-05-19_alternative_eebrown.csv": "Alternative line list for 2020-05-19 (apparent 2019 episode date error)",
+          "conposcovidloc_2020-05-22_alternative_eebrown.csv": "Alternative line list for 2020-05-22 (includes Accurate_Episode_Date)",
+          "conposcovidloc_2020-05-23_alternative_eebrown.csv": "Alternative line list for 2020-05-23 (includes Outbreak_Related)"
         },
         "metadata": {
           "meta_name": "Confirmed positive cases of COVID19 in Ontario",
@@ -3691,7 +3702,7 @@
           "meta_group_1": "Ontario"
         },
         "notes": {
-          "notes_data": "The CSV captures from 2022-08-02 to 2022-08-09 are truncated at 8 MiB and end partway through a record. The 2022-08-10 capture returns to the usual format and size."
+          "notes_data": "The CSV captures from 2022-08-02 to 2022-08-09 are truncated at 8 MiB and end partway through a record. The 2022-08-10 capture returns to the usual format and size. Six supplementary line lists recovered from Eric Brown’s repository (https://github.com/eebrown/data2019nCoV) are alternatives for May 2020. Dates identify reporting states without establishing release order. Differences include age classifications, missing gender values, an apparent 2019 episode date error and the presence of Accurate_Episode_Date or Outbreak_Related."
         }
       },
       {
@@ -4715,7 +4726,7 @@
           "meta_group_2": "Toronto"
         },
         "notes": {
-          "notes_data": "Data are extracted at 3 PM on the Monday of a given week and posted by Wednesday. From 2022-07-27, all captures labelled .xlsx contain CSV data, including the 2022-08-02 file. Read these files as CSV."
+          "notes_data": "Data are extracted at 3 PM on the Monday of a given week and posted by Wednesday. From 2022-07-27, all captures labelled .xlsx contain CSV data, including the 2022-08-02 file. Read these files as CSV. Two CSV files recovered from Eric Brown’s repository (https://github.com/eebrown/data2019nCoV) provide intermittent coverage in August 2020. Their collection times are estimates based on Git commit times."
         }
       },
       {
@@ -16981,7 +16992,8 @@
         "dl_fun": "dl_file",
         "args": {},
         "supplementary": {
-          "covidtesting_data_dictionary.xlsx": "Data dictionary (English and French)"
+          "covidtesting_data_dictionary.xlsx": "Data dictionary (English and French)",
+          "covidtesting_collection-2020-08-02-to-2020-08-03_eebrown.csv": "Possible collection dates from 2020-08-02 to 2020-08-03 (inclusive)"
         },
         "metadata": {
           "meta_name": "Status of COVID-19 cases in Ontario",
@@ -16992,7 +17004,7 @@
           "meta_group_1": "Ontario"
         },
         "notes": {
-          "notes_data": "The column “Total patients approved for testing as of Reporting Date” counts patients approved for testing through 2020-03-29, patients tested from 2020-03-30 through 2020-04-14 and tests from 2020-04-15. Through the 2021-07-01 edition, 19 approval totals span 2020-02-04 to 2020-02-28. The 2021-07-02 edition places them in the same order on consecutive dates from 2020-02-12 through 2020-03-01. Other early fields moved too. The reason is unknown."
+          "notes_data": "The column “Total patients approved for testing as of Reporting Date” counts patients approved for testing through 2020-03-29, patients tested from 2020-03-30 through 2020-04-14 and tests from 2020-04-15. Through the 2021-07-01 edition, 19 approval totals span 2020-02-04 to 2020-02-28. The 2021-07-02 edition places them in the same order on consecutive dates from 2020-02-12 through 2020-03-01. Other early fields moved too. The reason is unknown. Files recovered from Eric Brown’s repository (https://github.com/eebrown/data2019nCoV) provide intermittent coverage in 2020. Collection times use Git commit times as estimates, except for the inferred dates 2020-05-01 and 2020-05-04 (20-00 placeholders). One supplementary filename gives an inclusive range of possible collection dates. Cumulative files preserve the observations for 17 dates in July and August 2020 for which the original releases are unavailable."
         }
       },
       {

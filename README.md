@@ -70,6 +70,6 @@ Updates to the Canadian COVID-19 Data Archive were managed by the [`archivist`](
 
 ## Acknowledgements
 
-Many people contributed to the data archived in the Canadian COVID-19 Data Archive: Jean-Paul R. Soucy / Jens von Bergmann / Simon Coulombe / James E. Wright / Farbod Abolhassani / Shelby L. Sturrock / Safa Ahmad / Jacques Marcoux / Shraddha Pai / Matti Aleve / Scott van Millingen / Robson Fletcher / Les Perreaux / Allen Kwan / Christine Hagyard / Amy Bihari / Razieh Faraji / David Lussier / Matthias Schoettle / Jeremy Moreau / Sarah Otto / Bill Comeau / Alf Whitehead
+Many people contributed to the data archived in the Canadian COVID-19 Data Archive: Jean-Paul R. Soucy / Jens von Bergmann / Simon Coulombe / James E. Wright / Farbod Abolhassani / Shelby L. Sturrock / Safa Ahmad / Jacques Marcoux / Shraddha Pai / Matti Aleve / Scott van Millingen / Robson Fletcher / Les Perreaux / Allen Kwan / Christine Hagyard / Amy Bihari / Razieh Faraji / David Lussier / Matthias Schoettle / Jeremy Moreau / Sarah Otto / Bill Comeau / Alf Whitehead / Eric Brown
 
 Shannon Fiedler created the banner image for the Canadian COVID-19 Data Archive.
